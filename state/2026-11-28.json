@@ -1,0 +1,6 @@
+{
+  "day": "2026-11-28",
+  "errors": [
+    "plan: Gemini HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  ]
+}
