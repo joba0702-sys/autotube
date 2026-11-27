@@ -88,11 +88,68 @@
   "slots": {
     "s1": {
       "chosen": {
-        "title": "How Gas Pumps Actually Work (And Why Stations Make Pennies)",
-        "hook": "Ever wonder why gas stations make almost zero profit on the actual fuel you buy?",
-        "angle": "Explains the internal piston flow-meter calibrated to one-thousandth of a gallon and breaks down how a $3.50 gallon yields just 5 to 15 cents for the retailer before card fees."
+        "title": "How Coinstar Actually Sorts Coins (And Their 12% Cut)",
+        "hook": "That green machine sorts 600 coins a minute using magnetic sensors—and keeps a massive 12.5% cut of your cash.",
+        "angle": "Explains the internal optical sorting and alloy recognition technology, plus the revenue-split model that makes grocers thousands per square foot."
       },
-      "day": "2026-11-28-s1"
+      "day": "2026-11-28-s1",
+      "swapped": true,
+      "script": {
+        "title": "How Coinstar Actually Sorts Coins (And Takes 12%)",
+        "description": "Here is the internal electromagnetic technology Coinstar uses to sort your change at rapid speed, plus the revenue split that grocery stores love.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#coinstar",
+          "#money",
+          "#business",
+          "#howitworks"
+        ],
+        "lines": [
+          "That green Coinstar machine sorts around 600 coins a minute—and keeps a hefty 12.5% cut.",
+          "When you dump a jar, coins slide down a vibrating ramp in single file.",
+          "They pass through optical sensors measuring physical size and an electromagnetic field checking the exact metallic alloy.",
+          "If the metal signature doesn't match US mint specs, it gets kicked instantly into the reject tray.",
+          "Cash vouchers cost you roughly 12.5%, though picking an e-gift card drops the fee to zero.",
+          "Coinstar splits that cut with the supermarket, making it one of the most profitable square feet in the entire store.",
+          "Is skipping the bank line worth the fee to you? Follow for how everyday machines make money."
+        ],
+        "search_terms": [
+          "coinstar machine",
+          "coins pouring",
+          "coin sorting machine"
+        ]
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-11-28-s1/short.mp4",
+        "title": "How Coinstar Actually Sorts Coins (And Takes 12%)",
+        "description": "Here is the internal electromagnetic technology Coinstar uses to sort your change at rapid speed, plus the revenue split that grocery stores love.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#coinstar",
+          "#money",
+          "#business",
+          "#howitworks"
+        ],
+        "script": [
+          "That green Coinstar machine sorts around 600 coins a minute—and keeps a hefty 12.5% cut.",
+          "When you dump a jar, coins slide down a vibrating ramp in single file.",
+          "They pass through optical sensors measuring physical size and an electromagnetic field checking the exact metallic alloy.",
+          "If the metal signature doesn't match US mint specs, it gets kicked instantly into the reject tray.",
+          "Cash vouchers cost you roughly 12.5%, though picking an e-gift card drops the fee to zero.",
+          "Coinstar splits that cut with the supermarket, making it one of the most profitable square feet in the entire store.",
+          "Is skipping the bank line worth the fee to you? Follow for how everyday machines make money."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "P-99MaS1gi4",
+          "url": "https://youtube.com/shorts/P-99MaS1gi4"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
