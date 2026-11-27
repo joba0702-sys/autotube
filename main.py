@@ -40,6 +40,13 @@ def main(argv: list[str] | None = None) -> int:
                 print("Waiting for topic choice in Telegram.")
             else:
                 state.save(st)  # keep progress even if publishing fails
+                if not args.dry_run and not st.get("preview_sent"):
+                    try:
+                        telegram.send_video(cfg, video["path"], "🎬 " + video.get("title", ""))
+                        st["preview_sent"] = True
+                        state.save(st)
+                    except Exception as e:
+                        print("Telegram preview failed:", e)
                 publisher.run(cfg, st, dry_run=args.dry_run)
         elif args.step == "report":
             import reporter
