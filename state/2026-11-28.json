@@ -2,5 +2,23 @@
   "day": "2026-11-28",
   "errors": [
     "plan: Gemini HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  ]
+  ],
+  "topics": [
+    {
+      "title": "Leftover 529 Money? Roll It Into a Roth IRA",
+      "hook": "Unused college savings aren't trapped—you can roll up to $35,000 directly into a Roth IRA tax-free.",
+      "angle": "Breaks down the SECURE 2.0 rule allowing beneficiaries of qualifying 529 plans to transfer unused funds to a Roth IRA, debunking the fear of penalty taxes."
+    },
+    {
+      "title": "Why High-Tax States Make HYSAs a Trap",
+      "hook": "If you live in a high-tax state, keeping your emergency fund in an ordinary HYSA is costing you money.",
+      "angle": "Explains how Treasury bills and Treasury money market funds are exempt from state and local taxes, offering a higher after-tax yield than standard high-yield savings accounts."
+    },
+    {
+      "title": "The Shoebox Strategy to Supercharge Your HSA",
+      "hook": "Stop swiping your HSA debit card at the pharmacy—you are throwing away decades of compound growth.",
+      "angle": "Reveals the IRS rule that allows reimbursing qualified medical expenses years or decades later, transforming the HSA into an invested stealth retirement vehicle."
+    }
+  ],
+  "plan_message_id": 7
 }
