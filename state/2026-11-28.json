@@ -1,7 +1,8 @@
 {
   "day": "2026-11-28",
   "errors": [
-    "plan: Gemini HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "plan: Gemini HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "produce: Gemini HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   ],
   "topics": [
     {
@@ -20,5 +21,10 @@
       "angle": "Reveals the IRS rule that allows reimbursing qualified medical expenses years or decades later, transforming the HSA into an invested stealth retirement vehicle."
     }
   ],
-  "plan_message_id": 7
+  "plan_message_id": 7,
+  "chosen": {
+    "title": "Leftover 529 Money? Roll It Into a Roth IRA",
+    "hook": "Unused college savings aren't trapped—you can roll up to $35,000 directly into a Roth IRA tax-free.",
+    "angle": "Breaks down the SECURE 2.0 rule allowing beneficiaries of qualifying 529 plans to transfer unused funds to a Roth IRA, debunking the fear of penalty taxes."
+  }
 }
