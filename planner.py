@@ -99,3 +99,107 @@ def run(cfg, st: dict, dry_run: bool = False) -> list[dict]:
     else:
         st["plan_message_id"] = telegram.send(cfg, text, buttons)
     return topics
+
+
+# ---------------------------------------------------------------- daily plan (4 Shorts + 1 long video)
+
+SHORT_SLOTS = ["s1", "s2", "s3", "s4"]
+LONG_SLOT = "long"
+SLOT_LABELS = {"s1": "Short 1 (14:00)", "s2": "Short 2 (17:00)", "s3": "Short 3 (20:00)",
+               "s4": "Short 4 (23:00)", "long": "Uzun video (18:00)"}
+
+SAMPLE_DAY = {
+    "shorts": [
+        {"title": "How an ATM knows your PIN (and what one costs)", "hook": "Your ATM never actually stores your PIN.",
+         "angle": "PIN check via encrypted network; an ATM costs about $2,000-$8,000 and earns on fees."},
+        {"title": "How a digital thermometer reads your temperature", "hook": "There's a tiny resistor doing all the work.",
+         "angle": "Thermistor resistance changes with heat; costs cents to make, sells for ~$10."},
+        {"title": "How a $100 bill is printed", "hook": "Each $100 bill costs about 9 cents to make.",
+         "angle": "Cotton-linen paper, intaglio printing, security thread; cost vs face value."},
+        {"title": "How a gas pump knows when to stop", "hook": "No electronics stop your tank from overflowing.",
+         "angle": "Venturi vacuum shut-off; station margins are only cents per gallon."},
+    ],
+    "long": {"title": "How Gold Is Mined: From Rock to a $70,000 Bar",
+             "hook": "Tons of rock for one wedding ring.",
+             "angle": "Exploration, open-pit vs underground, cyanide leaching, refining, costs per ounce, who profits."},
+}
+
+
+def build_day_prompt(cfg, st: dict) -> str:
+    recent = _recent_videos(st.get("stats"))
+    history = json.dumps(recent, ensure_ascii=False) if recent else "none yet (new channel)"
+    return (
+        f"You are the content strategist of the YouTube channel \"Smart Money Minute\" (also on Instagram Reels). "
+        f"Niche: {cfg.niche}. Audience: USA, English. Format: explain HOW an everyday thing, machine, service or "
+        "industry works, and WHAT IT COSTS / the money behind it (price, running cost, who earns what).\n"
+        f"Recent uploads with performance: {history}\n\n"
+        "Plan today's content:\n"
+        "- 4 different Shorts (60 s each): each a concrete everyday object/service/process "
+        "(e.g. ATM, contactless card payment, thermometer, vending machine, toll road, gas pump, printing money).\n"
+        "- 1 long video (15-25 min) that goes deep on one bigger process or industry "
+        "(e.g. how gold is mined, how a credit card payment travels, how a car factory works).\n"
+        "Rules: no repeats of recent titles; topics must differ from each other; specific and surprising, not generic; "
+        "factually accurate; prices as approximate US figures; no financial advice.\n"
+        "Return ONLY JSON: {\"shorts\": [4 x {\"title\" (<=70 chars), \"hook\" (<=20 words), \"angle\" (1-2 sentences)}], "
+        "\"long\": {\"title\" (<=90 chars), \"hook\", \"angle\" (2-3 sentences: what chapters will cover)}}"
+    )
+
+
+def _clean_topic(t) -> dict:
+    if not isinstance(t, dict) or not str(t.get("title", "")).strip():
+        raise ValueError("bad topic")
+    return {k: str(t.get(k, "")).strip() for k in ("title", "hook", "angle")}
+
+
+def _validate_day(data) -> dict:
+    if not isinstance(data, dict):
+        raise ValueError("day plan must be a JSON object")
+    shorts = [_clean_topic(t) for t in (data.get("shorts") or [])][:4]
+    if len(shorts) < 4:
+        raise ValueError(f"need 4 shorts, got {len(shorts)}")
+    return {"shorts": shorts, "long": _clean_topic(data.get("long"))}
+
+
+def day_message(slots: dict) -> str:
+    lines = ["🗓 Bugungi reja (Moskva vaqti):", ""]
+    for name in SHORT_SLOTS + [LONG_SLOT]:
+        t = (slots.get(name) or {}).get("chosen") or {}
+        lines.append(f"{'📺' if name == LONG_SLOT else '📱'} {SLOT_LABELS[name]}: {t.get('title', '—')}")
+    lines += ["", "Mavzu yoqmasa, 🔄 tugmasini bosing: robot uni o'z vaqtidan oldin boshqasiga almashtiradi.",
+              "Hech narsa bosmasangiz, reja o'zi bajariladi."]
+    return "\n".join(lines)
+
+
+def plan_day(cfg, st: dict, dry_run: bool = False) -> dict:
+    if dry_run and not cfg.gemini_key:
+        day = json.loads(json.dumps(SAMPLE_DAY))
+    else:
+        day = None
+        for attempt in range(2):
+            try:
+                day = _validate_day(gemini.generate_json(cfg, build_day_prompt(cfg, st)))
+                break
+            except ValueError:
+                if attempt == 1:
+                    raise
+    d = st.get("day", "")
+    slots = {name: {"chosen": t, "day": f"{d}-{name}"} for name, t in zip(SHORT_SLOTS, day["shorts"])}
+    slots[LONG_SLOT] = {"chosen": day["long"], "day": f"{d}-{LONG_SLOT}"}
+    st["slots"] = slots
+    text = day_message(slots)
+    buttons = [(f"🔄 {SLOT_LABELS[n].split(' (')[0]}", f"swap:{d}:{n}") for n in SHORT_SLOTS + [LONG_SLOT]]
+    if dry_run:
+        print("[dry-run] would send:\n" + text)
+        print("[dry-run] buttons:", buttons)
+    else:
+        st["plan_message_id"] = telegram.send(cfg, text, buttons)
+    return slots
+
+
+def replace_topic(cfg, st: dict, name: str) -> dict:
+    """Ask Gemini for one fresh topic for slot `name`, different from all of today's topics."""
+    taken = [((s or {}).get("chosen") or {}).get("title", "") for s in (st.get("slots") or {}).values()]
+    kind = "a 15-25 minute deep-dive long video" if name == LONG_SLOT else "a 60-second Short"
+    prompt = (build_day_prompt(cfg, st) + f"\n\nIGNORE the format above. Give ONE new topic for {kind}. "
+              f"It must differ from: {json.dumps(taken)}. Return ONLY JSON {{\"title\",\"hook\",\"angle\"}}.")
+    return _clean_topic(gemini.generate_json(cfg, prompt))

@@ -18,7 +18,7 @@ PIXABAY_URL = "https://pixabay.com/api/videos/"
 VOICE = "en-US-AndrewNeural"
 MAX_DURATION = 59.0
 MAX_WORDS = 140
-DISCLAIMER = "Not financial advice. For education only."
+DISCLAIMER = "For education only. Prices are approximate US figures and vary."
 DEADLINE_HOUR_UTC = 9  # 12:00 MSK
 FORCE_STYLE = "FontName=DejaVu Sans,FontSize=14,Bold=1,Alignment=2,MarginV=80,Outline=2"
 VIDEO_FILTER = "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30"
@@ -77,13 +77,15 @@ def _script_prompt(cfg, topic: dict, feedback: str = "") -> str:
         "- English, conversational, spoken by one narrator.\n"
         f"- 6 to 9 short sentences in \"lines\", TOTAL at most {MAX_WORDS} words (aim for 100-130).\n"
         "- Line 1 is the hook; the last line is a call to action (follow / comment).\n"
-        "- Include at least one genuine, specific, non-obvious insight (a concrete number, rule, or mechanism), "
-        "factually accurate for the US. No guarantees of returns, no hype, no specific stock/crypto picks.\n"
+        "- Format: explain in plain words HOW the thing works (the key mechanism, step by step), then WHAT IT COSTS "
+        "or the money behind it (price, running cost, who earns what). Use realistic US figures and say "
+        "'about'/'roughly' for estimates; never invent exact statistics.\n"
+        "- Include at least one genuinely surprising, specific fact. No hype, no financial advice.\n"
         "- Avoid generic filler and cliches.\n"
         "Return ONLY a JSON object with keys:\n"
         "\"title\" (<= 80 chars, curiosity-driven, no hashtags), \"description\" (2-3 sentences), "
         "\"hashtags\" (3-6 strings starting with #, include \"#shorts\"), \"lines\" (array of strings), "
-        "\"search_terms\" (exactly 3 short concrete visual queries for Pexels stock video, e.g. \"wallet cash\")."
+        "\"search_terms\" (exactly 3 short concrete visual queries for stock video showing the thing itself, e.g. \"atm machine\", \"bank vault\", \"cash counting\")."
         + (f"\n\nYour previous answer was rejected: {feedback}. Fix it." if feedback else "")
     )
 

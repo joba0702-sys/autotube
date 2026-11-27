@@ -18,7 +18,7 @@ GH_UPLOADS = "https://uploads.github.com"
 GRAPH = "https://graph.facebook.com/v21.0"
 
 TIMEOUT = 30
-UPLOAD_TIMEOUT = 600
+UPLOAD_TIMEOUT = 1800
 IG_POLL_INTERVAL = 10  # seconds
 IG_POLL_TIMEOUT = 300  # seconds (5 minutes)
 sleep = time.sleep  # patchable in tests
@@ -62,13 +62,20 @@ def _yt_clean(text: str) -> str:
     return (text or "").replace("<", "").replace(">", "")
 
 
+def _long_title(title: str) -> str:
+    return (title or "").strip()[:100]
+
+
 def upload_youtube(cfg, video: dict) -> str:
     hashtags = list(video.get("hashtags") or [])
+    is_long = video.get("kind") == "long"
+    title = _yt_clean(video.get("title", ""))
+    tags = video.get("tags") or [h.lstrip("#") for h in hashtags if h.lstrip("#")]
     body = {
         "snippet": {
-            "title": _shorts_title(_yt_clean(video.get("title", ""))),
+            "title": _long_title(title) if is_long else _shorts_title(title),
             "description": _yt_clean((video.get("description") or "") + "\n\n" + " ".join(hashtags))[:5000],
-            "tags": [h.lstrip("#") for h in hashtags if h.lstrip("#")],
+            "tags": [str(t)[:60] for t in tags][:15],
             "categoryId": "27",
             "defaultLanguage": "en",
         },
@@ -171,18 +178,40 @@ def _ig_caption(video: dict) -> str:
     return "\n\n".join(p for p in parts if p.strip())
 
 
+YT_THUMB_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
+
+
+def set_thumbnail(cfg, video_id: str, path: str) -> None:
+    """Custom thumbnails need a phone-verified channel; failures are reported, not fatal."""
+    with open(path, "rb") as f:
+        r = requests.post(YT_THUMB_URL, params={"videoId": video_id}, data=f, timeout=120, headers={
+            "Authorization": f"Bearer {access_token(cfg)}", "Content-Type": "image/jpeg"})
+    _check(r, "YouTube thumbnail")
+
+
 def _publish_youtube(cfg, video: dict) -> dict:
     if not (cfg.yt_client_id and cfg.yt_client_secret and cfg.yt_refresh_token):
         return {"skipped": "credentials not set"}
     vid = upload_youtube(cfg, video)
+    is_long = video.get("kind") == "long"
+    url = f"https://youtu.be/{vid}" if is_long else f"https://youtube.com/shorts/{vid}"
+    result = {"id": vid, "url": url}
+    if is_long and video.get("thumbnail") and os.path.exists(video["thumbnail"]):
+        try:
+            set_thumbnail(cfg, vid, video["thumbnail"])
+        except Exception as e:
+            result["thumbnail_error"] = redact(cfg, e)
     try:
-        telegram.send(cfg, f"✅ YouTube: https://youtube.com/shorts/{vid}")
+        label = "uzun video" if is_long else "Short"
+        telegram.send(cfg, f"✅ YouTube ({label}): {video.get('title', '')}\n{url}")
     except Exception:
         pass
-    return {"id": vid, "url": f"https://youtube.com/shorts/{vid}"}
+    return result
 
 
 def _publish_instagram(cfg, video: dict) -> dict:
+    if video.get("kind") == "long":
+        return {"skipped": "long video (YouTube only)"}
     if not (cfg.ig_user_id and cfg.ig_token and cfg.github_token and cfg.github_repo):
         return {"skipped": "credentials not set"}
     url = host_for_instagram(cfg, video["path"])

@@ -26,7 +26,7 @@ ENV_MAP = {
     "affiliate_text": "AFFILIATE_TEXT",
 }
 
-DEFAULT_NICHE = "US personal finance money tips"
+DEFAULT_NICHE = "how everyday things work and what they really cost (the money behind them)"
 
 
 @dataclass

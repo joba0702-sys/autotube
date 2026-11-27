@@ -34,22 +34,45 @@ def build(st: dict) -> str:
         f"{_n(d.get('followers'))} obunachi, {_n(d.get('media_count'))} post")))
     lines.append("")
 
-    title = video.get("title")
-    lines.append(f"🎯 Bugungi mavzu: {title}" if title else "🎯 Bugungi mavzu: tanlanmagan")
-
-    if published:
-        lines.append("🚀 Bugun joylangan video:")
-        yt, ig = published.get("youtube") or {}, published.get("instagram") or {}
-        if yt.get("id"):
-            lines.append(f"  YouTube: https://youtube.com/shorts/{yt['id']}")
-        elif yt.get("error"):
-            lines.append(f"  YouTube: ❌ Xato — {yt['error']}")
-        if ig.get("id"):
-            lines.append("  Instagram: joylandi ✅")
-        elif ig.get("error"):
-            lines.append(f"  Instagram: ❌ Xato — {ig['error']}")
+    slots = st.get("slots") or {}
+    if slots:
+        from planner import LONG_SLOT, SHORT_SLOTS, SLOT_LABELS
+        lines.append("🗓 Bugungi videolar:")
+        for name in SHORT_SLOTS + [LONG_SLOT]:
+            slot = slots.get(name) or {}
+            title = (slot.get("video") or {}).get("title") or (slot.get("chosen") or {}).get("title") or "—"
+            pub = slot.get("published") or {}
+            yt, ig = pub.get("youtube") or {}, pub.get("instagram") or {}
+            if yt.get("id"):
+                mark = f"✅ {yt.get('url') or 'https://youtu.be/' + yt['id']}"
+            elif yt.get("error"):
+                mark = f"❌ Xato — {yt['error']}"
+            elif slot.get("video"):
+                mark = "⏳ tayyor, joylanmagan"
+            else:
+                mark = "⏳ navbatda"
+            lines.append(f"{'📺' if name == LONG_SLOT else '📱'} {SLOT_LABELS[name]}: {title}")
+            lines.append(f"   YouTube: {mark}")
+            if ig.get("id"):
+                lines.append("   Instagram: joylandi ✅")
+            elif ig.get("error"):
+                lines.append(f"   Instagram: ❌ Xato — {ig['error']}")
     else:
-        lines.append("🚀 Bugun video joylanmadi")
+        title = video.get("title")
+        lines.append(f"🎯 Bugungi mavzu: {title}" if title else "🎯 Bugungi mavzu: tanlanmagan")
+        if published:
+            lines.append("🚀 Bugun joylangan video:")
+            yt, ig = published.get("youtube") or {}, published.get("instagram") or {}
+            if yt.get("id"):
+                lines.append(f"  YouTube: https://youtube.com/shorts/{yt['id']}")
+            elif yt.get("error"):
+                lines.append(f"  YouTube: ❌ Xato — {yt['error']}")
+            if ig.get("id"):
+                lines.append("  Instagram: joylandi ✅")
+            elif ig.get("error"):
+                lines.append(f"  Instagram: ❌ Xato — {ig['error']}")
+        else:
+            lines.append("🚀 Bugun video joylanmadi")
 
     best = stats.get("best")
     if isinstance(best, dict) and best.get("title"):
