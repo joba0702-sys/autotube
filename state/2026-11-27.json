@@ -3,5 +3,23 @@
   "errors": [
     "plan: Gemini HTTP 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Int",
     "plan: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
-  ]
+  ],
+  "topics": [
+    {
+      "title": "How to Turn Unused College Funds into a Roth IRA",
+      "hook": "If you have leftover cash in a 529 plan, don't cash it out and pay penalties.",
+      "angle": "Explains how SECURE 2.0 rules allow up to $35,000 in unused 529 education funds to roll directly into the beneficiary's Roth IRA penalty-free. Highlights the critical 15-year account age requirement and annual contribution caps."
+    },
+    {
+      "title": "The Sneaky Credit Card Trap Costing You Interest",
+      "hook": "Leaving even a two-dollar balance on your credit card can quietly destroy your grace period.",
+      "angle": "Reveals how carrying any unpaid balance forfeits the interest-free grace period on every new purchase immediately, triggering daily trailing interest. Warns viewers why paying 99% of a statement is almost as bad as paying the minimum."
+    },
+    {
+      "title": "The HSA Receipt Shoebox Strategy Explained",
+      "hook": "Stop using your HSA debit card at the pharmacy if you can afford cash.",
+      "angle": "Demonstrates the delayed reimbursement method: invest the triple-tax-advantaged HSA funds for decades of compound growth while saving medical receipts to withdraw that cash completely tax-free later in life."
+    }
+  ],
+  "plan_message_id": 4
 }
