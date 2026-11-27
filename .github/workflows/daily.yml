@@ -1,1 +1,83 @@
 name: AutoTube daily
+
+on:
+  schedule:
+    - cron: "0 6 * * *"        # 09:00 MSK  analyze
+    - cron: "0 8 * * *"        # 11:00 MSK  plan (3 topics to Telegram)
+    - cron: "*/15 8-9 * * *"   # 11:00-12:45 MSK produce + publish
+    - cron: "0 18 * * *"       # 21:00 MSK  report
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "analyze | plan | produce | report"
+        required: true
+        default: plan
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autotube
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Runs queued behind the concurrency group would otherwise check out the SHA from
+          # trigger time, i.e. state/ from BEFORE the previous run committed (-> double uploads).
+          ref: ${{ github.ref_name }}
+
+      - name: Pick step
+        id: step
+        run: |
+          case "${{ github.event.schedule }}" in
+            "0 6 * * *")      echo "step=analyze" >> $GITHUB_OUTPUT ;;
+            "0 8 * * *")      echo "step=plan"    >> $GITHUB_OUTPUT ;;
+            "*/15 8-9 * * *") echo "step=produce" >> $GITHUB_OUTPUT ;;
+            "0 18 * * *")     echo "step=report"  >> $GITHUB_OUTPUT ;;
+            *)                echo "step=${{ github.event.inputs.step }}" >> $GITHUB_OUTPUT ;;
+          esac
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -r requirements.txt
+
+      - name: Run ${{ steps.step.outputs.step }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          AFFILIATE_TEXT: ${{ secrets.AFFILIATE_TEXT }}
+          NICHE: ${{ vars.NICHE }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python main.py ${{ steps.step.outputs.step }}
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "autotube-bot"
+          git config user.email "autotube-bot@users.noreply.github.com"
+          mkdir -p state && git add state/ || true
+          if ! git diff --cached --quiet; then
+            git commit -m "state: ${{ steps.step.outputs.step }} $(date -u +%F)"
+            for i in 1 2 3; do
+              git pull --rebase -q && git push && exit 0
+              sleep 5
+            done
+            echo "::error::failed to push state" && exit 1
+          fi
