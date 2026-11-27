@@ -2,14 +2,18 @@ name: AutoTube daily
 
 on:
   schedule:
-    - cron: "0 6 * * *"        # 09:00 MSK  analyze
-    - cron: "0 8 * * *"        # 11:00 MSK  plan (3 topics to Telegram)
-    - cron: "*/15 8-9 * * *"   # 11:00-12:45 MSK produce + publish
-    - cron: "0 18 * * *"       # 21:00 MSK  report
+    - cron: "0 6 * * *"    # 09:00 MSK analyze (stats)
+    - cron: "0 7 * * *"    # 10:00 MSK plan (4 Shorts + 1 long -> Telegram)
+    - cron: "0 11 * * *"   # 14:00 MSK Short 1  (06:00 New York)
+    - cron: "0 14 * * *"   # 17:00 MSK Short 2  (09:00 New York)
+    - cron: "0 17 * * *"   # 20:00 MSK Short 3  (12:00 New York)
+    - cron: "0 20 * * *"   # 23:00 MSK Short 4  (15:00 New York)
+    - cron: "0 15 * * *"   # 18:00 MSK long video (render ~30-60 min)
+    - cron: "0 18 * * *"   # 21:00 MSK report
   workflow_dispatch:
     inputs:
       step:
-        description: "analyze | plan | produce | report"
+        description: "analyze | plan | short | long | report"
         required: true
         default: plan
 
@@ -23,7 +27,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,11 +39,12 @@ jobs:
         id: step
         run: |
           case "${{ github.event.schedule }}" in
-            "0 6 * * *")      echo "step=analyze" >> $GITHUB_OUTPUT ;;
-            "0 8 * * *")      echo "step=plan"    >> $GITHUB_OUTPUT ;;
-            "*/15 8-9 * * *") echo "step=produce" >> $GITHUB_OUTPUT ;;
-            "0 18 * * *")     echo "step=report"  >> $GITHUB_OUTPUT ;;
-            *)                echo "step=${{ github.event.inputs.step }}" >> $GITHUB_OUTPUT ;;
+            "0 6 * * *")   echo "step=analyze" >> $GITHUB_OUTPUT ;;
+            "0 7 * * *")   echo "step=plan"    >> $GITHUB_OUTPUT ;;
+            "0 11 * * *"|"0 14 * * *"|"0 17 * * *"|"0 20 * * *") echo "step=short" >> $GITHUB_OUTPUT ;;
+            "0 15 * * *")  echo "step=long"    >> $GITHUB_OUTPUT ;;
+            "0 18 * * *")  echo "step=report"  >> $GITHUB_OUTPUT ;;
+            *)             echo "step=${{ github.event.inputs.step }}" >> $GITHUB_OUTPUT ;;
           esac
 
       - uses: actions/setup-python@v5
