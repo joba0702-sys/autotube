@@ -21,5 +21,65 @@
       "angle": "Demonstrates the delayed reimbursement method: invest the triple-tax-advantaged HSA funds for decades of compound growth while saving medical receipts to withdraw that cash completely tax-free later in life."
     }
   ],
-  "plan_message_id": 4
+  "plan_message_id": 4,
+  "chosen": {
+    "title": "The Sneaky Credit Card Trap Costing You Interest",
+    "hook": "Leaving even a two-dollar balance on your credit card can quietly destroy your grace period.",
+    "angle": "Reveals how carrying any unpaid balance forfeits the interest-free grace period on every new purchase immediately, triggering daily trailing interest. Warns viewers why paying 99% of a statement is almost as bad as paying the minimum."
+  },
+  "script": {
+    "title": "The $2 Credit Card Mistake That Destroys Your Grace Period",
+    "description": "Carrying even a tiny balance on your credit card completely eliminates your interest-free grace period. Learn how trailing interest works and why paying 99% of your statement bill still triggers daily finance charges. Set your autopay to the full statement balance to protect your wallet.\n\nNot financial advice. For education only.",
+    "hashtags": [
+      "#shorts",
+      "#personalfinance",
+      "#creditcardtips",
+      "#moneyhacks",
+      "#financialliteracy"
+    ],
+    "lines": [
+      "Leaving even a two-dollar balance on your credit card can quietly destroy your grace period.",
+      "Most people assume interest only applies to the remaining unpaid portion, but that is not how card agreements work.",
+      "The moment you pay ninety-nine percent instead of the full statement balance, you forfeit your interest-free window entirely.",
+      "From that exact day forward, every single new swipe starts racking up interest on your average daily balance immediately.",
+      "That morning coffee or tank of gas accrues daily financing charges before your next statement even prints.",
+      "Worse, it typically takes two consecutive billing cycles of paying completely in full to reset that grace period, due to trailing interest.",
+      "Always set your autopay to the full statement balance, and follow for more hidden credit card traps."
+    ],
+    "search_terms": [
+      "credit card payment",
+      "person checking smartphone",
+      "grocery store checkout"
+    ]
+  },
+  "video": {
+    "path": "/home/runner/work/autotube/autotube/out/2026-11-27/short.mp4",
+    "title": "The $2 Credit Card Mistake That Destroys Your Grace Period",
+    "description": "Carrying even a tiny balance on your credit card completely eliminates your interest-free grace period. Learn how trailing interest works and why paying 99% of your statement bill still triggers daily finance charges. Set your autopay to the full statement balance to protect your wallet.\n\nNot financial advice. For education only.",
+    "hashtags": [
+      "#shorts",
+      "#personalfinance",
+      "#creditcardtips",
+      "#moneyhacks",
+      "#financialliteracy"
+    ],
+    "script": [
+      "Leaving even a two-dollar balance on your credit card can quietly destroy your grace period.",
+      "Most people assume interest only applies to the remaining unpaid portion, but that is not how card agreements work.",
+      "The moment you pay ninety-nine percent instead of the full statement balance, you forfeit your interest-free window entirely.",
+      "From that exact day forward, every single new swipe starts racking up interest on your average daily balance immediately.",
+      "That morning coffee or tank of gas accrues daily financing charges before your next statement even prints.",
+      "Worse, it typically takes two consecutive billing cycles of paying completely in full to reset that grace period, due to trailing interest.",
+      "Always set your autopay to the full statement balance, and follow for more hidden credit card traps."
+    ]
+  },
+  "preview_sent": true,
+  "published": {
+    "youtube": {
+      "skipped": "credentials not set"
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    }
+  }
 }
