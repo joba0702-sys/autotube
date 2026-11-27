@@ -21,7 +21,7 @@
       "angle": "Reveals the IRS rule that allows reimbursing qualified medical expenses years or decades later, transforming the HSA into an invested stealth retirement vehicle."
     }
   ],
-  "plan_message_id": 7,
+  "plan_message_id": 11,
   "chosen": {
     "title": "Leftover 529 Money? Roll It Into a Roth IRA",
     "hook": "Unused college savings aren't trapped—you can roll up to $35,000 directly into a Roth IRA tax-free.",
@@ -83,6 +83,48 @@
     },
     "instagram": {
       "skipped": "credentials not set"
+    }
+  },
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Actually Work (And Why Stations Make Pennies)",
+        "hook": "Ever wonder why gas stations make almost zero profit on the actual fuel you buy?",
+        "angle": "Explains the internal piston flow-meter calibrated to one-thousandth of a gallon and breaks down how a $3.50 gallon yields just 5 to 15 cents for the retailer before card fees."
+      },
+      "day": "2026-11-28-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "Inside an ATM: How It Counts Cash and Who Gets That $3 Fee",
+        "hook": "How does an ATM never accidentally dispense two twenty-dollar bills stuck together?",
+        "angle": "Reveals the optical thickness sensors that measure bills in microseconds and details the economics of owning a $3,000 retail ATM that nets $1,000 monthly in surcharges."
+      },
+      "day": "2026-11-28-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Airport Luggage Systems Work (And the $7B Bag Fee Engine)",
+        "hook": "Underneath your airport gate is a multimillion-dollar rollercoaster designed just for your suitcase.",
+        "angle": "Covers how barcode arrays and high-speed robotic trays route luggage beneath terminals, contrasting the roughly $0.50 mechanical processing cost with the $35 passenger fee."
+      },
+      "day": "2026-11-28-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "Touchless Car Washes: The Machine and the 80% Profit Margin",
+        "hook": "Touchless car washes charge $18, but the water and chemicals cost less than $2.",
+        "angle": "Explores the ultrasonic vehicle contouring sensors and high-pressure water reclaim units, analyzing the unit economics behind a $250,000 bay running at an 80% operating margin."
+      },
+      "day": "2026-11-28-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The Anatomy of a Credit Card Swipe: Where Your Money Really Goes",
+        "hook": "In the two seconds it takes your card to beep, four separate financial giants take a cut of your money.",
+        "angle": "The video starts inside the point-of-sale hardware exploring EMV chip encryption and token generation, followed by routing across card networks like Visa and Mastercard. It then dissects millisecond fraud risk scoring inside issuing banks, concluding with an itemized breakdown of who pockets the 2.5% to 3.5% merchant processing fee on every $100 transaction."
+      },
+      "day": "2026-11-28-long"
     }
   }
 }
