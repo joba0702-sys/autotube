@@ -15,6 +15,7 @@ ENV_MAP = {
     "telegram_chat_id": "TELEGRAM_CHAT_ID",
     "gemini_key": "GEMINI_API_KEY",
     "pexels_key": "PEXELS_API_KEY",
+    "pixabay_key": "PIXABAY_API_KEY",
     "yt_client_id": "YT_CLIENT_ID",
     "yt_client_secret": "YT_CLIENT_SECRET",
     "yt_refresh_token": "YT_REFRESH_TOKEN",
@@ -35,6 +36,7 @@ class Config:
     telegram_chat_id: str = ""
     gemini_key: str = ""
     pexels_key: str = ""
+    pixabay_key: str = ""
     yt_client_id: str = ""
     yt_client_secret: str = ""
     yt_refresh_token: str = ""

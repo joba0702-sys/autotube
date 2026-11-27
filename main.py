@@ -10,7 +10,7 @@ import config, state, telegram
 STEPS = {
     "analyze": [],
     "plan": ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "GEMINI_API_KEY"],
-    "produce": ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "GEMINI_API_KEY", "PEXELS_API_KEY"],
+    "produce": ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "GEMINI_API_KEY"],
     "report": ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"],
 }
 

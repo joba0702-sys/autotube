@@ -14,6 +14,7 @@ import planner
 
 OUT_DIR = Path(__file__).resolve().parent / "out"
 PEXELS_URL = "https://api.pexels.com/videos/search"
+PIXABAY_URL = "https://pixabay.com/api/videos/"
 VOICE = "en-US-AndrewNeural"
 MAX_DURATION = 59.0
 MAX_WORDS = 140
@@ -186,7 +187,7 @@ def _pick_file(files: list[dict]) -> dict | None:
     return max(files, key=lambda f: (f.get("height") or 0) * (f.get("width") or 0))
 
 
-def _search(cfg, query: str) -> list[tuple[int, str]]:
+def _search_pexels(cfg, query: str) -> list[tuple[int, str]]:
     r = requests.get(PEXELS_URL, params={"query": query, "orientation": "portrait", "per_page": 5},
                      headers={"Authorization": cfg.pexels_key}, timeout=30)
     r.raise_for_status()
@@ -196,6 +197,50 @@ def _search(cfg, query: str) -> list[tuple[int, str]]:
         if f:
             out.append((v.get("id"), f["link"]))
     return out
+
+
+def _search_pixabay(cfg, query: str) -> list[tuple[int, str]]:
+    r = requests.get(PIXABAY_URL, params={"key": cfg.pixabay_key, "q": query[:100], "per_page": 5,
+                                          "safesearch": "true"}, timeout=30)
+    if r.status_code >= 400:
+        raise RuntimeError(f"Pixabay HTTP {r.status_code}")  # no URL: it contains the key
+    out = []
+    for hit in r.json().get("hits") or []:
+        vids = hit.get("videos") or {}
+        for size in ("medium", "large", "small"):
+            url = (vids.get(size) or {}).get("url")
+            if url:
+                out.append((hit.get("id"), url))
+                break
+    return out
+
+
+def _search(cfg, query: str) -> list[tuple[int, str]]:
+    if cfg.pexels_key:
+        return _search_pexels(cfg, query)
+    if cfg.pixabay_key:
+        return _search_pixabay(cfg, query)
+    return []
+
+
+GRADIENTS = [("0x0f2027", "0x2c5364"), ("0x1d4350", "0xa43931"), ("0x134e5e", "0x71b280"),
+             ("0x232526", "0x414345"), ("0x42275a", "0x734b6d"), ("0x0b486b", "0xf56217")]
+
+
+def generate_backgrounds(n: int, out_dir: Path, seconds: int = 8) -> list[Path]:
+    """No stock-video key: render slowly moving colour gradients as backgrounds."""
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    paths = []
+    for i in range(n):
+        c0, c1 = GRADIENTS[i % len(GRADIENTS)]
+        dest = out_dir / f"bg{i}.mp4"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+                        f"gradients=s=1080x1920:c0={c0}:c1={c1}:speed=0.015:d={seconds}:r=30",
+                        "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(dest)],
+                       check=True, capture_output=True)
+        paths.append(dest)
+    return paths
 
 
 def _download(url: str, dest: Path) -> Path:
@@ -223,11 +268,14 @@ def fetch_clips(cfg, terms: list[str], n: int, out_dir: Path) -> list[Path]:
                     picked.append(results[rank][1])
         return picked
 
+    if not (cfg.pexels_key or cfg.pixabay_key):
+        return generate_backgrounds(n, out_dir)
     links = collect(list(terms))
     if not links:
         links = collect(["money"])
     if not links:
-        raise RuntimeError(f"Pexels returned no videos for {list(terms)} or fallback 'money'")
+        print("No stock videos found; using generated backgrounds.")
+        return generate_backgrounds(n, out_dir)
     return [_download(url, out_dir / f"clip{i}.mp4") for i, url in enumerate(links)]
 
 
