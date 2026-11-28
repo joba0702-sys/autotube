@@ -224,7 +224,63 @@
         "hook": "Underneath your airport gate is a multimillion-dollar rollercoaster designed just for your suitcase.",
         "angle": "Covers how barcode arrays and high-speed robotic trays route luggage beneath terminals, contrasting the roughly $0.50 mechanical processing cost with the $35 passenger fee."
       },
-      "day": "2026-11-28-s3"
+      "day": "2026-11-28-s3",
+      "script": {
+        "title": "Where Your Checked Bag Actually Goes",
+        "description": "Ever wonder what happens to your suitcase after drop-off? Discover the hidden high-speed tunnel network beneath airports and the surprising math behind airline bag fees.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#travelhacks",
+          "#airports",
+          "#money",
+          "#howitworks"
+        ],
+        "lines": [
+          "Underneath your airport gate is a multimillion-dollar rollercoaster designed just for your suitcase.",
+          "After you drop it off, laser arrays read your barcode and route the bag through miles of high-speed conveyor belts.",
+          "Robotic tilt-trays flick your luggage at up to twenty miles per hour straight to the correct loading zone.",
+          "The actual mechanical cost to process that bag is roughly fifty cents.",
+          "Yet US airlines collect over seven billion dollars annually in checked bag fees, charging passengers about thirty-five dollars a flight.",
+          "That is a massive markup for a plastic tub sliding down a metal track.",
+          "Drop a comment with the most expensive flight fee you have ever paid, and follow for more hidden costs."
+        ],
+        "search_terms": [
+          "airport baggage conveyor belt",
+          "luggage sorting system airport",
+          "airport cargo handling"
+        ]
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-11-28-s3/short.mp4",
+        "title": "Where Your Checked Bag Actually Goes",
+        "description": "Ever wonder what happens to your suitcase after drop-off? Discover the hidden high-speed tunnel network beneath airports and the surprising math behind airline bag fees.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#travelhacks",
+          "#airports",
+          "#money",
+          "#howitworks"
+        ],
+        "script": [
+          "Underneath your airport gate is a multimillion-dollar rollercoaster designed just for your suitcase.",
+          "After you drop it off, laser arrays read your barcode and route the bag through miles of high-speed conveyor belts.",
+          "Robotic tilt-trays flick your luggage at up to twenty miles per hour straight to the correct loading zone.",
+          "The actual mechanical cost to process that bag is roughly fifty cents.",
+          "Yet US airlines collect over seven billion dollars annually in checked bag fees, charging passengers about thirty-five dollars a flight.",
+          "That is a massive markup for a plastic tub sliding down a metal track.",
+          "Drop a comment with the most expensive flight fee you have ever paid, and follow for more hidden costs."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "NRzNaA8qN6M",
+          "url": "https://youtube.com/shorts/NRzNaA8qN6M"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
