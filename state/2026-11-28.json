@@ -241,5 +241,50 @@
       },
       "day": "2026-11-28-long"
     }
+  },
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 82,
+      "video_count": 3,
+      "videos": [
+        {
+          "id": "4YpqeuRePtw",
+          "title": "How ATMs Never Double-Count Cash (and Who Gets That $3 Fee) #shorts",
+          "views": 12,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-11-28T11:57:02Z"
+        },
+        {
+          "id": "P-99MaS1gi4",
+          "title": "How Coinstar Actually Sorts Coins (And Takes 12%) #shorts",
+          "views": 48,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-11-27T22:45:39Z"
+        },
+        {
+          "id": "QXkJvWIgBA8",
+          "title": "The Secret Way to Move Leftover 529 Funds into a Roth IRA #shorts",
+          "views": 10,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-11-27T22:00:36Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "P-99MaS1gi4",
+      "title": "How Coinstar Actually Sorts Coins (And Takes 12%) #shorts",
+      "views": 48,
+      "likes": 1,
+      "comments": 0,
+      "published": "2026-11-27T22:45:39Z"
+    }
   }
 }
