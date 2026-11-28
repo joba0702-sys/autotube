@@ -157,7 +157,65 @@
         "hook": "How does an ATM never accidentally dispense two twenty-dollar bills stuck together?",
         "angle": "Reveals the optical thickness sensors that measure bills in microseconds and details the economics of owning a $3,000 retail ATM that nets $1,000 monthly in surcharges."
       },
-      "day": "2026-11-28-s2"
+      "day": "2026-11-28-s2",
+      "script": {
+        "title": "How ATMs Never Double-Count Cash (and Who Gets That $3 Fee)",
+        "description": "Ever wonder how an ATM prevents bills from sticking together? Here is the optical sensor technology inside modern cash dispensers and the economics behind who actually pockets that out-of-network surcharge fee.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#business",
+          "#technology"
+        ],
+        "lines": [
+          "How does an ATM never accidentally spit out two twenty-dollar bills stuck together?",
+          "Inside, precision rollers pull single notes past high-speed optical thickness sensors.",
+          "These sensors measure each bill with infrared light in microseconds, detecting variations as tiny as a fraction of a millimeter.",
+          "If two notes stick together, the machine silently diverts the pair into an internal reject bin instead of dispensing it.",
+          "As for that annoying three-dollar surcharge fee, the bank often gets zero of it.",
+          "A retail ATM costs about twenty-five hundred dollars to buy, and the fee is usually split between the shop owner and an independent operator.",
+          "A busy corner store machine doing roughly three hundred withdrawals can net around one thousand dollars in profit every month.",
+          "Follow for more breakdowns of the money behind everyday things."
+        ],
+        "search_terms": [
+          "atm cash dispenser mechanism",
+          "counting cash machine inside",
+          "person withdrawing money atm"
+        ]
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-11-28-s2/short.mp4",
+        "title": "How ATMs Never Double-Count Cash (and Who Gets That $3 Fee)",
+        "description": "Ever wonder how an ATM prevents bills from sticking together? Here is the optical sensor technology inside modern cash dispensers and the economics behind who actually pockets that out-of-network surcharge fee.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#business",
+          "#technology"
+        ],
+        "script": [
+          "How does an ATM never accidentally spit out two twenty-dollar bills stuck together?",
+          "Inside, precision rollers pull single notes past high-speed optical thickness sensors.",
+          "These sensors measure each bill with infrared light in microseconds, detecting variations as tiny as a fraction of a millimeter.",
+          "If two notes stick together, the machine silently diverts the pair into an internal reject bin instead of dispensing it.",
+          "As for that annoying three-dollar surcharge fee, the bank often gets zero of it.",
+          "A retail ATM costs about twenty-five hundred dollars to buy, and the fee is usually split between the shop owner and an independent operator.",
+          "A busy corner store machine doing roughly three hundred withdrawals can net around one thousand dollars in profit every month.",
+          "Follow for more breakdowns of the money behind everyday things."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "4YpqeuRePtw",
+          "url": "https://youtube.com/shorts/4YpqeuRePtw"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
