@@ -314,6 +314,37 @@
           "car wash robotic arm",
           "high pressure water spray"
         ]
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-11-28-s4/short.mp4",
+        "title": "The Insane Economics Behind Touchless Car Washes",
+        "description": "Touchless car washes charge around $18 while spending less than $2 on water and detergent. Here is how ultrasonic sensors and water reclaim systems power an 80% operating margin.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#carwash",
+          "#businessbreakdown",
+          "#howitworks",
+          "#economics",
+          "#shorts"
+        ],
+        "script": [
+          "You pay roughly eighteen dollars for a touchless car wash, but the soap and water actually cost under two bucks.",
+          "As you pull in, ultrasonic sensors scan your car's shape so robotic spray nozzles can glide just inches from your paint.",
+          "Instead of rotating brushes, it blasts high-alkaline chemicals and water at over one thousand PSI to strip dirt off.",
+          "Surprisingly, underground filtration pits recycle up to seventy percent of that water right back into the pre-rinse cycle.",
+          "Installing a single automated bay runs about two hundred fifty thousand dollars.",
+          "But with virtually no labor and low chemical costs, owners see operating margins around eighty percent.",
+          "Do you prefer touchless bays or hand washing? Drop a comment and follow for more breakdowns."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "mpM4b7G0Lj0",
+          "url": "https://youtube.com/shorts/mpM4b7G0Lj0"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
       }
     },
     "long": {
