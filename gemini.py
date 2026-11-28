@@ -28,8 +28,8 @@ def parse_json_text(text: str) -> Any:
 
 
 RETRY_STATUS = {429, 500, 502, 503, 504}
-RETRY_WAITS = [20, 45, 90, 120]  # seconds between attempts (~4.5 min total)
-FALLBACK_MODELS = ["gemini-flash-latest"]
+RETRY_WAITS = [15, 40, 80]  # per model; several models are tried in turn
+FALLBACK_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.8-flash-lite"]
 sleep = time.sleep
 
 
