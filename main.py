@@ -61,6 +61,11 @@ def _run_slot(cfg, st: dict, name: str, dry_run: bool) -> None:
     if not is_long and not slot.get("preview_sent"):
         try:
             telegram.send_video(cfg, video["path"], f"🎬 {planner.SLOT_LABELS[name]}: {video.get('title', '')}")
+            if not cfg.ig_token:  # Instagram not connected: hand the owner a ready-to-paste caption
+                caption = "\n\n".join(x for x in (video.get("title", ""), video.get("description", ""),
+                                                   " ".join(video.get("hashtags") or [])) if x)
+                telegram.send(cfg, "📸 Instagram Reels uchun matn (nusxalab qo'ying):")
+                telegram.send(cfg, caption[:2200])
             slot["preview_sent"] = True
             state.save(st)
         except Exception as e:

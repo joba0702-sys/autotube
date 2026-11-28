@@ -327,16 +327,7 @@ def tts_chapters(chapters, out_dir) -> list[tuple[Path, float]]:
             result.append((mp3, producer._probe_duration(mp3)))  # already synthesized on this runner
             continue
         txt.write_text(text, encoding="utf-8")
-        cmd = ["edge-tts", "--voice", producer.VOICE, "--rate", "+8%", "--file", str(txt),
-               "--write-media", str(mp3)]
-        for attempt in range(2):  # edge-tts is a free web service and occasionally drops connections
-            try:
-                subprocess.run(cmd, check=True, capture_output=True, text=True, timeout=600)
-                break
-            except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
-                if attempt == 1:
-                    raise
-                print(f"edge-tts failed for chapter {i}; retrying once")
+        producer.synthesize(txt, mp3, None, timeout=600)
         result.append((mp3, producer._probe_duration(mp3)))
     return result
 
