@@ -1,0 +1,115 @@
+{
+  "day": "2026-11-29",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Know When to Stop (And Make Just $0.05/Gal)",
+        "hook": "Every time you fill up, the pump stops automatically with zero electronics—while the station makes barely five cents.",
+        "angle": "Explain the purely mechanical Venturi tube sensor that halts fuel flow when air cuts off. Break down a $3.50 gallon to show crude, refining, taxes, and the retailer's slim 5-cent cut."
+      },
+      "day": "2026-11-29-s1",
+      "script": {
+        "title": "How Gas Pumps Stop Automatically (And Their Tiny Profit)",
+        "description": "Gas pump nozzles use pure fluid physics rather than microchips to prevent overflows. Here is how the mechanical Venturi tube works and why station owners make just pennies on every gallon sold.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#gasstation",
+          "#economics"
+        ],
+        "lines": [
+          "Gas pumps shut off using zero electronics.",
+          "Inside the nozzle tip sits a tiny pipe called a Venturi tube.",
+          "As fuel flows, it constantly pulls air through this tube like a vacuum.",
+          "The second gasoline touches the hole, air stops, creating suction that snaps a mechanical valve shut.",
+          "Yet despite this clever engineering, station owners barely profit at the pump.",
+          "On a roughly three-dollar-fifty gallon, crude oil, refining, and taxes eat up almost everything.",
+          "Stations average just about five to seven cents of net profit per gallon, making real money on convenience store snacks.",
+          "Follow to discover the hidden mechanics and money behind everyday life."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "fueling car",
+          "gas station convenience store"
+        ],
+        "steps": [
+          "Air creates vacuum",
+          "Fuel blocks hole",
+          "Mechanical valve trips"
+        ],
+        "price": {
+          "label": "Retailer profit per gallon about",
+          "value": 0.05,
+          "prefix": "$",
+          "suffix": "/gal"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-11-29-s1/short.mp4",
+        "title": "How Gas Pumps Stop Automatically (And Their Tiny Profit)",
+        "description": "Gas pump nozzles use pure fluid physics rather than microchips to prevent overflows. Here is how the mechanical Venturi tube works and why station owners make just pennies on every gallon sold.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#gasstation",
+          "#economics"
+        ],
+        "script": [
+          "Gas pumps shut off using zero electronics.",
+          "Inside the nozzle tip sits a tiny pipe called a Venturi tube.",
+          "As fuel flows, it constantly pulls air through this tube like a vacuum.",
+          "The second gasoline touches the hole, air stops, creating suction that snaps a mechanical valve shut.",
+          "Yet despite this clever engineering, station owners barely profit at the pump.",
+          "On a roughly three-dollar-fifty gallon, crude oil, refining, and taxes eat up almost everything.",
+          "Stations average just about five to seven cents of net profit per gallon, making real money on convenience store snacks.",
+          "Follow to discover the hidden mechanics and money behind everyday life."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "gbbwYlnSTtU",
+          "url": "https://youtube.com/shorts/gbbwYlnSTtU"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Touchless Car Washes Work (And Earn $18 Per 3 Minutes)",
+        "hook": "Laser sensors map your car in seconds, using just $1.80 of utilities to bill you eighteen bucks.",
+        "angle": "Explain ultrasonic mapping, chemical titration, and high-pressure oscillating water jets. Reveal the operating costs versus the 80%+ gross margins that make car washes an investor favorite."
+      },
+      "day": "2026-11-29-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Hotel Room Keycards Work (And Cost Hotels Only $0.10)",
+        "hook": "Tap your plastic card and the door clicks open—here is why hotels do not care if you steal them.",
+        "angle": "Detail the passive 13.56 MHz RFID chip communication and cryptographic time-stamping inside hotel locks. Reveal the wholesale cost of $0.10 per card against the multi-thousand-dollar lock maintenance budget."
+      },
+      "day": "2026-11-29-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Highway Toll Readers Work (And Collect $4 Billion)",
+        "hook": "Driving at 70 miles per hour triggers an overhead radio burst that instantly extracts your cash.",
+        "angle": "Unpack how 915 MHz transponders mirror radio signals back to gantries in under 10 milliseconds without active power. Outline the balance sheet of toll authorities processing billions annually."
+      },
+      "day": "2026-11-29-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a 3-Second Credit Card Swipe Works (And Divides a $100 Bill)",
+        "hook": "In the three seconds between tapping your card and seeing 'Approved,' your transaction travels 12,000 miles through four separate corporations.",
+        "angle": "Explores the full lifecycle of a transaction across five detailed chapters: POS EMV chip tokenization, card network packet routing (Visa/Mastercard), issuing bank fraud scoring and ledger settlement. Concludes with a forensic fee breakdown showing who takes which cut of the $2.50 merchant processing fee on every $100 spent."
+      },
+      "day": "2026-11-29-long"
+    }
+  },
+  "plan_message_id": 25
+}
