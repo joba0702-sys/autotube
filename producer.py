@@ -19,7 +19,7 @@ PEXELS_URL = "https://api.pexels.com/videos/search"
 PIXABAY_URL = "https://pixabay.com/api/videos/"
 VOICE = "en-US-AndrewNeural"
 MAX_DURATION = 59.0
-MAX_WORDS = 140
+MAX_WORDS = 110
 DISCLAIMER = "For education only. Prices are approximate US figures and vary."
 DEADLINE_HOUR_UTC = 9  # 12:00 MSK
 FORCE_STYLE = "FontName=DejaVu Sans,FontSize=14,Bold=1,Alignment=2,MarginV=80,Outline=2"
@@ -77,7 +77,7 @@ def _script_prompt(cfg, topic: dict, feedback: str = "") -> str:
         f"Topic: {topic.get('title', '')}\nHook idea: {topic.get('hook', '')}\nAngle: {topic.get('angle', '')}\n\n"
         "Requirements:\n"
         "- English, conversational, spoken by one narrator.\n"
-        f"- 6 to 9 short sentences in \"lines\", TOTAL at most {MAX_WORDS} words (aim for 100-130).\n"
+        f"- 6 to 9 short sentences in \"lines\", TOTAL at most {MAX_WORDS} words (aim for 80-100, about 35 seconds spoken). First line = the hook, under 10 words.\n"
         "- Line 1 is the hook; the last line is a call to action (follow / comment).\n"
         "- Format: explain in plain words HOW the thing works (the key mechanism, step by step), then WHAT IT COSTS "
         "or the money behind it (price, running cost, who earns what). Use realistic US figures and say "
