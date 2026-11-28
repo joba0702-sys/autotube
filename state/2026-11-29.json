@@ -84,7 +84,76 @@
         "hook": "Laser sensors map your car in seconds, using just $1.80 of utilities to bill you eighteen bucks.",
         "angle": "Explain ultrasonic mapping, chemical titration, and high-pressure oscillating water jets. Reveal the operating costs versus the 80%+ gross margins that make car washes an investor favorite."
       },
-      "day": "2026-11-29-s2"
+      "day": "2026-11-29-s2",
+      "script": {
+        "title": "How Touchless Car Washes Make 18 Dollars in 3 Minutes",
+        "description": "Ever wonder how touchless car washes clean your vehicle without touching it? We break down the laser mapping technology, chemical costs, and the high profit margins behind this automated cash cow.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#carwash",
+          "#howitworks",
+          "#money"
+        ],
+        "lines": [
+          "Lasers map your car in seconds.",
+          "Ultrasonic sensors scan your vehicle's exact contours to guide the robotic spray arms.",
+          "Next, automated pumps mix water with about twenty cents worth of specialized detergents.",
+          "High-pressure oscillating jets blast away dirt without a single physical brush touching the paint.",
+          "The whole cycle takes roughly three minutes and costs the owner about one dollar and eighty cents in utilities.",
+          "Yet customers typically pay eighteen dollars for the wash.",
+          "That math explains why private equity firms are quietly buying up automated car washes nationwide.",
+          "Drop a comment with what we should break down next."
+        ],
+        "search_terms": [
+          "touchless car wash laser",
+          "automatic car wash spray",
+          "car wash robotics interior"
+        ],
+        "steps": [
+          "Laser mapping scan",
+          "Chemical detergent mix",
+          "High pressure wash"
+        ],
+        "price": {
+          "label": "Average wash profit is about",
+          "value": 16.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-11-29-s2/short.mp4",
+        "title": "How Touchless Car Washes Make 18 Dollars in 3 Minutes",
+        "description": "Ever wonder how touchless car washes clean your vehicle without touching it? We break down the laser mapping technology, chemical costs, and the high profit margins behind this automated cash cow.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#carwash",
+          "#howitworks",
+          "#money"
+        ],
+        "script": [
+          "Lasers map your car in seconds.",
+          "Ultrasonic sensors scan your vehicle's exact contours to guide the robotic spray arms.",
+          "Next, automated pumps mix water with about twenty cents worth of specialized detergents.",
+          "High-pressure oscillating jets blast away dirt without a single physical brush touching the paint.",
+          "The whole cycle takes roughly three minutes and costs the owner about one dollar and eighty cents in utilities.",
+          "Yet customers typically pay eighteen dollars for the wash.",
+          "That math explains why private equity firms are quietly buying up automated car washes nationwide.",
+          "Drop a comment with what we should break down next."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "hBdLZW0Y0N4",
+          "url": "https://youtube.com/shorts/hBdLZW0Y0N4"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
