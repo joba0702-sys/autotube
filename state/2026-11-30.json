@@ -1,0 +1,115 @@
+{
+  "day": "2026-11-30",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Vending Machines Pocket a 300% Markup",
+        "hook": "You just paid $2.50 for a soda that cost the owner less than 60 cents.",
+        "angle": "Explain how mechanical coil dispensers work and break down the supply chain costs, slotting fees, and profit margins for the operator."
+      },
+      "day": "2026-11-30-s1",
+      "script": {
+        "title": "The Real Math Behind Vending Machine Markups",
+        "description": "Ever wonder how vending machines actually work and why a soda costs $2.50? We break down the dispensing mechanism, wholesale costs, and location commissions behind the business.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#howitworks",
+          "#money",
+          "#vendingmachine"
+        ],
+        "lines": [
+          "That $2.50 soda cost the operator under 60 cents.",
+          "When you pay, an electric motor spins a steel coil exactly 360 degrees.",
+          "Infrared beams verify the item actually drops, preventing the dreaded stuck can.",
+          "Operators buy sodas in bulk for roughly 55 cents each.",
+          "However, locations often take a 15 to 25 percent commission on gross sales.",
+          "Factoring in electricity and credit card fees, net profit per can is about a dollar.",
+          "A decent used machine costs about $2,500, often paying itself off within a year.",
+          "Follow to see what everyday businesses really cost to run."
+        ],
+        "search_terms": [
+          "vending machine coil",
+          "vending machine dispensing soda",
+          "restocking vending machine"
+        ],
+        "steps": [
+          "Payment triggers motor",
+          "Coil rotates item",
+          "Infrared verifies drop"
+        ],
+        "price": {
+          "label": "Used vending machine costs about",
+          "value": 2500.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-11-30-s1/short.mp4",
+        "title": "The Real Math Behind Vending Machine Markups",
+        "description": "Ever wonder how vending machines actually work and why a soda costs $2.50? We break down the dispensing mechanism, wholesale costs, and location commissions behind the business.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#howitworks",
+          "#money",
+          "#vendingmachine"
+        ],
+        "script": [
+          "That $2.50 soda cost the operator under 60 cents.",
+          "When you pay, an electric motor spins a steel coil exactly 360 degrees.",
+          "Infrared beams verify the item actually drops, preventing the dreaded stuck can.",
+          "Operators buy sodas in bulk for roughly 55 cents each.",
+          "However, locations often take a 15 to 25 percent commission on gross sales.",
+          "Factoring in electricity and credit card fees, net profit per can is about a dollar.",
+          "A decent used machine costs about $2,500, often paying itself off within a year.",
+          "Follow to see what everyday businesses really cost to run."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "IYMhffKuumE",
+          "url": "https://youtube.com/shorts/IYMhffKuumE"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Gas Pumps Calculate Your $50 Fill-Up",
+        "hook": "Ever wonder how that little spinning meter inside the gas pump knows the exact penny?",
+        "angle": "Demystify the internal positive displacement flow meter and pulser, then reveal how credit card processing fees and station margins eat up your payment."
+      },
+      "day": "2026-11-30-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Toll Roads Collect $15 in 2 Seconds",
+        "hook": "You drive under an open-road toll at 75 mph, but who actually gets your $15?",
+        "angle": "Show how RFID transponder and license-plate camera tech works instantly, and map out where the toll money goes: operations, debt service, and private contractors."
+      },
+      "day": "2026-11-30-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Hotel Key Cards Hack Your Room for $0.05",
+        "hook": "That little plastic hotel key card costs a nickel to make, but it holds serious power.",
+        "angle": "Explain how RFID and magnetic stripe encryption open doors without internet, and look at the massive markup hotels pay for property management software."
+      },
+      "day": "2026-11-30-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a $10 Tap of Your Credit Card Travels Around the World in 2 Seconds",
+        "hook": "You tap your card for a morning coffee and walk away, but a invisible financial relay race just triggered across five different companies.",
+        "angle": "This deep dive breaks down the entire transaction journey from point-of-sale terminal to issuing bank. Chapters will cover: 1. The NFC handshake and terminal encryption; 2. Payment gateways and payment processors; 3. Card networks (Visa/Mastercard) and interchange fees; 4. The exact breakdown of who pockets every fraction of your $3.00 coffee purchase."
+      },
+      "day": "2026-11-30-long"
+    }
+  },
+  "plan_message_id": 44
+}
