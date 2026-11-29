@@ -234,7 +234,74 @@
         "hook": "Driving at 70 miles per hour triggers an overhead radio burst that instantly extracts your cash.",
         "angle": "Unpack how 915 MHz transponders mirror radio signals back to gantries in under 10 milliseconds without active power. Outline the balance sheet of toll authorities processing billions annually."
       },
-      "day": "2026-11-29-s4"
+      "day": "2026-11-29-s4",
+      "script": {
+        "title": "How Highway Toll Readers Steal Your Cash at 70 MPH",
+        "description": "Discover the invisible radio technology that lets highway tolls instantly extract money from your car at highway speeds. We break down the passive transponder physics and the staggering four billion dollar annual revenue.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#tollpass",
+          "#money",
+          "#tech"
+        ],
+        "lines": [
+          "Driving at seventy miles per hour triggers an invisible radio burst.",
+          "Your windshield transponder contains no battery at all.",
+          "The overhead gantry beams a nine-hundred megahertz signal down.",
+          "Your sticker antenna instantly reflects that exact frequency back.",
+          "The whole handshake happens in under ten milliseconds.",
+          "State authorities collect roughly four billion dollars every single year this way.",
+          "Drop a comment with the most expensive toll road you refuse to drive on."
+        ],
+        "search_terms": [
+          "highway toll gantry overhead",
+          "car driving fast highway dashboard",
+          "electronic toll pass windshield"
+        ],
+        "steps": [
+          "Gantry beams signal",
+          "Transponder reflects wave",
+          "Toll is charged"
+        ],
+        "price": {
+          "label": "Annual US toll revenue is about",
+          "value": 4000000000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-11-29-s4/short.mp4",
+        "title": "How Highway Toll Readers Steal Your Cash at 70 MPH",
+        "description": "Discover the invisible radio technology that lets highway tolls instantly extract money from your car at highway speeds. We break down the passive transponder physics and the staggering four billion dollar annual revenue.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#tollpass",
+          "#money",
+          "#tech"
+        ],
+        "script": [
+          "Driving at seventy miles per hour triggers an invisible radio burst.",
+          "Your windshield transponder contains no battery at all.",
+          "The overhead gantry beams a nine-hundred megahertz signal down.",
+          "Your sticker antenna instantly reflects that exact frequency back.",
+          "The whole handshake happens in under ten milliseconds.",
+          "State authorities collect roughly four billion dollars every single year this way.",
+          "Drop a comment with the most expensive toll road you refuse to drive on."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "uOTiwhpZ-40",
+          "url": "https://youtube.com/shorts/uOTiwhpZ-40"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
