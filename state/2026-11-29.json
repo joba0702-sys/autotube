@@ -424,5 +424,82 @@
   "plan_message_id": 25,
   "errors": [
     "long: No module named 'PIL'"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 244,
+      "video_count": 6,
+      "videos": [
+        {
+          "id": "uOTiwhpZ-40",
+          "title": "How Highway Toll Readers Steal Your Cash at 70 MPH #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-11-29T15:32:53Z"
+        },
+        {
+          "id": "tjb6cn7Lr3k",
+          "title": "Why Hotels Actually Want You To Keep Their Room Keys #shorts",
+          "views": 253,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-11-29T01:10:37Z"
+        },
+        {
+          "id": "mpM4b7G0Lj0",
+          "title": "The Insane Economics Behind Touchless Car Washes #shorts",
+          "views": 118,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-11-28T19:39:38Z"
+        },
+        {
+          "id": "NRzNaA8qN6M",
+          "title": "Where Your Checked Bag Actually Goes #shorts",
+          "views": 157,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-11-28T17:39:20Z"
+        },
+        {
+          "id": "4YpqeuRePtw",
+          "title": "How ATMs Never Double-Count Cash (and Who Gets That $3 Fee) #shorts",
+          "views": 37,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-11-28T11:57:02Z"
+        },
+        {
+          "id": "P-99MaS1gi4",
+          "title": "How Coinstar Actually Sorts Coins (And Takes 12%) #shorts",
+          "views": 53,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-11-27T22:45:39Z"
+        },
+        {
+          "id": "QXkJvWIgBA8",
+          "title": "The Secret Way to Move Leftover 529 Funds into a Roth IRA #shorts",
+          "views": 7,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-11-27T22:00:36Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "tjb6cn7Lr3k",
+      "title": "Why Hotels Actually Want You To Keep Their Room Keys #shorts",
+      "views": 253,
+      "likes": 2,
+      "comments": 0,
+      "published": "2026-11-29T01:10:37Z"
+    }
+  }
 }
