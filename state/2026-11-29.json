@@ -161,7 +161,72 @@
         "hook": "Tap your plastic card and the door clicks open—here is why hotels do not care if you steal them.",
         "angle": "Detail the passive 13.56 MHz RFID chip communication and cryptographic time-stamping inside hotel locks. Reveal the wholesale cost of $0.10 per card against the multi-thousand-dollar lock maintenance budget."
       },
-      "day": "2026-11-29-s3"
+      "day": "2026-11-29-s3",
+      "script": {
+        "title": "Why Hotels Actually Want You To Keep Their Room Keys",
+        "description": "Ever wonder how those plastic hotel keycards actually unlock your door? We break down the hidden tech and the surprisingly cheap manufacturing cost behind them.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#hotelsecrets",
+          "#howitworks",
+          "#travelhacks",
+          "#money"
+        ],
+        "lines": [
+          "Keep your hotel key and nobody cares.",
+          "Inside that plastic is a tiny copper antenna and a microchip.",
+          "When you tap, it broadcasts a unique radio frequency to the door lock.",
+          "The lock instantly verifies an encrypted time-stamp before clicking open.",
+          "Those disposable cards cost the hotel about ten cents each wholesale.",
+          "Drop a follow to learn how everyday things are really priced."
+        ],
+        "search_terms": [
+          "hotel room keycard swipe",
+          "rfid chip macro shot",
+          "hotel door electronic lock"
+        ],
+        "steps": [
+          "Antenna powers chip",
+          "Radio frequency broadcast",
+          "Encrypted lock opens"
+        ],
+        "price": {
+          "label": "Wholesale cost per card is about",
+          "value": 0.1,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-11-29-s3/short.mp4",
+        "title": "Why Hotels Actually Want You To Keep Their Room Keys",
+        "description": "Ever wonder how those plastic hotel keycards actually unlock your door? We break down the hidden tech and the surprisingly cheap manufacturing cost behind them.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#hotelsecrets",
+          "#howitworks",
+          "#travelhacks",
+          "#money"
+        ],
+        "script": [
+          "Keep your hotel key and nobody cares.",
+          "Inside that plastic is a tiny copper antenna and a microchip.",
+          "When you tap, it broadcasts a unique radio frequency to the door lock.",
+          "The lock instantly verifies an encrypted time-stamp before clicking open.",
+          "Those disposable cards cost the hotel about ten cents each wholesale.",
+          "Drop a follow to learn how everyday things are really priced."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "tjb6cn7Lr3k",
+          "url": "https://youtube.com/shorts/tjb6cn7Lr3k"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
