@@ -84,7 +84,76 @@
         "hook": "Ever wonder how that little spinning meter inside the gas pump knows the exact penny?",
         "angle": "Demystify the internal positive displacement flow meter and pulser, then reveal how credit card processing fees and station margins eat up your payment."
       },
-      "day": "2026-11-30-s2"
+      "day": "2026-11-30-s2",
+      "script": {
+        "title": "The Secret Machine Inside Gas Pumps (and Who Gets Your $50)",
+        "description": "Ever wonder how gas pumps track fuel down to the exact penny? Discover how an internal flow meter works and why station owners barely make a profit on your fill-up.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#gasstation",
+          "#howthingswork",
+          "#economics",
+          "#money",
+          "#shorts"
+        ],
+        "lines": [
+          "How does a gas pump count every single penny?",
+          "Inside, fuel flows through a positive displacement meter.",
+          "Physical chambers push a tiny wheel mounted with magnets.",
+          "A sensor called a pulser translates those rotations into digital cents on the screen.",
+          "Yet when you tap your card for fifty dollars, the station barely wins.",
+          "Crude oil, refining, and taxes swallow about eighty-five percent of that total.",
+          "Credit card swipe fees eat roughly a dollar, leaving the owner around seventy cents in net profit.",
+          "Follow to see the real cost behind everyday things."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "internal flow meter",
+          "paying at gas pump"
+        ],
+        "steps": [
+          "Chambers measure fuel volume",
+          "Pulser converts to cents",
+          "Swipe fees cut profit"
+        ],
+        "price": {
+          "label": "New pump dispenser costs roughly",
+          "value": 20000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-11-30-s2/short.mp4",
+        "title": "The Secret Machine Inside Gas Pumps (and Who Gets Your $50)",
+        "description": "Ever wonder how gas pumps track fuel down to the exact penny? Discover how an internal flow meter works and why station owners barely make a profit on your fill-up.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#gasstation",
+          "#howthingswork",
+          "#economics",
+          "#money",
+          "#shorts"
+        ],
+        "script": [
+          "How does a gas pump count every single penny?",
+          "Inside, fuel flows through a positive displacement meter.",
+          "Physical chambers push a tiny wheel mounted with magnets.",
+          "A sensor called a pulser translates those rotations into digital cents on the screen.",
+          "Yet when you tap your card for fifty dollars, the station barely wins.",
+          "Crude oil, refining, and taxes swallow about eighty-five percent of that total.",
+          "Credit card swipe fees eat roughly a dollar, leaving the owner around seventy cents in net profit.",
+          "Follow to see the real cost behind everyday things."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "0ilDtPalQJk",
+          "url": "https://youtube.com/shorts/0ilDtPalQJk"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
