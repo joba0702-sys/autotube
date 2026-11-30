@@ -161,7 +161,74 @@
         "hook": "You drive under an open-road toll at 75 mph, but who actually gets your $15?",
         "angle": "Show how RFID transponder and license-plate camera tech works instantly, and map out where the toll money goes: operations, debt service, and private contractors."
       },
-      "day": "2026-11-30-s3"
+      "day": "2026-11-30-s3",
+      "script": {
+        "title": "Where Your $15 Highway Toll Actually Goes",
+        "description": "Driving under an open-road toll gantry takes less than two seconds, but the money trail behind it is massive. Discover how high-speed toll tech works and who keeps the cash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#infrastructure",
+          "#technology",
+          "#money",
+          "#transportation"
+        ],
+        "lines": [
+          "Who really gets your toll money at 75 mph?",
+          "Overhead antennas ping your windshield transponder in milliseconds.",
+          "No transponder? High-speed cameras snap your plate and match DMV records instantly.",
+          "Surprising fact: roughly 10% of that toll pays for the collection tech itself.",
+          "Another 50% often goes toward paying off billions in highway construction bonds.",
+          "Maintenance takes about 30%, leaving private management firms to pocket the remaining profits.",
+          "Follow for more hidden costs behind everyday life."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "ezpass transponder windshield",
+          "traffic surveillance camera"
+        ],
+        "steps": [
+          "Antenna reads transponder",
+          "Camera matches plate",
+          "Revenue pays bonds"
+        ],
+        "price": {
+          "label": "One toll gantry costs roughly",
+          "value": 2500000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-11-30-s3/short.mp4",
+        "title": "Where Your $15 Highway Toll Actually Goes",
+        "description": "Driving under an open-road toll gantry takes less than two seconds, but the money trail behind it is massive. Discover how high-speed toll tech works and who keeps the cash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#infrastructure",
+          "#technology",
+          "#money",
+          "#transportation"
+        ],
+        "script": [
+          "Who really gets your toll money at 75 mph?",
+          "Overhead antennas ping your windshield transponder in milliseconds.",
+          "No transponder? High-speed cameras snap your plate and match DMV records instantly.",
+          "Surprising fact: roughly 10% of that toll pays for the collection tech itself.",
+          "Another 50% often goes toward paying off billions in highway construction bonds.",
+          "Maintenance takes about 30%, leaving private management firms to pocket the remaining profits.",
+          "Follow for more hidden costs behind everyday life."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "T_aBNMCuvg0",
+          "url": "https://youtube.com/shorts/T_aBNMCuvg0"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
