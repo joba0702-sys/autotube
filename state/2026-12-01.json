@@ -1,0 +1,115 @@
+{
+  "day": "2026-12-01",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Detect Full Tanks (And Why Stations Make $0.05)",
+        "hook": "That little click when your tank is full uses zero electronics—and the gas station made five cents.",
+        "angle": "Explains the purely mechanical Venturi effect inside the fuel nozzle that shuts off fuel flow automatically. Then breaks down a gallon's economics, showing how fuel wholesale costs, taxes, and card fees leave station operators with barely $0.03 to $0.07 profit per gallon."
+      },
+      "day": "2026-12-01-s1",
+      "script": {
+        "title": "How Gas Pumps Click Off (And Make Five Cents)",
+        "description": "Discover the mechanical trick inside fuel nozzles that automatically stops spills without any electricity. We also break down where your gas money actually goes and why stations make almost nothing on fuel.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#engineering",
+          "#gasstation"
+        ],
+        "lines": [
+          "That gas pump click uses zero electronics.",
+          "Inside the nozzle, a tiny tube pulls in air using the Venturi effect.",
+          "The rushing gasoline creates a vacuum that steadily breathes air through the tip.",
+          "When rising fuel blocks that hole, suction spikes and instantly trips a mechanical shutoff valve.",
+          "It’s pure fluid dynamics—and on that gallon, the station made almost nothing.",
+          "After crude costs, refining, taxes, and card fees, operators keep roughly five cents a gallon.",
+          "That's why gas stations actually make their real money selling chips and soda inside.",
+          "Follow for the hidden economics behind everyday things."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "fueling car",
+          "gas station snacks"
+        ],
+        "steps": [
+          "Vacuum pulls air",
+          "Fuel blocks hole",
+          "Suction trips valve"
+        ],
+        "price": {
+          "label": "Station profit per gallon",
+          "value": 0.05,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-01-s1/short.mp4",
+        "title": "How Gas Pumps Click Off (And Make Five Cents)",
+        "description": "Discover the mechanical trick inside fuel nozzles that automatically stops spills without any electricity. We also break down where your gas money actually goes and why stations make almost nothing on fuel.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#engineering",
+          "#gasstation"
+        ],
+        "script": [
+          "That gas pump click uses zero electronics.",
+          "Inside the nozzle, a tiny tube pulls in air using the Venturi effect.",
+          "The rushing gasoline creates a vacuum that steadily breathes air through the tip.",
+          "When rising fuel blocks that hole, suction spikes and instantly trips a mechanical shutoff valve.",
+          "It’s pure fluid dynamics—and on that gallon, the station made almost nothing.",
+          "After crude costs, refining, taxes, and card fees, operators keep roughly five cents a gallon.",
+          "That's why gas stations actually make their real money selling chips and soda inside.",
+          "Follow for the hidden economics behind everyday things."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "-q_CTg0LDd8",
+          "url": "https://youtube.com/shorts/-q_CTg0LDd8"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Laundromat Washers Work (And Earn Owners $450/Month)",
+        "hook": "Commercial washers weigh 200 pounds more than home units for one reason: surviving eight cycles every day.",
+        "angle": "Covers the heavy cast-iron frames, direct-drive motors, and high-G extraction speeds that allow commercial units to last 15 years. Breaks down the $3.50 vend price against utility costs, water recovery systems, and net monthly returns per barrel."
+      },
+      "day": "2026-12-01-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Toll Readers Track You at 70 MPH (And Bill $0.15 Fees)",
+        "hook": "Drive under an overhead gantry at 70 mph and an antenna reads a 3-cent chip in 0.002 seconds.",
+        "angle": "Breaks down passive 915 MHz RFID transponder technology and automated license-plate recognition optical cameras. Reveals the hidden revenue model: toll authorities, outsourced billing contractors, and the $0.15 per-transaction administrative processing fees."
+      },
+      "day": "2026-12-01-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Airplane Toilets Flush at 300 MPH (And Cost $10,000)",
+        "hook": "Airplane toilets don't use water—they use a 300-mph vacuum differential, and replacing one costs $10,000.",
+        "angle": "Details the vacuum pump differential pressure system and Teflon-coated transfer pipes that eliminate the weight of water tanks. Explains why aviation-grade certification and FAA endurance testing push a single replacement toilet assembly to roughly $10,000."
+      },
+      "day": "2026-12-01-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a 2-Second Card Swipe Moves Money (And Cuts Up 2.8% in Fees)",
+        "hook": "Every time you tap your card for a five-dollar coffee, six different corporations pass your money around in under two seconds—taking a fifteen-cent toll along the way.",
+        "angle": "This video breaks down the full journey of an electronic transaction across five distinct chapters: the hardware NFC handshake and EMV chip tokenization, the high-speed telecom routing to payment gateways, the role of card networks like Visa and Mastercard, and the fraud-checking algorithms inside the issuing bank. It details the exact breakdown of the typical 2.8% merchant swipe fee, mapping who gets what share between payment processors, networks, and credit card rewards programs."
+      },
+      "day": "2026-12-01-long"
+    }
+  },
+  "plan_message_id": 59
+}
