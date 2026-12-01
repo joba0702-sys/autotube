@@ -84,7 +84,74 @@
         "hook": "Commercial washers weigh 200 pounds more than home units for one reason: surviving eight cycles every day.",
         "angle": "Covers the heavy cast-iron frames, direct-drive motors, and high-G extraction speeds that allow commercial units to last 15 years. Breaks down the $3.50 vend price against utility costs, water recovery systems, and net monthly returns per barrel."
       },
-      "day": "2026-12-01-s2"
+      "day": "2026-12-01-s2",
+      "script": {
+        "title": "Why Laundromat Washers Weigh 400 Pounds",
+        "description": "Discover the heavy-duty engineering inside commercial washing machines and how much profit they generate for owners every month. We break down the mechanics and the money behind laundromat equipment.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#laundromat",
+          "#business",
+          "#howthingswork"
+        ],
+        "lines": [
+          "Commercial washers weigh 200 pounds more than home units to survive eight cycles a day.",
+          "Solid cast-iron frames absorb the violent vibration of spinning wet clothes at high speeds.",
+          "Powerful direct-drive motors power through back-to-back loads without burning out.",
+          "Extractors spin up to 1,000 RPM, squeezing out almost all the water before drying.",
+          "A typical cycle costs about $3.50 at the coin drop.",
+          "Electricity and water take roughly $1.00 of that revenue.",
+          "After expenses, a single machine clears about $450 in net profit every month.",
+          "Comment your favorite side hustle idea and follow for more."
+        ],
+        "search_terms": [
+          "commercial washing machine spinning",
+          "laundromat interior rows of washers",
+          "dropping coins into washing machine"
+        ],
+        "steps": [
+          "Heavy iron absorbs vibration",
+          "Direct-drive motor spins",
+          "High-speed water extraction"
+        ],
+        "price": {
+          "label": "One machine makes about",
+          "value": 450.0,
+          "prefix": "$",
+          "suffix": "/month"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-01-s2/short.mp4",
+        "title": "Why Laundromat Washers Weigh 400 Pounds",
+        "description": "Discover the heavy-duty engineering inside commercial washing machines and how much profit they generate for owners every month. We break down the mechanics and the money behind laundromat equipment.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#laundromat",
+          "#business",
+          "#howthingswork"
+        ],
+        "script": [
+          "Commercial washers weigh 200 pounds more than home units to survive eight cycles a day.",
+          "Solid cast-iron frames absorb the violent vibration of spinning wet clothes at high speeds.",
+          "Powerful direct-drive motors power through back-to-back loads without burning out.",
+          "Extractors spin up to 1,000 RPM, squeezing out almost all the water before drying.",
+          "A typical cycle costs about $3.50 at the coin drop.",
+          "Electricity and water take roughly $1.00 of that revenue.",
+          "After expenses, a single machine clears about $450 in net profit every month.",
+          "Comment your favorite side hustle idea and follow for more."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "8B6m-I8kHc0",
+          "url": "https://youtube.com/shorts/8B6m-I8kHc0"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
