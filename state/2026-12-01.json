@@ -159,7 +159,74 @@
         "hook": "Drive under an overhead gantry at 70 mph and an antenna reads a 3-cent chip in 0.002 seconds.",
         "angle": "Breaks down passive 915 MHz RFID transponder technology and automated license-plate recognition optical cameras. Reveals the hidden revenue model: toll authorities, outsourced billing contractors, and the $0.15 per-transaction administrative processing fees."
       },
-      "day": "2026-12-01-s3"
+      "day": "2026-12-01-s3",
+      "script": {
+        "title": "How Highway Toll Readers Track Your Car at 70 MPH",
+        "description": "Ever wonder how highway toll tags get read at highway speeds without slowing you down? We break down the passive RFID tech and the hidden processing fees behind every bill.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#tollpass",
+          "#techexplained",
+          "#howitworks",
+          "#money"
+        ],
+        "lines": [
+          "That toll tag reads at 70 miles per hour in 0.002 seconds.",
+          "An overhead gantry fires a 915 megahertz radio wave straight at your windshield.",
+          "Your passive sticker tag uses that exact energy pulse to bounce its ID code back.",
+          "If the chip fails, high-speed optical cameras snap your license plate instead.",
+          "Private billing contractors process millions of these scans every single day.",
+          "That micro-transaction triggers a hidden administrative fee added straight to your statement.",
+          "Comment your state and let us know how much your daily commute costs."
+        ],
+        "search_terms": [
+          "highway toll gantry overhead",
+          "car driving fast under bridge",
+          "license plate traffic camera"
+        ],
+        "steps": [
+          "Radio wave hits tag",
+          "Chip bounces ID back",
+          "Automated cameras snap plate"
+        ],
+        "price": {
+          "label": "Average administrative processing fee is",
+          "value": 0.15,
+          "prefix": "$",
+          "suffix": " per toll"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-01-s3/short.mp4",
+        "title": "How Highway Toll Readers Track Your Car at 70 MPH",
+        "description": "Ever wonder how highway toll tags get read at highway speeds without slowing you down? We break down the passive RFID tech and the hidden processing fees behind every bill.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#tollpass",
+          "#techexplained",
+          "#howitworks",
+          "#money"
+        ],
+        "script": [
+          "That toll tag reads at 70 miles per hour in 0.002 seconds.",
+          "An overhead gantry fires a 915 megahertz radio wave straight at your windshield.",
+          "Your passive sticker tag uses that exact energy pulse to bounce its ID code back.",
+          "If the chip fails, high-speed optical cameras snap your license plate instead.",
+          "Private billing contractors process millions of these scans every single day.",
+          "That micro-transaction triggers a hidden administrative fee added straight to your statement.",
+          "Comment your state and let us know how much your daily commute costs."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "Uc9T-8j7jx8",
+          "url": "https://youtube.com/shorts/Uc9T-8j7jx8"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
