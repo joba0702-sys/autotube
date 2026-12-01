@@ -234,7 +234,70 @@
         "hook": "Airplane toilets don't use water—they use a 300-mph vacuum differential, and replacing one costs $10,000.",
         "angle": "Details the vacuum pump differential pressure system and Teflon-coated transfer pipes that eliminate the weight of water tanks. Explains why aviation-grade certification and FAA endurance testing push a single replacement toilet assembly to roughly $10,000."
       },
-      "day": "2026-12-01-s4"
+      "day": "2026-12-01-s4",
+      "script": {
+        "title": "Why Airplane Toilets Cost $10,000",
+        "description": "Discover the engineering behind airplane toilets and why a single replacement assembly costs roughly $10,000. Learn how the 300-mph vacuum system saves fuel by ditching heavy water tanks.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#airplanefacts",
+          "#howitworks",
+          "#aviation"
+        ],
+        "lines": [
+          "Ever wonder how airplane toilets actually flush?",
+          "They skip water completely and use a 300-mph vacuum differential.",
+          "Pressing the button opens a flap, sucking waste through Teflon-coated pipes into a holding tank.",
+          "This design removes the massive weight of water tanks, saving airlines thousands in fuel.",
+          "But because of strict FAA endurance testing and aerospace certification, replacing one unit costs roughly $10,000.",
+          "Drop a comment with what everyday object we should check next."
+        ],
+        "search_terms": [
+          "airplane lavatory interior",
+          "commercial airliner cabin",
+          "airplane bathroom flush"
+        ],
+        "steps": [
+          "Button opens flap",
+          "300 mph vacuum",
+          "Teflon pipes transfer"
+        ],
+        "price": {
+          "label": "One replacement toilet costs",
+          "value": 10000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-01-s4/short.mp4",
+        "title": "Why Airplane Toilets Cost $10,000",
+        "description": "Discover the engineering behind airplane toilets and why a single replacement assembly costs roughly $10,000. Learn how the 300-mph vacuum system saves fuel by ditching heavy water tanks.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#airplanefacts",
+          "#howitworks",
+          "#aviation"
+        ],
+        "script": [
+          "Ever wonder how airplane toilets actually flush?",
+          "They skip water completely and use a 300-mph vacuum differential.",
+          "Pressing the button opens a flap, sucking waste through Teflon-coated pipes into a holding tank.",
+          "This design removes the massive weight of water tanks, saving airlines thousands in fuel.",
+          "But because of strict FAA endurance testing and aerospace certification, replacing one unit costs roughly $10,000.",
+          "Drop a comment with what everyday object we should check next."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "1xS6MsUuWx0",
+          "url": "https://youtube.com/shorts/1xS6MsUuWx0"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
