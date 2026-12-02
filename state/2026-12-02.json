@@ -100,5 +100,48 @@
       "comments": 0,
       "published": "2026-12-01T09:28:36Z"
     }
-  }
+  },
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "Why Supermarket Barcode Scanners Cost $2,400 Each",
+        "hook": "That glass checkout window isn't glass—it’s synthetic sapphire, and the dual-laser scanner costs over $2,400.",
+        "angle": "Explains how bi-optic 360-degree laser polygon mirrors read barcodes instantly and why saving 1.5 seconds per scan justifies the steep hardware cost for grocers."
+      },
+      "day": "2026-12-02-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Ice Vending Machines Turn $0.25 Water Into $4,000/Mo",
+        "hook": "This unattended parking lot shack makes 20-pound ice bags for $0.25 and sells them for $3.50.",
+        "angle": "Breaks down the commercial reverse-osmosis and internal bagging mechanisms, detailing how an automated $45,000 kiosk yields 90% gross margins."
+      },
+      "day": "2026-12-02-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "Why Replacing One Escalator Step Costs $1,500",
+        "hook": "Escalators seem basic, but replacing just one die-cast aluminum step costs building owners over $1,500.",
+        "angle": "Covers the precision cleat-comb clearance tolerances required to prevent catastrophic jams and why ongoing mechanical certification adds $20,000 in annual maintenance."
+      },
+      "day": "2026-12-02-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How ATMs Measure Bill Thickness (And Split Your $3.50 Fee)",
+        "hook": "Inside an ATM, mechanical rollers measure bill thickness to 0.001 inches while splitting your $3.50 fee.",
+        "angle": "Details how pick-mechanism optical sensors detect double-dispenses, and how surcharge revenue gets carved up between the independent vault loader, ISO, and bank networks."
+      },
+      "day": "2026-12-02-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How A 3-Second Card Swipe Moves Money (And Who Takes The 3%)",
+        "hook": "In the two seconds after you tap your card, five separate financial institutions carve up your cash before the cashier prints the receipt.",
+        "angle": "The video traces the microsecond path of payment data through POS hardware, payment gateways, card brand rails (Visa/Mastercard), and issuing banks. Chapters cover EMV chip cryptography and tokenization, the high-speed risk-scoring algorithms running in 300 milliseconds, and the exact dollar breakdown of interchange, assessment, and acquirer markup fees on an average $100 purchase."
+      },
+      "day": "2026-12-02-long"
+    }
+  },
+  "plan_message_id": 78
 }
