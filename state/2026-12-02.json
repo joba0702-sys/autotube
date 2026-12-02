@@ -181,7 +181,76 @@
         "hook": "This unattended parking lot shack makes 20-pound ice bags for $0.25 and sells them for $3.50.",
         "angle": "Breaks down the commercial reverse-osmosis and internal bagging mechanisms, detailing how an automated $45,000 kiosk yields 90% gross margins."
       },
-      "day": "2026-12-02-s2"
+      "day": "2026-12-02-s2",
+      "script": {
+        "title": "How This Ice Shack Prints Money",
+        "description": "Discover the economics behind automated ice vending machines. We break down how cheap water turns into high-margin bagged ice in your local parking lot.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#icevending",
+          "#howitworks",
+          "#sidehustle"
+        ],
+        "lines": [
+          "This parking lot shack prints thousands a month.",
+          "Inside, municipal tap water runs through a commercial reverse-osmosis filter.",
+          "An auger drops that purified water into plastic tubing.",
+          "Heated blades seal the bags and a metal arm stacks twenty-pound blocks.",
+          "Making each bag costs roughly twenty-five cents in water and electricity.",
+          "Yet customers routinely pay three-fifty at the outdoor window.",
+          "A forty-five thousand dollar machine can net about four thousand dollars monthly.",
+          "Would you invest in one? Drop a comment below."
+        ],
+        "search_terms": [
+          "ice vending machine exterior",
+          "automated ice bagging mechanism",
+          "reverse osmosis water filtration"
+        ],
+        "steps": [
+          "Filters tap water",
+          "Bag and freeze",
+          "Dispense for cash"
+        ],
+        "price": {
+          "label": "Machine investment cost about",
+          "value": 45000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-02-s2/short.mp4",
+        "title": "How This Ice Shack Prints Money",
+        "description": "Discover the economics behind automated ice vending machines. We break down how cheap water turns into high-margin bagged ice in your local parking lot.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#icevending",
+          "#howitworks",
+          "#sidehustle"
+        ],
+        "script": [
+          "This parking lot shack prints thousands a month.",
+          "Inside, municipal tap water runs through a commercial reverse-osmosis filter.",
+          "An auger drops that purified water into plastic tubing.",
+          "Heated blades seal the bags and a metal arm stacks twenty-pound blocks.",
+          "Making each bag costs roughly twenty-five cents in water and electricity.",
+          "Yet customers routinely pay three-fifty at the outdoor window.",
+          "A forty-five thousand dollar machine can net about four thousand dollars monthly.",
+          "Would you invest in one? Drop a comment below."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "Vr7KK0at5sM",
+          "url": "https://youtube.com/shorts/Vr7KK0at5sM"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
