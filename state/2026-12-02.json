@@ -388,6 +388,7 @@
   },
   "plan_message_id": 78,
   "errors": [
-    "long: No module named 'PIL'"
+    "long: No module named 'PIL'",
+    "short: Gemini HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   ]
 }
