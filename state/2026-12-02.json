@@ -108,7 +108,72 @@
         "hook": "That glass checkout window isn't glass—it’s synthetic sapphire, and the dual-laser scanner costs over $2,400.",
         "angle": "Explains how bi-optic 360-degree laser polygon mirrors read barcodes instantly and why saving 1.5 seconds per scan justifies the steep hardware cost for grocers."
       },
-      "day": "2026-12-02-s1"
+      "day": "2026-12-02-s1",
+      "script": {
+        "title": "Why Supermarket Barcode Scanners Cost $2,400 Each",
+        "description": "Ever wonder why grocery store checkout scanners are so expensive? We break down the sapphire glass and spinning laser mirrors that cost grocers thousands.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#grocerystore",
+          "#howthingswork",
+          "#tech",
+          "#business"
+        ],
+        "lines": [
+          "That checkout window isn't glass—it's synthetic sapphire.",
+          "Inside, a spinning polygon mirror fires dual lasers in a 360-degree pattern.",
+          "This bounces light from every angle to instantly catch any barcode.",
+          "Grocers pay about twenty-four hundred dollars for just one of these units.",
+          "Saving one and a half seconds per customer easily justifies the heavy price tag.",
+          "Drop a comment with what we should break down next!"
+        ],
+        "search_terms": [
+          "grocery checkout scanner laser",
+          "cashier scanning groceries supermarket",
+          "barcode scanner close up"
+        ],
+        "steps": [
+          "Lasers spin rapidly",
+          "Light reads barcode",
+          "System prices item"
+        ],
+        "price": {
+          "label": "One scanner costs about",
+          "value": 2400.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-02-s1/short.mp4",
+        "title": "Why Supermarket Barcode Scanners Cost $2,400 Each",
+        "description": "Ever wonder why grocery store checkout scanners are so expensive? We break down the sapphire glass and spinning laser mirrors that cost grocers thousands.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#grocerystore",
+          "#howthingswork",
+          "#tech",
+          "#business"
+        ],
+        "script": [
+          "That checkout window isn't glass—it's synthetic sapphire.",
+          "Inside, a spinning polygon mirror fires dual lasers in a 360-degree pattern.",
+          "This bounces light from every angle to instantly catch any barcode.",
+          "Grocers pay about twenty-four hundred dollars for just one of these units.",
+          "Saving one and a half seconds per customer easily justifies the heavy price tag.",
+          "Drop a comment with what we should break down next!"
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "0SbrJC5kUSQ",
+          "url": "https://youtube.com/shorts/0SbrJC5kUSQ"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
