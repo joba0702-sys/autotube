@@ -258,7 +258,74 @@
         "hook": "Escalators seem basic, but replacing just one die-cast aluminum step costs building owners over $1,500.",
         "angle": "Covers the precision cleat-comb clearance tolerances required to prevent catastrophic jams and why ongoing mechanical certification adds $20,000 in annual maintenance."
       },
-      "day": "2026-12-02-s3"
+      "day": "2026-12-02-s3",
+      "script": {
+        "title": "Why One Single Escalator Step Costs $1,500",
+        "description": "Ever wonder why replacing a single escalator step costs as much as a used car? We break down the precision engineering and safety tolerances that make escalator maintenance shockingly expensive.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#escalators",
+          "#engineering",
+          "#howthingswork",
+          "#money"
+        ],
+        "lines": [
+          "That single escalator step costs over $1,500 to replace.",
+          "Escalators rely on a continuous loop of heavy-duty aluminum steps pulled by a hidden drive chain.",
+          "As the stairs reach the top, the treads must align perfectly with a stationary comb plate.",
+          "Even a fraction of a millimeter of wear can cause a catastrophic jam.",
+          "Die-cast manufacturing requires extreme precision to prevent shoes or clothing from getting trapped.",
+          "Building owners also pay roughly $20,000 every year just for mandatory safety certifications and tune-ups.",
+          "Drop a comment with the next everyday machine we should investigate."
+        ],
+        "search_terms": [
+          "escalator steps mechanism",
+          "escalator machinery inside",
+          "escalator comb plate"
+        ],
+        "steps": [
+          "Steps loop continuously",
+          "Treads clear combs",
+          "Drive chain pulls"
+        ],
+        "price": {
+          "label": "One replacement step costs about",
+          "value": 1500.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-02-s3/short.mp4",
+        "title": "Why One Single Escalator Step Costs $1,500",
+        "description": "Ever wonder why replacing a single escalator step costs as much as a used car? We break down the precision engineering and safety tolerances that make escalator maintenance shockingly expensive.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#escalators",
+          "#engineering",
+          "#howthingswork",
+          "#money"
+        ],
+        "script": [
+          "That single escalator step costs over $1,500 to replace.",
+          "Escalators rely on a continuous loop of heavy-duty aluminum steps pulled by a hidden drive chain.",
+          "As the stairs reach the top, the treads must align perfectly with a stationary comb plate.",
+          "Even a fraction of a millimeter of wear can cause a catastrophic jam.",
+          "Die-cast manufacturing requires extreme precision to prevent shoes or clothing from getting trapped.",
+          "Building owners also pay roughly $20,000 every year just for mandatory safety certifications and tune-ups.",
+          "Drop a comment with the next everyday machine we should investigate."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "5FkmBqmbEdM",
+          "url": "https://youtube.com/shorts/5FkmBqmbEdM"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
