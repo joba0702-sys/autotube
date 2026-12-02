@@ -1,0 +1,104 @@
+{
+  "day": "2026-12-02",
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 2085,
+      "video_count": 12,
+      "videos": [
+        {
+          "id": "1xS6MsUuWx0",
+          "title": "Why Airplane Toilets Cost $10,000 #shorts",
+          "views": 884,
+          "likes": 3,
+          "comments": 0,
+          "published": "2026-12-01T09:28:36Z"
+        },
+        {
+          "id": "Uc9T-8j7jx8",
+          "title": "How Highway Toll Readers Track Your Car at 70 MPH #shorts",
+          "views": 124,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-12-01T07:39:59Z"
+        },
+        {
+          "id": "8B6m-I8kHc0",
+          "title": "Why Laundromat Washers Weigh 400 Pounds #shorts",
+          "views": 192,
+          "likes": 4,
+          "comments": 0,
+          "published": "2026-12-01T04:47:17Z"
+        },
+        {
+          "id": "-q_CTg0LDd8",
+          "title": "How Gas Pumps Click Off (And Make Five Cents) #shorts",
+          "views": 159,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-01T00:00:23Z"
+        },
+        {
+          "id": "T_aBNMCuvg0",
+          "title": "Where Your $15 Highway Toll Actually Goes #shorts",
+          "views": 216,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-11-30T02:02:04Z"
+        },
+        {
+          "id": "IYMhffKuumE",
+          "title": "The Real Math Behind Vending Machine Markups #shorts",
+          "views": 632,
+          "likes": 8,
+          "comments": 0,
+          "published": "2026-11-29T21:51:14Z"
+        },
+        {
+          "id": "uOTiwhpZ-40",
+          "title": "How Toll Readers Charge You at 70 MPH (And Who Gets $4B) #shorts",
+          "views": 214,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-11-29T15:32:53Z"
+        },
+        {
+          "id": "tjb6cn7Lr3k",
+          "title": "Why Hotels Actually Want You To Keep Their Room Keys #shorts",
+          "views": 320,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-11-29T01:10:37Z"
+        },
+        {
+          "id": "mpM4b7G0Lj0",
+          "title": "The Insane Economics Behind Touchless Car Washes #shorts",
+          "views": 143,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-11-28T19:39:38Z"
+        },
+        {
+          "id": "NRzNaA8qN6M",
+          "title": "Where Your Checked Bag Actually Goes #shorts",
+          "views": 256,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-11-28T17:39:20Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "1xS6MsUuWx0",
+      "title": "Why Airplane Toilets Cost $10,000 #shorts",
+      "views": 884,
+      "likes": 3,
+      "comments": 0,
+      "published": "2026-12-01T09:28:36Z"
+    }
+  }
+}
