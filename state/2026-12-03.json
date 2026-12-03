@@ -100,5 +100,48 @@
       "comments": 0,
       "published": "2026-12-01T09:28:36Z"
     }
-  }
+  },
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "Why Fast Food Headsets Cost $1,800 Each #shorts",
+        "hook": "These cheap-looking plastic drive-thru headsets look like toys, but replacing just one costs upwards of $1,800.",
+        "angle": "Explains the industrial-grade DECT anti-interference frequencies and military noise-filtering tech required to hear orders over diesel engines. Breaks down how monopoly suppliers like HME dominate fast-food franchises with hardware and recurring support contracts."
+      },
+      "day": "2026-12-03-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "Why Traffic Light Cabinets Cost $40,000 #shorts",
+        "hook": "That boring silver box sitting on your street corner quietly costs more than a brand-new Tesla.",
+        "angle": "Unpacks the fail-safe 'conflict monitor unit' inside traffic cabinets that physically prevents catastrophic dual-green lights. Reveals municipal procurement pricing and why hardening electronics against extreme weather and crashes drives the bill to $40,000."
+      },
+      "day": "2026-12-03-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "Why Hotel Keycard Door Locks Cost $650 Each #shorts",
+        "hook": "Swiping into your hotel room feels basic, but outfitting a 200-room hotel with these locks costs $130,000.",
+        "angle": "Explains how offline RFID locks calculate expiration times without needing constant Wi-Fi connections to prevent hackable master overrides. Shows how hardware giants like Assa Abloy lock hotel chains into massive upfront fees and proprietary software licenses."
+      },
+      "day": "2026-12-03-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "Why Bowling Alley Pinsetters Cost $45,000 Each #shorts",
+        "hook": "Behind the pins sits a 3,000-pound mechanical monster with 4,000 moving parts that reset pins in seconds.",
+        "angle": "Breaks down the mechanical engineering of vintage Brunswick and AMF pinsetters built to withstand 16-pound bowling ball impacts 100,000 times a year. Details the heavy maintenance costs, lane technician wages, and why alleys spend $45,000 per lane rather than replacing them."
+      },
+      "day": "2026-12-03-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The Secret $10 Trillion Machine Behind Every 2-Second Card Swipe",
+        "hook": "When you tap your credit card at checkout, your money races through five institutions across the country in 1.4 seconds—leaving behind a multi-billion-dollar toll.",
+        "angle": "Chapters trace the physical and digital lifecycle of a payment: POS terminal hardware encryption, merchant acquiring banks, Visa and Mastercard payment rails, and issuing bank fraud engines. It explains the exact breakdown of the 2.5% interchange fee on every dollar, why grocery stores hate debit networks, and who actually absorbs the financial hit during credit card fraud chargebacks."
+      },
+      "day": "2026-12-03-long"
+    }
+  },
+  "plan_message_id": 94
 }
