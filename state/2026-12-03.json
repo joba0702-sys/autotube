@@ -181,7 +181,74 @@
         "hook": "That boring silver box sitting on your street corner quietly costs more than a brand-new Tesla.",
         "angle": "Unpacks the fail-safe 'conflict monitor unit' inside traffic cabinets that physically prevents catastrophic dual-green lights. Reveals municipal procurement pricing and why hardening electronics against extreme weather and crashes drives the bill to $40,000."
       },
-      "day": "2026-12-03-s2"
+      "day": "2026-12-03-s2",
+      "script": {
+        "title": "Why That Boring Street Corner Box Costs More Than A Tesla",
+        "description": "Discover the hidden engineering and massive municipal price tag behind everyday traffic light cabinets. We break down the conflict monitors and rugged hardware that push costs to $40,000.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#trafficlights",
+          "#urbanengineering",
+          "#howitworks",
+          "#publicworks"
+        ],
+        "lines": [
+          "That boring silver box on your street corner quietly costs about forty grand.",
+          "Inside is a computer running your intersection's timing.",
+          "Crucially, it houses a conflict monitor unit that constantly checks voltages.",
+          "If two conflicting green lights try to trigger at once, it instantly trips to flashing red.",
+          "This hardware prevents deadly T-bone crashes.",
+          "Municipal procurement rules and extreme weather hardening drive up the price.",
+          "Drop a comment with the next everyday object we should price out."
+        ],
+        "search_terms": [
+          "traffic light control cabinet open",
+          "street intersection traffic lights",
+          "electrical wiring city street box"
+        ],
+        "steps": [
+          "Monitors line voltage",
+          "Detects conflict signals",
+          "Triggers safety mode"
+        ],
+        "price": {
+          "label": "One complete traffic cabinet costs",
+          "value": 40000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-03-s2/short.mp4",
+        "title": "Why That Boring Street Corner Box Costs More Than A Tesla",
+        "description": "Discover the hidden engineering and massive municipal price tag behind everyday traffic light cabinets. We break down the conflict monitors and rugged hardware that push costs to $40,000.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#trafficlights",
+          "#urbanengineering",
+          "#howitworks",
+          "#publicworks"
+        ],
+        "script": [
+          "That boring silver box on your street corner quietly costs about forty grand.",
+          "Inside is a computer running your intersection's timing.",
+          "Crucially, it houses a conflict monitor unit that constantly checks voltages.",
+          "If two conflicting green lights try to trigger at once, it instantly trips to flashing red.",
+          "This hardware prevents deadly T-bone crashes.",
+          "Municipal procurement rules and extreme weather hardening drive up the price.",
+          "Drop a comment with the next everyday object we should price out."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "VnFBbGPkSrE",
+          "url": "https://youtube.com/shorts/VnFBbGPkSrE"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
