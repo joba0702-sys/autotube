@@ -329,7 +329,72 @@
         "hook": "Behind the pins sits a 3,000-pound mechanical monster with 4,000 moving parts that reset pins in seconds.",
         "angle": "Breaks down the mechanical engineering of vintage Brunswick and AMF pinsetters built to withstand 16-pound bowling ball impacts 100,000 times a year. Details the heavy maintenance costs, lane technician wages, and why alleys spend $45,000 per lane rather than replacing them."
       },
-      "day": "2026-12-03-s4"
+      "day": "2026-12-03-s4",
+      "script": {
+        "title": "Why Bowling Alley Pinsetters Cost $45,000",
+        "description": "Discover the incredible 3,000-pound mechanical engineering behind bowling alley pinsetters and why upgrading lanes costs a fortune.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#bowling",
+          "#engineering",
+          "#howthingswork"
+        ],
+        "lines": [
+          "Behind those bowling pins hides a 3,000-pound mechanical monster.",
+          "When a ball hits, a sweeping bar clears the deck and a metal basket grabs the survivors.",
+          "Then, an overhead carousel sorts the standing pins and lowers them back down in seconds.",
+          "This 4,000-part machine absorbs 16-pound impacts roughly 100,000 times every year.",
+          "Maintenance takes endless hours of skilled mechanic labor to keep gears from seizing.",
+          "That is why a single professional pinsetter unit costs about forty-five thousand dollars.",
+          "Drop a comment with what everyday machine we should look inside next!"
+        ],
+        "search_terms": [
+          "bowling alley pinsetter mechanics",
+          "automatic pinsetter interior",
+          "bowling lane machinery"
+        ],
+        "steps": [
+          "Pins are swept",
+          "Remaining pins grabbed",
+          "Fresh pins reset"
+        ],
+        "price": {
+          "label": "One pinsetter costs about",
+          "value": 45000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-03-s4/short.mp4",
+        "title": "Why Bowling Alley Pinsetters Cost $45,000",
+        "description": "Discover the incredible 3,000-pound mechanical engineering behind bowling alley pinsetters and why upgrading lanes costs a fortune.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#bowling",
+          "#engineering",
+          "#howthingswork"
+        ],
+        "script": [
+          "Behind those bowling pins hides a 3,000-pound mechanical monster.",
+          "When a ball hits, a sweeping bar clears the deck and a metal basket grabs the survivors.",
+          "Then, an overhead carousel sorts the standing pins and lowers them back down in seconds.",
+          "This 4,000-part machine absorbs 16-pound impacts roughly 100,000 times every year.",
+          "Maintenance takes endless hours of skilled mechanic labor to keep gears from seizing.",
+          "That is why a single professional pinsetter unit costs about forty-five thousand dollars.",
+          "Drop a comment with what everyday machine we should look inside next!"
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "gPAXZpOpIVQ",
+          "url": "https://youtube.com/shorts/gPAXZpOpIVQ"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
