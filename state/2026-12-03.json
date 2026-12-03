@@ -256,7 +256,72 @@
         "hook": "Swiping into your hotel room feels basic, but outfitting a 200-room hotel with these locks costs $130,000.",
         "angle": "Explains how offline RFID locks calculate expiration times without needing constant Wi-Fi connections to prevent hackable master overrides. Shows how hardware giants like Assa Abloy lock hotel chains into massive upfront fees and proprietary software licenses."
       },
-      "day": "2026-12-03-s3"
+      "day": "2026-12-03-s3",
+      "script": {
+        "title": "Why Your Hotel Keycard Costs $650",
+        "description": "Ever wonder why hotel locks are so expensive? We break down the hardware costs, offline RFID math, and proprietary software fees that cost a 200-room hotel roughly $130,000.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#hoteltech",
+          "#howthingswork",
+          "#business"
+        ],
+        "lines": [
+          "That hotel keycard lock actually costs about six hundred fifty dollars.",
+          "Swiping your card feels simple, but outfitting a two hundred room hotel runs roughly one hundred thirty thousand dollars.",
+          "Inside, the RFID chip doesn't talk to a central Wi-Fi server.",
+          "Instead, the front desk encoder writes a precise expiration timestamp directly onto the card.",
+          "When tapped, the lock's internal clock reads the encrypted data to grant access safely.",
+          "Hardware giants like Assa Abloy lock chains into this tech, plus steep software licensing fees.",
+          "Would you pay six hundred fifty bucks for a door lock? Let us know below."
+        ],
+        "search_terms": [
+          "hotel door lock rfid",
+          "tapping hotel keycard",
+          "hotel front desk key encoder"
+        ],
+        "steps": [
+          "Card encoded with timestamp",
+          "Lock reads expiration data",
+          "Internal motor grants access"
+        ],
+        "price": {
+          "label": "One hotel door lock costs",
+          "value": 650.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-03-s3/short.mp4",
+        "title": "Why Your Hotel Keycard Costs $650",
+        "description": "Ever wonder why hotel locks are so expensive? We break down the hardware costs, offline RFID math, and proprietary software fees that cost a 200-room hotel roughly $130,000.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#hoteltech",
+          "#howthingswork",
+          "#business"
+        ],
+        "script": [
+          "That hotel keycard lock actually costs about six hundred fifty dollars.",
+          "Swiping your card feels simple, but outfitting a two hundred room hotel runs roughly one hundred thirty thousand dollars.",
+          "Inside, the RFID chip doesn't talk to a central Wi-Fi server.",
+          "Instead, the front desk encoder writes a precise expiration timestamp directly onto the card.",
+          "When tapped, the lock's internal clock reads the encrypted data to grant access safely.",
+          "Hardware giants like Assa Abloy lock chains into this tech, plus steep software licensing fees.",
+          "Would you pay six hundred fifty bucks for a door lock? Let us know below."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "qsQD2xi2jgU",
+          "url": "https://youtube.com/shorts/qsQD2xi2jgU"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
