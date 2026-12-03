@@ -108,7 +108,72 @@
         "hook": "These cheap-looking plastic drive-thru headsets look like toys, but replacing just one costs upwards of $1,800.",
         "angle": "Explains the industrial-grade DECT anti-interference frequencies and military noise-filtering tech required to hear orders over diesel engines. Breaks down how monopoly suppliers like HME dominate fast-food franchises with hardware and recurring support contracts."
       },
-      "day": "2026-12-03-s1"
+      "day": "2026-12-03-s1",
+      "script": {
+        "title": "Why These Plastic Drive-Thru Headsets Cost $1,800",
+        "description": "Ever wonder why fast-food drive-thru headsets look flimsy yet cost a fortune? We break down the heavy-duty tech inside and the monopoly suppliers profiting off every order.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#fastfood",
+          "#business",
+          "#tech",
+          "#money"
+        ],
+        "lines": [
+          "This plastic headset costs about eighteen hundred dollars.",
+          "It uses military-grade noise filters to cut out loud diesel engines.",
+          "Special DECT frequencies prevent interference from nearby Wi-Fi networks.",
+          "A single supplier called HME controls most of the franchise market.",
+          "Restaurants also pay heavy recurring fees for proprietary software and repairs.",
+          "Would you pay luxury prices for this gear? Drop a comment."
+        ],
+        "search_terms": [
+          "drive thru headset",
+          "fast food employee wearing headset",
+          "restaurant drive thru window"
+        ],
+        "steps": [
+          "Filters loud engine noise",
+          "Transmits via secure frequen",
+          "Connects through monopoly so"
+        ],
+        "price": {
+          "label": "One replacement headset costs about",
+          "value": 1800.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-03-s1/short.mp4",
+        "title": "Why These Plastic Drive-Thru Headsets Cost $1,800",
+        "description": "Ever wonder why fast-food drive-thru headsets look flimsy yet cost a fortune? We break down the heavy-duty tech inside and the monopoly suppliers profiting off every order.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#fastfood",
+          "#business",
+          "#tech",
+          "#money"
+        ],
+        "script": [
+          "This plastic headset costs about eighteen hundred dollars.",
+          "It uses military-grade noise filters to cut out loud diesel engines.",
+          "Special DECT frequencies prevent interference from nearby Wi-Fi networks.",
+          "A single supplier called HME controls most of the franchise market.",
+          "Restaurants also pay heavy recurring fees for proprietary software and repairs.",
+          "Would you pay luxury prices for this gear? Drop a comment."
+        ]
+      },
+      "preview_sent": true,
+      "published": {
+        "youtube": {
+          "id": "46nAgPk7q48",
+          "url": "https://youtube.com/shorts/46nAgPk7q48"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
