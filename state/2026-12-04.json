@@ -1,0 +1,104 @@
+{
+  "day": "2026-12-04",
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 5290,
+      "video_count": 19,
+      "videos": [
+        {
+          "id": "gPAXZpOpIVQ",
+          "title": "Why Bowling Alley Pinsetters Cost $45,000 #shorts",
+          "views": 210,
+          "likes": 1,
+          "comments": 1,
+          "published": "2026-12-03T20:59:33Z"
+        },
+        {
+          "id": "qsQD2xi2jgU",
+          "title": "Why Your Hotel Keycard Costs $650 #shorts",
+          "views": 151,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-03T18:46:42Z"
+        },
+        {
+          "id": "VnFBbGPkSrE",
+          "title": "Why That Boring Street Corner Box Costs More Than A Tesla #shorts",
+          "views": 259,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-12-03T16:30:57Z"
+        },
+        {
+          "id": "46nAgPk7q48",
+          "title": "Why These Plastic Drive-Thru Headsets Cost $1,800 #shorts",
+          "views": 93,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-03T13:13:23Z"
+        },
+        {
+          "id": "5FkmBqmbEdM",
+          "title": "Why One Single Escalator Step Costs $1,500 #shorts",
+          "views": 766,
+          "likes": 7,
+          "comments": 0,
+          "published": "2026-12-02T16:15:51Z"
+        },
+        {
+          "id": "Vr7KK0at5sM",
+          "title": "How This Ice Shack Prints Money #shorts",
+          "views": 205,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-02T12:27:11Z"
+        },
+        {
+          "id": "0SbrJC5kUSQ",
+          "title": "Why Supermarket Barcode Scanners Cost $2,400 Each #shorts",
+          "views": 469,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-02T08:36:15Z"
+        },
+        {
+          "id": "1xS6MsUuWx0",
+          "title": "Why Airplane Toilets Cost $10,000 #shorts",
+          "views": 899,
+          "likes": 3,
+          "comments": 0,
+          "published": "2026-12-01T09:28:36Z"
+        },
+        {
+          "id": "Uc9T-8j7jx8",
+          "title": "How Highway Toll Readers Track Your Car at 70 MPH #shorts",
+          "views": 178,
+          "likes": 3,
+          "comments": 0,
+          "published": "2026-12-01T07:39:59Z"
+        },
+        {
+          "id": "8B6m-I8kHc0",
+          "title": "Why Laundromat Washers Weigh 400 Pounds #shorts",
+          "views": 304,
+          "likes": 4,
+          "comments": 0,
+          "published": "2026-12-01T04:47:17Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "1xS6MsUuWx0",
+      "title": "Why Airplane Toilets Cost $10,000 #shorts",
+      "views": 899,
+      "likes": 3,
+      "comments": 0,
+      "published": "2026-12-01T09:28:36Z"
+    }
+  }
+}
