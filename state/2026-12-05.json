@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-05",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Auto-Stop (And Stations Earn Just $0.07/Gal)",
+        "hook": "That click when your gas tank fills uses zero electricity—and the owner makes less than a dime.",
+        "angle": "Explains the pure mechanical Venturi effect inside the nozzle that cuts off fuel when the tank fills. Then breaks down the gas station business model, showing why retail margin is barely 7 cents per gallon after wholesale, taxes, and card fees."
+      },
+      "day": "2026-12-05-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Claw Machines Rig Your Grip (And Keep 80% Profit)",
+        "hook": "Claw machines aren't loose by accident; computer solenoids are legally programmed to drop prizes 80% of attempts.",
+        "angle": "Reveals the electronic voltage regulator that only gives the claw full picking power after a target payout ratio is met. Shows how operators buy $0.40 plush toys and net up to $1,200 monthly per box."
+      },
+      "day": "2026-12-05-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How E-ZPass Scans at 70 MPH (And Tolls Pocket 40%)",
+        "hook": "Your toll transponder has zero battery, yet bills you in milliseconds while private toll operators keep 40% margins.",
+        "angle": "Breaks down passive backscatter RFID technology that draws power from the overhead gantry antenna to transmit your ID instantly. Then exposes the operating costs of automated toll roads and their massive 35-40% EBITDA margins."
+      },
+      "day": "2026-12-05-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How ATMs Detect Fake Cash (And Charge a 600% Markup)",
+        "hook": "Inside an ATM, optical thickness sensors measure five bills per second while operators capture a 600% fee markup.",
+        "angle": "Demonstrates the roller mechanisms and magnetic ink detectors that validate bill authenticity at lightning speed. Details independent ATM ownership economics, where a $0.50 processing cost turns into a $3.50 surcharge."
+      },
+      "day": "2026-12-05-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The 3-Second Life of a Credit Card Swipe: Where Your 3% Cut Actually Goes",
+        "hook": "In the three seconds between tapping your card and hearing the beep, your payment circles the globe while four middlemen split a multi-billion dollar fee.",
+        "angle": "Chapters trace the millisecond journey of transaction tokens moving from POS terminals through merchant acquirers, the Visa/Mastercard processing backbone, and issuing banks. It breaks down the exact math behind the 2.5% to 3.5% swipe fee, contrasting interchange cuts, network assessment fees, and the cost of real-time machine-learning fraud detection. Finally, it explores why wholesale retailers like Costco demand custom discount rates and how cash discount surcharging is reshaping retail pricing."
+      },
+      "day": "2026-12-05-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
