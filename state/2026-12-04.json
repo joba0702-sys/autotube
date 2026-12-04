@@ -108,7 +108,75 @@
         "hook": "That gas pump clicks off automatically using pure physics, but replacing just the nozzle assembly costs $1,400.",
         "angle": "Explains the mechanical Venturi tube vacuum sensor that stops spills without electronics, and breaks down the ruggedized safety breakaway valves that drive up hardware costs."
       },
-      "day": "2026-12-04-s1"
+      "day": "2026-12-04-s1",
+      "script": {
+        "title": "Why This Gas Pump Nozzle Costs $1,400",
+        "description": "Gas pumps don't rely on electronics to stop overflowing your tank; they run on pure fluid dynamics. Here is how the mechanical Venturi tube works and why replacing the whole nozzle assembly costs around $1,400.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#howthingswork",
+          "#mechanics",
+          "#money"
+        ],
+        "lines": [
+          "That gas pump nozzle clicks off using pure physics.",
+          "There are zero electronics inside—just a tiny Venturi tube.",
+          "Rushing fuel creates suction that draws air through a hole at the tip.",
+          "Once gasoline blocks that hole, sudden vacuum pressure trips a mechanical valve to stop the flow.",
+          "Station owners pay roughly $1,400 for each complete nozzle and hose assembly.",
+          "A big chunk of that goes into heavy-duty breakaway valves that seal instantly if a driver pulls away.",
+          "Replacing just that breakaway coupling costs about $250 every single time.",
+          "Follow to uncover what everyday things actually cost."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "fueling car gas",
+          "gas station breakaway"
+        ],
+        "steps": [
+          "Fuel creates suction",
+          "Gasoline blocks airflow",
+          "Vacuum trips shutoff"
+        ],
+        "price": {
+          "label": "Complete nozzle assembly costs about",
+          "value": 1400.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-04-s1/short.mp4",
+        "title": "Why This Gas Pump Nozzle Costs $1,400",
+        "description": "Gas pumps don't rely on electronics to stop overflowing your tank; they run on pure fluid dynamics. Here is how the mechanical Venturi tube works and why replacing the whole nozzle assembly costs around $1,400.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#howthingswork",
+          "#mechanics",
+          "#money"
+        ],
+        "script": [
+          "That gas pump nozzle clicks off using pure physics.",
+          "There are zero electronics inside—just a tiny Venturi tube.",
+          "Rushing fuel creates suction that draws air through a hole at the tip.",
+          "Once gasoline blocks that hole, sudden vacuum pressure trips a mechanical valve to stop the flow.",
+          "Station owners pay roughly $1,400 for each complete nozzle and hose assembly.",
+          "A big chunk of that goes into heavy-duty breakaway valves that seal instantly if a driver pulls away.",
+          "Replacing just that breakaway coupling costs about $250 every single time.",
+          "Follow to uncover what everyday things actually cost."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "ZD6ftBpXbCo",
+          "url": "https://youtube.com/shorts/ZD6ftBpXbCo"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
