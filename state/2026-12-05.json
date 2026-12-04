@@ -7,7 +7,75 @@
         "hook": "That click when your gas tank fills uses zero electricity—and the owner makes less than a dime.",
         "angle": "Explains the pure mechanical Venturi effect inside the nozzle that cuts off fuel when the tank fills. Then breaks down the gas station business model, showing why retail margin is barely 7 cents per gallon after wholesale, taxes, and card fees."
       },
-      "day": "2026-12-05-s1"
+      "day": "2026-12-05-s1",
+      "script": {
+        "title": "How Gas Pumps Auto-Stop Without Electricity",
+        "description": "The instant click when your gas tank fills is completely mechanical, powered by the Venturi effect. Here is how that shutoff mechanism works and why station owners make just pennies per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#money",
+          "#economics",
+          "#howthingswork"
+        ],
+        "lines": [
+          "That gas pump click uses zero electricity.",
+          "Inside the nozzle tip is a tiny air tube running back to a diaphragm.",
+          "Flowing fuel creates a vacuum called the Venturi effect, constantly pulling air through it.",
+          "When rising gasoline blocks that opening, the vacuum instantly snaps a mechanical valve shut.",
+          "Yet while the engineering is brilliant, the fuel margin is brutal.",
+          "After paying wholesale fuel, distribution, government taxes, and credit card processing, stations make almost nothing on gas.",
+          "The owner usually nets barely seven cents per gallon.",
+          "Follow to see how everyday things really work."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "car fuel tank",
+          "gas station sign"
+        ],
+        "steps": [
+          "Fuel creates vacuum",
+          "Liquid blocks airflow",
+          "Valve snaps shut"
+        ],
+        "price": {
+          "label": "Net profit per gallon about",
+          "value": 0.07,
+          "prefix": "$",
+          "suffix": "/gal"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-05-s1/short.mp4",
+        "title": "How Gas Pumps Auto-Stop Without Electricity",
+        "description": "The instant click when your gas tank fills is completely mechanical, powered by the Venturi effect. Here is how that shutoff mechanism works and why station owners make just pennies per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#money",
+          "#economics",
+          "#howthingswork"
+        ],
+        "script": [
+          "That gas pump click uses zero electricity.",
+          "Inside the nozzle tip is a tiny air tube running back to a diaphragm.",
+          "Flowing fuel creates a vacuum called the Venturi effect, constantly pulling air through it.",
+          "When rising gasoline blocks that opening, the vacuum instantly snaps a mechanical valve shut.",
+          "Yet while the engineering is brilliant, the fuel margin is brutal.",
+          "After paying wholesale fuel, distribution, government taxes, and credit card processing, stations make almost nothing on gas.",
+          "The owner usually nets barely seven cents per gallon.",
+          "Follow to see how everyday things really work."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "X-apDyT2jrc",
+          "url": "https://youtube.com/shorts/X-apDyT2jrc"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
