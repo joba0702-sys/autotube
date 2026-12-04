@@ -100,5 +100,48 @@
       "comments": 0,
       "published": "2026-12-01T09:28:36Z"
     }
-  }
+  },
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "Why This Gas Pump Nozzle Costs $1,400",
+        "hook": "That gas pump clicks off automatically using pure physics, but replacing just the nozzle assembly costs $1,400.",
+        "angle": "Explains the mechanical Venturi tube vacuum sensor that stops spills without electronics, and breaks down the ruggedized safety breakaway valves that drive up hardware costs."
+      },
+      "day": "2026-12-04-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "Why One Subway Turnstile Costs $45,000",
+        "hook": "Millions push through them daily, but installing a single subway fare turnstile costs more than a new Tesla.",
+        "angle": "Examines the optical sensor arrays and industrial solenoids engineered to cycle 10,000 times a day, alongside the costly municipal integration and maintenance contracts."
+      },
+      "day": "2026-12-04-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "Why One Fire Hydrant Costs Cities $8,500",
+        "hook": "You walk past them constantly, but installing a single municipal fire hydrant costs cities roughly $8,500.",
+        "angle": "Reveals the 8-foot underground 'dry barrel' freeze-prevention valve system, detailing excavation, utility bypass labor, and lead-free bronze metallurgy costs."
+      },
+      "day": "2026-12-04-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "Why That Self-Checkout Scale Costs $3,800",
+        "hook": "That annoying 'unexpected item in bagging area' voice is powered by an ultra-precise sensor costing $3,800.",
+        "angle": "Details how dual-interval load-cell scales detect weight discrepancies down to fractions of a gram, and the unit economics of how supermarkets justify the investment against theft."
+      },
+      "day": "2026-12-04-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The 3-Second Machine: How a $50 Card Swipe Moves Through a $10 Trillion System",
+        "hook": "When you tap your card for coffee, six separate companies split your money in under two seconds.",
+        "angle": "Chapters trace a single $50 transaction from the point-of-sale terminal encryption chips to acquiring processors, Visa/Mastercard network switches, and issuing bank fraud engines. It breaks down the mechanical fiber-optic latency, the millisecond fraud-scoring algorithms, and an exact penny-by-penny breakdown of who keeps the $1.50 swipe fee."
+      },
+      "day": "2026-12-04-long"
+    }
+  },
+  "plan_message_id": 113
 }
