@@ -83,7 +83,73 @@
         "hook": "Claw machines aren't loose by accident; computer solenoids are legally programmed to drop prizes 80% of attempts.",
         "angle": "Reveals the electronic voltage regulator that only gives the claw full picking power after a target payout ratio is met. Shows how operators buy $0.40 plush toys and net up to $1,200 monthly per box."
       },
-      "day": "2026-12-05-s2"
+      "day": "2026-12-05-s2",
+      "script": {
+        "title": "Why Claw Machines Are Programmed to Drop Prizes",
+        "description": "Claw machines are not tests of pure skill. Built-in voltage regulators control grip strength to guarantee operator profits before allowing a real win.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#arcade",
+          "#clawmachine",
+          "#howitworks",
+          "#money"
+        ],
+        "lines": [
+          "That claw machine grip isn't weak by accident.",
+          "Inside, a computer chip controls voltage to the magnetic solenoid.",
+          "Operators set a payout rate, giving the claw full squeeze power only once every twenty plays.",
+          "On other turns, the machine deliberately drops voltage mid-air so prizes slip out.",
+          "Those plush toys cost operators roughly forty cents each in bulk.",
+          "At a dollar per try, one machine can net about twelve hundred dollars a month.",
+          "Follow for what everyday things really cost to run."
+        ],
+        "search_terms": [
+          "claw machine arcade",
+          "claw machine drop toy",
+          "arcade circuit board"
+        ],
+        "steps": [
+          "Player inserts dollar",
+          "Voltage drops mid-air",
+          "Profit ratio met"
+        ],
+        "price": {
+          "label": "Average machine monthly net profit",
+          "value": 1200.0,
+          "prefix": "$",
+          "suffix": "/mo"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-05-s2/short.mp4",
+        "title": "Why Claw Machines Are Programmed to Drop Prizes",
+        "description": "Claw machines are not tests of pure skill. Built-in voltage regulators control grip strength to guarantee operator profits before allowing a real win.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#arcade",
+          "#clawmachine",
+          "#howitworks",
+          "#money"
+        ],
+        "script": [
+          "That claw machine grip isn't weak by accident.",
+          "Inside, a computer chip controls voltage to the magnetic solenoid.",
+          "Operators set a payout rate, giving the claw full squeeze power only once every twenty plays.",
+          "On other turns, the machine deliberately drops voltage mid-air so prizes slip out.",
+          "Those plush toys cost operators roughly forty cents each in bulk.",
+          "At a dollar per try, one machine can net about twelve hundred dollars a month.",
+          "Follow for what everyday things really cost to run."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "g9WMJn0LhDI",
+          "url": "https://youtube.com/shorts/g9WMJn0LhDI"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
