@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-06",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Auto-Shutoff (And Make Only $0.05 Per Gallon)",
+        "hook": "Ever wonder how gas pumps click off without electronics—and why stations barely profit off fuel?",
+        "angle": "Explains the purely mechanical Venturi tube inside the nozzle that cuts off flow using air pressure. It then breaks down why station owners make just 3 to 7 cents per gallon, forcing them to rely on convenience store snacks."
+      },
+      "day": "2026-12-06-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Bodega ATMs Work (And Make Owners $650 Pure Profit/Mo)",
+        "hook": "That dusty ATM in your corner bodega isn't run by a bank—and it's a quiet cash cow.",
+        "angle": "Reveals how internal optical friction rollers count out bills with zero jam risk. It details the economics of independent ATM operators who purchase machines for $2,500 and split $3.00 surcharges for steady monthly returns."
+      },
+      "day": "2026-12-06-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Highway Toll Gantries Work (And Bill Drivers $2.85/Mile)",
+        "hook": "Driving 70 mph past a toll gantry triggers an instant financial chain reaction without you ever slowing down.",
+        "angle": "Breaks down how high-speed radio frequency transponders synchronize with infrared optical character recognition cameras in 15 milliseconds. It examines the public-private partnership models where dynamic surge pricing yields private toll operators millions per mile annually."
+      },
+      "day": "2026-12-06-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Roadside Ice Machines Turn Tap Water Into $42,000/Year",
+        "hook": "Those unattended ice kiosks have zero staff, spend pennies on tap water, and print thousands in monthly profit.",
+        "angle": "Details the automated reverse-osmosis filtration and industrial freezing augers that produce 20-pound bags on demand. It shows how $0.25 worth of municipal water and electricity sells for $3.00, generating up to $3,500 monthly net profit."
+      },
+      "day": "2026-12-06-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The 3-Second Journey of a Credit Card Swipe (And Who Takes the 3%)",
+        "hook": "Every time you tap to pay, six invisible middlemen split your transaction in milliseconds before the receipt even prints.",
+        "angle": "Chapters trace the physical-to-digital pathway of a tap payment, covering NFC antenna induction, tokenized dynamic cryptograms, and the high-speed networks of Visa and Mastercard. The video then dissects the fraud scoring engines running in under 200 milliseconds and maps out the exact math behind the 2.5% to 3.5% swipe fee, showing how the merchant processor, acquiring bank, and card issuer divide the pennies to fund premium card reward programs."
+      },
+      "day": "2026-12-06-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
