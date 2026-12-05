@@ -289,5 +289,106 @@
     "short: Telegram sendMessage failed: Unauthorized",
     "long: No module named 'PIL'",
     "report: Telegram sendMessage failed: Unauthorized"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 5716,
+      "video_count": 22,
+      "videos": [
+        {
+          "id": "g9WMJn0LhDI",
+          "title": "Why Claw Machines Are Programmed to Drop Prizes #shorts",
+          "views": 73,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-05T02:21:22Z"
+        },
+        {
+          "id": "X-apDyT2jrc",
+          "title": "How Gas Pumps Auto-Stop Without Electricity #shorts",
+          "views": 110,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-04T23:42:35Z"
+        },
+        {
+          "id": "ZD6ftBpXbCo",
+          "title": "Why This Gas Pump Nozzle Costs $1,400 #shorts",
+          "views": 44,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-04T19:40:21Z"
+        },
+        {
+          "id": "gPAXZpOpIVQ",
+          "title": "Why Bowling Alley Pinsetters Cost $45,000 #shorts",
+          "views": 233,
+          "likes": 2,
+          "comments": 2,
+          "published": "2026-12-03T20:59:33Z"
+        },
+        {
+          "id": "qsQD2xi2jgU",
+          "title": "Why Your Hotel Keycard Costs $650 #shorts",
+          "views": 152,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-12-03T18:46:42Z"
+        },
+        {
+          "id": "VnFBbGPkSrE",
+          "title": "Why That Boring Street Corner Box Costs More Than A Tesla #shorts",
+          "views": 278,
+          "likes": 3,
+          "comments": 0,
+          "published": "2026-12-03T16:30:57Z"
+        },
+        {
+          "id": "46nAgPk7q48",
+          "title": "Why These Plastic Drive-Thru Headsets Cost $1,800 #shorts",
+          "views": 95,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-03T13:13:23Z"
+        },
+        {
+          "id": "5FkmBqmbEdM",
+          "title": "Why One Single Escalator Step Costs $1,500 #shorts",
+          "views": 803,
+          "likes": 8,
+          "comments": 0,
+          "published": "2026-12-02T16:15:51Z"
+        },
+        {
+          "id": "Vr7KK0at5sM",
+          "title": "How This Ice Shack Prints Money #shorts",
+          "views": 208,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-02T12:27:11Z"
+        },
+        {
+          "id": "0SbrJC5kUSQ",
+          "title": "Why Supermarket Barcode Scanners Cost $2,400 Each #shorts",
+          "views": 472,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-02T08:36:15Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "5FkmBqmbEdM",
+      "title": "Why One Single Escalator Step Costs $1,500 #shorts",
+      "views": 803,
+      "likes": 8,
+      "comments": 0,
+      "published": "2026-12-02T16:15:51Z"
+    }
+  }
 }
