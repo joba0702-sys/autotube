@@ -157,7 +157,73 @@
         "hook": "Your toll transponder has zero battery, yet bills you in milliseconds while private toll operators keep 40% margins.",
         "angle": "Breaks down passive backscatter RFID technology that draws power from the overhead gantry antenna to transmit your ID instantly. Then exposes the operating costs of automated toll roads and their massive 35-40% EBITDA margins."
       },
-      "day": "2026-12-05-s3"
+      "day": "2026-12-05-s3",
+      "script": {
+        "title": "How Toll Tags Scan at 70 MPH (And Pocket 40% Margins)",
+        "description": "Highway toll tags use passive backscatter RFID to pull power directly from overhead antennas at highway speeds. Here is the science behind automated tolling and the massive profit margins behind private toll roads.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#infrastructure",
+          "#money",
+          "#business"
+        ],
+        "lines": [
+          "Most new highway toll tags have zero battery.",
+          "As you fly through at seventy miles per hour, the overhead gantry blasts an electromagnetic radio wave.",
+          "An internal antenna absorbs that energy, powers a microchip for a millisecond, and reflects your account ID back via passive backscatter.",
+          "It costs toll agencies under two dollars to manufacture each sticker tag.",
+          "Meanwhile, automated toll roads run with almost no manual labor, yielding massive profit margins.",
+          "Private toll road operators often pocket roughly forty percent operating margins on your daily commute.",
+          "Do you think private companies should own public highways?"
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "windshield toll pass",
+          "highway traffic speeding"
+        ],
+        "steps": [
+          "Gantry emits radio wave",
+          "Chip absorbs power",
+          "Reflects ID signal back"
+        ],
+        "price": {
+          "label": "Sticker tag production costs about",
+          "value": 2.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-05-s3/short.mp4",
+        "title": "How Toll Tags Scan at 70 MPH (And Pocket 40% Margins)",
+        "description": "Highway toll tags use passive backscatter RFID to pull power directly from overhead antennas at highway speeds. Here is the science behind automated tolling and the massive profit margins behind private toll roads.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#infrastructure",
+          "#money",
+          "#business"
+        ],
+        "script": [
+          "Most new highway toll tags have zero battery.",
+          "As you fly through at seventy miles per hour, the overhead gantry blasts an electromagnetic radio wave.",
+          "An internal antenna absorbs that energy, powers a microchip for a millisecond, and reflects your account ID back via passive backscatter.",
+          "It costs toll agencies under two dollars to manufacture each sticker tag.",
+          "Meanwhile, automated toll roads run with almost no manual labor, yielding massive profit margins.",
+          "Private toll road operators often pocket roughly forty percent operating margins on your daily commute.",
+          "Do you think private companies should own public highways?"
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "QwTmQGwSPrY",
+          "url": "https://youtube.com/shorts/QwTmQGwSPrY"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
