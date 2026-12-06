@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-07",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Know to Stop (And Why Stations Make Just 5¢)",
+        "hook": "Gas pumps stop automatically using zero electronics—and the station only keeps around five cents per gallon.",
+        "angle": "Explains the purely mechanical Venturi tube sensor that halts fuel flow when full. Breaks down the per-gallon revenue split between oil refineries, federal/state taxes, and the retailer's thin 5¢ margin."
+      },
+      "day": "2026-12-07-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How E-ZPass Scans at 65 MPH (And Roads Bill $14,000/Hour)",
+        "hook": "Driving 65 miles per hour under a toll gantry triggers an invisible transaction that generates $14,000 every hour.",
+        "angle": "Demystifies the RFID antenna handshake that triggers a toll payment in milliseconds without slowing down traffic. Reveals the private concessionaire contracts and operational costs behind high-revenue express toll lanes."
+      },
+      "day": "2026-12-07-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Free-Standing Ice Machines Run (And Make $3,400/Mo)",
+        "hook": "Those roadside ice huts run completely unmanned while quietly netting owners over $3,400 a month.",
+        "angle": "Details the internal commercial ice-making cycle, water filtration, and bagging automation that operate 24/7 without staff. Details the balance sheet: $0.25 of tap water and power sold for $3.00 with negligible overhead."
+      },
+      "day": "2026-12-07-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Touchless Car Washes Work (And Wash Cars for $0.38)",
+        "hook": "A touchless wash uses laser sensors to clean your car, yet the actual chemicals and water cost just 38 cents.",
+        "angle": "Shows how ultrasonic contouring maps a vehicle's shape and optimizes high-pressure acid-base chemistry instead of brushes. Unpacks the economics behind the $15 wash ticket, water reclamation systems, and massive equipment leases."
+      },
+      "day": "2026-12-07-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "Inside the 3-Second Credit Card Swipe: Who Carves Up the $10 Trillion Machine",
+        "hook": "Every time you tap your card at checkout, five multibillion-dollar middlemen secretly slice up your money in under two seconds.",
+        "angle": "Chapters explore the end-to-end journey of a modern cashless payment: hardware tokenization at the terminal, the payment gateway's instant encryption, and Visa/Mastercard's proprietary routing networks. The second half deconstructs interchange fees, interchange optimization, and the exact cut divided between merchant acquiring banks, cardholder issuing banks, and reward point programs."
+      },
+      "day": "2026-12-07-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
