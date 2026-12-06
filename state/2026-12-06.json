@@ -157,7 +157,73 @@
         "hook": "Driving 70 mph past a toll gantry triggers an instant financial chain reaction without you ever slowing down.",
         "angle": "Breaks down how high-speed radio frequency transponders synchronize with infrared optical character recognition cameras in 15 milliseconds. It examines the public-private partnership models where dynamic surge pricing yields private toll operators millions per mile annually."
       },
-      "day": "2026-12-06-s3"
+      "day": "2026-12-06-s3",
+      "script": {
+        "title": "How Highway Toll Gantries Scan and Bill You at 70 MPH",
+        "description": "Discover how overhead toll gantries identify your vehicle in roughly 15 milliseconds without you ever slowing down. We break down the sensor synchronization and the lucrative private contracts behind dynamic surge pricing.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#infrastructure",
+          "#engineering",
+          "#money",
+          "#transportation"
+        ],
+        "lines": [
+          "Driving past a toll gantry triggers an instant charge.",
+          "As you pass at 70 mph, overhead antennas ping your windshield transponder using radio frequency.",
+          "In roughly 15 milliseconds, infrared cameras snap high-contrast photos of your license plate as backup.",
+          "Algorithms calculate dynamic toll rates, charging drivers up to roughly three dollars per mile during rush hour.",
+          "Building one high-speed toll gantry costs about one million dollars.",
+          "Under public-private contracts, private operators can generate over ten million dollars per mile each year.",
+          "Would you pay surge pricing to skip traffic? Follow for more."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "license plate recognition camera",
+          "ezpass transponder car"
+        ],
+        "steps": [
+          "Pings windshield transponder",
+          "Snaps license plate",
+          "Calculates dynamic toll"
+        ],
+        "price": {
+          "label": "One gantry installation costs roughly",
+          "value": 1000000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-06-s3/short.mp4",
+        "title": "How Highway Toll Gantries Scan and Bill You at 70 MPH",
+        "description": "Discover how overhead toll gantries identify your vehicle in roughly 15 milliseconds without you ever slowing down. We break down the sensor synchronization and the lucrative private contracts behind dynamic surge pricing.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#infrastructure",
+          "#engineering",
+          "#money",
+          "#transportation"
+        ],
+        "script": [
+          "Driving past a toll gantry triggers an instant charge.",
+          "As you pass at 70 mph, overhead antennas ping your windshield transponder using radio frequency.",
+          "In roughly 15 milliseconds, infrared cameras snap high-contrast photos of your license plate as backup.",
+          "Algorithms calculate dynamic toll rates, charging drivers up to roughly three dollars per mile during rush hour.",
+          "Building one high-speed toll gantry costs about one million dollars.",
+          "Under public-private contracts, private operators can generate over ten million dollars per mile each year.",
+          "Would you pay surge pricing to skip traffic? Follow for more."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "mIEzuLGLWew",
+          "url": "https://youtube.com/shorts/mIEzuLGLWew"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
