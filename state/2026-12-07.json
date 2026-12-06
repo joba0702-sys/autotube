@@ -7,7 +7,75 @@
         "hook": "Gas pumps stop automatically using zero electronics—and the station only keeps around five cents per gallon.",
         "angle": "Explains the purely mechanical Venturi tube sensor that halts fuel flow when full. Breaks down the per-gallon revenue split between oil refineries, federal/state taxes, and the retailer's thin 5¢ margin."
       },
-      "day": "2026-12-07-s1"
+      "day": "2026-12-07-s1",
+      "script": {
+        "title": "How Gas Pumps Stop Without Electricity (And Make Pennies)",
+        "description": "Gas pump nozzles use pure fluid dynamics to shut off automatically without a single computer chip. Here is how the mechanical Venturi tube works and why gas stations only keep roughly five cents per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#moneyfacts",
+          "#gasstation"
+        ],
+        "lines": [
+          "Gas pumps shut off using zero electronics.",
+          "Inside the nozzle tip is a tiny air pipe called a Venturi tube.",
+          "As fuel flows, it creates suction, continuously pulling air through that hole.",
+          "Once fuel rises and covers the opening, vacuum pressure spikes and mechanically trips the lever.",
+          "Yet even when you spend fifty dollars filling up, the station barely profits.",
+          "Crude oil, refining, freight, and taxes consume about ninety-five percent of the price.",
+          "Most stations pocket roughly five to seven cents of profit per gallon, relying on snacks to survive.",
+          "Follow for the real money behind everyday things."
+        ],
+        "search_terms": [
+          "gas pump nozzle close up",
+          "fueling car gas station",
+          "gas station convenience store"
+        ],
+        "steps": [
+          "Air enters nozzle tube",
+          "Fuel blocks air hole",
+          "Vacuum trips shutoff lever"
+        ],
+        "price": {
+          "label": "Retailer profit per gallon roughly",
+          "value": 0.05,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-07-s1/short.mp4",
+        "title": "How Gas Pumps Stop Without Electricity (And Make Pennies)",
+        "description": "Gas pump nozzles use pure fluid dynamics to shut off automatically without a single computer chip. Here is how the mechanical Venturi tube works and why gas stations only keep roughly five cents per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#moneyfacts",
+          "#gasstation"
+        ],
+        "script": [
+          "Gas pumps shut off using zero electronics.",
+          "Inside the nozzle tip is a tiny air pipe called a Venturi tube.",
+          "As fuel flows, it creates suction, continuously pulling air through that hole.",
+          "Once fuel rises and covers the opening, vacuum pressure spikes and mechanically trips the lever.",
+          "Yet even when you spend fifty dollars filling up, the station barely profits.",
+          "Crude oil, refining, freight, and taxes consume about ninety-five percent of the price.",
+          "Most stations pocket roughly five to seven cents of profit per gallon, relying on snacks to survive.",
+          "Follow for the real money behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "E8qYIJ4U6n0",
+          "url": "https://youtube.com/shorts/E8qYIJ4U6n0"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
