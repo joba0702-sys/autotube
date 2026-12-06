@@ -83,7 +83,73 @@
         "hook": "That dusty ATM in your corner bodega isn't run by a bank—and it's a quiet cash cow.",
         "angle": "Reveals how internal optical friction rollers count out bills with zero jam risk. It details the economics of independent ATM operators who purchase machines for $2,500 and split $3.00 surcharges for steady monthly returns."
       },
-      "day": "2026-12-06-s2"
+      "day": "2026-12-06-s2",
+      "script": {
+        "title": "The Secret Cash Machine Inside Your Local Bodega",
+        "description": "Ever wonder who actually owns that standalone ATM at your corner store? Here is how the optical roller mechanism works and the simple math behind its monthly profit.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#business",
+          "#money",
+          "#economics"
+        ],
+        "lines": [
+          "That dusty bodega ATM isn't run by a bank.",
+          "Inside, rubber friction rollers grab one bill at a time.",
+          "Optical sensors measure bill thickness to a fraction of a millimeter to stop double feeds.",
+          "Independent operators buy these units for about twenty-five hundred dollars.",
+          "That roughly three-dollar surcharge is split between the operator and the bodega owner.",
+          "At ten swipes daily, an operator takes home about six hundred fifty dollars pure profit monthly.",
+          "Follow to see the hidden money behind everyday things."
+        ],
+        "search_terms": [
+          "atm cash dispenser mechanism",
+          "money counting rollers",
+          "bodega store interior atm"
+        ],
+        "steps": [
+          "Rollers grab bill",
+          "Sensors check thickness",
+          "Dispenser releases cash"
+        ],
+        "price": {
+          "label": "Retail ATM machine costs about",
+          "value": 2500.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-06-s2/short.mp4",
+        "title": "The Secret Cash Machine Inside Your Local Bodega",
+        "description": "Ever wonder who actually owns that standalone ATM at your corner store? Here is how the optical roller mechanism works and the simple math behind its monthly profit.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#business",
+          "#money",
+          "#economics"
+        ],
+        "script": [
+          "That dusty bodega ATM isn't run by a bank.",
+          "Inside, rubber friction rollers grab one bill at a time.",
+          "Optical sensors measure bill thickness to a fraction of a millimeter to stop double feeds.",
+          "Independent operators buy these units for about twenty-five hundred dollars.",
+          "That roughly three-dollar surcharge is split between the operator and the bodega owner.",
+          "At ten swipes daily, an operator takes home about six hundred fifty dollars pure profit monthly.",
+          "Follow to see the hidden money behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "uZAS2LTwKbs",
+          "url": "https://youtube.com/shorts/uZAS2LTwKbs"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
