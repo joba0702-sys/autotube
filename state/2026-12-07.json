@@ -83,7 +83,75 @@
         "hook": "Driving 65 miles per hour under a toll gantry triggers an invisible transaction that generates $14,000 every hour.",
         "angle": "Demystifies the RFID antenna handshake that triggers a toll payment in milliseconds without slowing down traffic. Reveals the private concessionaire contracts and operational costs behind high-revenue express toll lanes."
       },
-      "day": "2026-12-07-s2"
+      "day": "2026-12-07-s2",
+      "script": {
+        "title": "How 65 MPH Toll Gantries Bill $14,000 an Hour",
+        "description": "Discover how highway E-ZPass scanners read your transponder in 12 milliseconds at full highway speed. We break down the RFID technology and the massive private contracts financing express toll lanes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#engineering",
+          "#infrastructure",
+          "#money"
+        ],
+        "lines": [
+          "At sixty-five mph, this gantry bills fourteen grand hourly.",
+          "Overhead antennas broadcast a dedicated radio frequency pulse as you pass.",
+          "Your windshield tag reflects back your account ID in just twelve milliseconds.",
+          "Simultaneously, infrared laser curtains measure your vehicle class and axle count.",
+          "Peak-hour dynamic lanes can bill over fourteen thousand dollars every hour.",
+          "Private concessionaires often spend billions upfront for decades of toll collection rights.",
+          "Building each high-speed electronic gantry costs roughly five hundred thousand dollars.",
+          "Follow along to see the hidden money powering everyday tech."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "ezpass transponder",
+          "express toll lanes"
+        ],
+        "steps": [
+          "Radio pulse sent",
+          "Tag reflects ID",
+          "Vehicle lasers scan"
+        ],
+        "price": {
+          "label": "One electronic gantry costs about",
+          "value": 500000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-07-s2/short.mp4",
+        "title": "How 65 MPH Toll Gantries Bill $14,000 an Hour",
+        "description": "Discover how highway E-ZPass scanners read your transponder in 12 milliseconds at full highway speed. We break down the RFID technology and the massive private contracts financing express toll lanes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#engineering",
+          "#infrastructure",
+          "#money"
+        ],
+        "script": [
+          "At sixty-five mph, this gantry bills fourteen grand hourly.",
+          "Overhead antennas broadcast a dedicated radio frequency pulse as you pass.",
+          "Your windshield tag reflects back your account ID in just twelve milliseconds.",
+          "Simultaneously, infrared laser curtains measure your vehicle class and axle count.",
+          "Peak-hour dynamic lanes can bill over fourteen thousand dollars every hour.",
+          "Private concessionaires often spend billions upfront for decades of toll collection rights.",
+          "Building each high-speed electronic gantry costs roughly five hundred thousand dollars.",
+          "Follow along to see the hidden money powering everyday tech."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "cXmy5DbNvKE",
+          "url": "https://youtube.com/shorts/cXmy5DbNvKE"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
