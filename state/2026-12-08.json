@@ -157,7 +157,71 @@
         "hook": "You pay sixteen dollars for a three-minute car wash, but the actual water and soap cost pennies.",
         "angle": "Uncovers the water recycling filtration systems and chemical proportioners running behind the bay walls, revealing how automated tunnels sustain an 82% profit margin."
       },
-      "day": "2026-12-08-s3"
+      "day": "2026-12-08-s3",
+      "script": {
+        "title": "Why A $16 Car Wash Costs Pennies To Run",
+        "description": "Ever wonder how car washes make so much money? We take a look behind the walls of automatic tunnels to see their true operating costs and profit margins.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#carwash",
+          "#money"
+        ],
+        "lines": [
+          "You pay sixteen dollars for a three-minute car wash.",
+          "But the actual water, power, and soap cost roughly one dollar and ninety cents.",
+          "Inside, a high-pressure reclamation system recycles up to seventy percent of the rinse water.",
+          "Meanwhile, electronic proportioners precisely mix concentrated soap to avoid any waste.",
+          "Labor costs stay low because the entire tunnel runs on automated sensors and rollers.",
+          "This lean setup lets tunnel washes pull off an estimated eighty-two percent profit margin.",
+          "Would you still buy the monthly unlimited pass? Let us know in the comments."
+        ],
+        "search_terms": [
+          "automatic car wash tunnel",
+          "car wash water recycling",
+          "car wash soap dispensers"
+        ],
+        "steps": [
+          "Water is recycled",
+          "Soap is mixed",
+          "Sensors guide brushes"
+        ],
+        "price": {
+          "label": "Actual operating cost is",
+          "value": 1.9,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-08-s3/short.mp4",
+        "title": "Why A $16 Car Wash Costs Pennies To Run",
+        "description": "Ever wonder how car washes make so much money? We take a look behind the walls of automatic tunnels to see their true operating costs and profit margins.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#carwash",
+          "#money"
+        ],
+        "script": [
+          "You pay sixteen dollars for a three-minute car wash.",
+          "But the actual water, power, and soap cost roughly one dollar and ninety cents.",
+          "Inside, a high-pressure reclamation system recycles up to seventy percent of the rinse water.",
+          "Meanwhile, electronic proportioners precisely mix concentrated soap to avoid any waste.",
+          "Labor costs stay low because the entire tunnel runs on automated sensors and rollers.",
+          "This lean setup lets tunnel washes pull off an estimated eighty-two percent profit margin.",
+          "Would you still buy the monthly unlimited pass? Let us know in the comments."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "O5H7L321zHc",
+          "url": "https://youtube.com/shorts/O5H7L321zHc"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
