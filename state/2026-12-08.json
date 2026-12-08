@@ -7,7 +7,75 @@
         "hook": "That beat-up ATM in your corner bodega isn't owned by a bank, and it prints quiet passive cash.",
         "angle": "Explains the mechanical pick rollers and optical sensors that count bills, followed by the $3.00 surcharge split between machine owner, merchant, and network processor."
       },
-      "day": "2026-12-08-s1"
+      "day": "2026-12-08-s1",
+      "script": {
+        "title": "How Corner Store ATMs Print Passive Cash",
+        "description": "That bodega ATM is actually a mini cash printer. Discover the tech inside and how it generates thousands in fees.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#atm",
+          "#bodega",
+          "#sidehustle",
+          "#howitworks"
+        ],
+        "lines": [
+          "That bodega ATM isn't owned by a bank.",
+          "Inside, rubber pick rollers grab paper cash.",
+          "Optical sensors count every single bill instantly.",
+          "You pay about a three-dollar fee to withdraw.",
+          "That fee gets split three ways.",
+          "The store owner, operator, and network all get a cut.",
+          "One machine can pull in roughly seventy-two hundred yearly.",
+          "Drop a comment with the highest ATM fee you've seen."
+        ],
+        "search_terms": [
+          "corner store atm machine",
+          "atm cash dispenser interior",
+          "counting paper money"
+        ],
+        "steps": [
+          "Card is read",
+          "Rollers grab cash",
+          "Sensors count bills"
+        ],
+        "price": {
+          "label": "One machine makes about",
+          "value": 7200.0,
+          "prefix": "$",
+          "suffix": "/year"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-08-s1/short.mp4",
+        "title": "How Corner Store ATMs Print Passive Cash",
+        "description": "That bodega ATM is actually a mini cash printer. Discover the tech inside and how it generates thousands in fees.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#atm",
+          "#bodega",
+          "#sidehustle",
+          "#howitworks"
+        ],
+        "script": [
+          "That bodega ATM isn't owned by a bank.",
+          "Inside, rubber pick rollers grab paper cash.",
+          "Optical sensors count every single bill instantly.",
+          "You pay about a three-dollar fee to withdraw.",
+          "That fee gets split three ways.",
+          "The store owner, operator, and network all get a cut.",
+          "One machine can pull in roughly seventy-two hundred yearly.",
+          "Drop a comment with the highest ATM fee you've seen."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "_31hfXF3x9o",
+          "url": "https://youtube.com/shorts/_31hfXF3x9o"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
