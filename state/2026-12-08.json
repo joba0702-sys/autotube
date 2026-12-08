@@ -335,5 +335,106 @@
     "short: Telegram sendMessage failed: Unauthorized",
     "long: No module named 'PIL'",
     "report: Telegram sendMessage failed: Unauthorized"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 6594,
+      "video_count": 33,
+      "videos": [
+        {
+          "id": "O5H7L321zHc",
+          "title": "Why A $16 Car Wash Costs Pennies To Run #shorts",
+          "views": 46,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-08T06:47:21Z"
+        },
+        {
+          "id": "btaW9bBMAiQ",
+          "title": "Why Gas Pumps Freeze Your Card & How They Know When to Stop #shorts",
+          "views": 72,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-08T05:40:41Z"
+        },
+        {
+          "id": "_31hfXF3x9o",
+          "title": "How Corner Store ATMs Print Passive Cash #shorts",
+          "views": 46,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-08T03:32:08Z"
+        },
+        {
+          "id": "l5ZcrnYXgnc",
+          "title": "Why One Self-Checkout Machine Costs $30,000 #shorts",
+          "views": 7,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-07T05:52:34Z"
+        },
+        {
+          "id": "cXmy5DbNvKE",
+          "title": "How 65 MPH Toll Gantries Bill $14,000 an Hour #shorts",
+          "views": 101,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-07T01:49:40Z"
+        },
+        {
+          "id": "E8qYIJ4U6n0",
+          "title": "How Gas Pumps Stop Without Electricity (And Make Pennies) #shorts",
+          "views": 61,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-06T23:10:18Z"
+        },
+        {
+          "id": "mIEzuLGLWew",
+          "title": "How Highway Toll Gantries Scan and Bill You at 70 MPH #shorts",
+          "views": 79,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-06T19:06:03Z"
+        },
+        {
+          "id": "onQjbVEBq0w",
+          "title": "Why Gas Station Air Costs $2 Now #shorts",
+          "views": 25,
+          "likes": 0,
+          "comments": 2,
+          "published": "2026-12-06T17:38:14Z"
+        },
+        {
+          "id": "uZAS2LTwKbs",
+          "title": "The Secret Cash Machine Inside Your Local Bodega #shorts",
+          "views": 79,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-06T01:34:10Z"
+        },
+        {
+          "id": "9h-TmgxNtvs",
+          "title": "How Gas Pumps Auto-Shutoff (And Make No Money) #shorts",
+          "views": 147,
+          "likes": 3,
+          "comments": 0,
+          "published": "2026-12-05T22:58:51Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "9h-TmgxNtvs",
+      "title": "How Gas Pumps Auto-Shutoff (And Make No Money) #shorts",
+      "views": 147,
+      "likes": 3,
+      "comments": 0,
+      "published": "2026-12-05T22:58:51Z"
+    }
+  }
 }
