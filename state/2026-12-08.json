@@ -83,7 +83,73 @@
         "hook": "Ever wonder how gas pumps stop precisely at full while instantly locking $125 in your bank account?",
         "angle": "Breaks down the mechanical Venturi effect tube that shuts off fuel flow without electronics, alongside the banking pre-authorization hold and 5-cent-per-gallon station profit."
       },
-      "day": "2026-12-08-s2"
+      "day": "2026-12-08-s2",
+      "script": {
+        "title": "Why Gas Pumps Freeze Your Card & How They Know When to Stop",
+        "description": "Discover the hidden physics of how gas pumps auto-stop using air pressure and why your bank suddenly locks $125. We break down the Venturi effect and the surprisingly thin profit margins gas stations actually make per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#gasstation",
+          "#howitworks",
+          "#money",
+          "#physics"
+        ],
+        "lines": [
+          "How do gas pumps know when to stop?",
+          "Inside the nozzle, a tiny air tube creates suction using moving fluid physics.",
+          "When gas rises and blocks the tip, that suction drops instantly.",
+          "A mechanical lever trips, slamming the valve shut without any electronics.",
+          "Meanwhile, your swipe triggers a temporary bank hold of roughly $125.",
+          "Stations actually only profit about five cents on each gallon sold.",
+          "Drop a comment if this surprised you, and follow for more everyday tech."
+        ],
+        "search_terms": [
+          "gas pump nozzle handle",
+          "pumping gasoline into car",
+          "credit card swiping at pump"
+        ],
+        "steps": [
+          "Air creates suction",
+          "Fluid blocks tip",
+          "Mechanical lever trips"
+        ],
+        "price": {
+          "label": "Gas station profit per gallon",
+          "value": 0.05,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-08-s2/short.mp4",
+        "title": "Why Gas Pumps Freeze Your Card & How They Know When to Stop",
+        "description": "Discover the hidden physics of how gas pumps auto-stop using air pressure and why your bank suddenly locks $125. We break down the Venturi effect and the surprisingly thin profit margins gas stations actually make per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#gasstation",
+          "#howitworks",
+          "#money",
+          "#physics"
+        ],
+        "script": [
+          "How do gas pumps know when to stop?",
+          "Inside the nozzle, a tiny air tube creates suction using moving fluid physics.",
+          "When gas rises and blocks the tip, that suction drops instantly.",
+          "A mechanical lever trips, slamming the valve shut without any electronics.",
+          "Meanwhile, your swipe triggers a temporary bank hold of roughly $125.",
+          "Stations actually only profit about five cents on each gallon sold.",
+          "Drop a comment if this surprised you, and follow for more everyday tech."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "btaW9bBMAiQ",
+          "url": "https://youtube.com/shorts/btaW9bBMAiQ"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
