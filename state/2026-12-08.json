@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-08",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Corner Store ATMs Work (And Make $7,200 a Year)",
+        "hook": "That beat-up ATM in your corner bodega isn't owned by a bank, and it prints quiet passive cash.",
+        "angle": "Explains the mechanical pick rollers and optical sensors that count bills, followed by the $3.00 surcharge split between machine owner, merchant, and network processor."
+      },
+      "day": "2026-12-08-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Gas Pumps Auto-Stop (And Freeze $125 on Your Card)",
+        "hook": "Ever wonder how gas pumps stop precisely at full while instantly locking $125 in your bank account?",
+        "angle": "Breaks down the mechanical Venturi effect tube that shuts off fuel flow without electronics, alongside the banking pre-authorization hold and 5-cent-per-gallon station profit."
+      },
+      "day": "2026-12-08-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "Inside Automatic Car Washes: Why a $16 Wash Costs $1.90",
+        "hook": "You pay sixteen dollars for a three-minute car wash, but the actual water and soap cost pennies.",
+        "angle": "Uncovers the water recycling filtration systems and chemical proportioners running behind the bay walls, revealing how automated tunnels sustain an 82% profit margin."
+      },
+      "day": "2026-12-08-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Highway Toll Cameras Bill You (And Keep 38% Profit)",
+        "hook": "Driving 70 miles per hour through highway toll gantries triggers a multi-million-dollar optical machine.",
+        "angle": "Covers high-speed infrared optical character recognition and RFID tag queries, detailing how private concessionaires collect millions in processing fees and penalties."
+      },
+      "day": "2026-12-08-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The Hidden 2-Second Journey of a Credit Card Swipe (And Who Takes a Cut)",
+        "hook": "Every time you tap your card for coffee, twelve separate entities touch your money in under two seconds.",
+        "angle": "This video walks through the hardware and financial pipeline of modern card transactions. Chapters cover the cryptographic handshake of EMV chips, the high-speed routing across Visa and Mastercard networks, and an exact fee breakdown showing how a $100 swipe is sliced between merchant acquirers, issuing banks, and fraud networks."
+      },
+      "day": "2026-12-08-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
