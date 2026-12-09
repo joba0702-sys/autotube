@@ -7,7 +7,75 @@
         "hook": "You hear that click at the pump, but how does it know your tank is full without electronics?",
         "angle": "Explains the purely mechanical Venturi tube inside the nozzle that trips the shut-off valve when fuel blocks air intake. Then reveals the razor-thin US station owner margin of roughly 5 to 7 cents of net profit per gallon sold."
       },
-      "day": "2026-12-09-s1"
+      "day": "2026-12-09-s1",
+      "script": {
+        "title": "How Gas Pumps Stop Automatically Without Electronics",
+        "description": "Ever wonder how a gas nozzle clicks off the second your tank is full? Discover the purely mechanical Venturi trick inside the nozzle and the surprisingly tiny profit margin station owners make per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#gasstation",
+          "#money"
+        ],
+        "lines": [
+          "How does a gas pump stop without any electronics?",
+          "Inside the nozzle tip is a tiny hole connected to a vacuum pipe.",
+          "As fuel flows, air is sucked through that hole to equalize pressure.",
+          "When liquid covers the hole, air stops, creating a sudden vacuum.",
+          "That vacuum pulls a mechanical diaphragm, instantly clicking the valve shut.",
+          "Station owners spend roughly twenty thousand dollars per pump, yet make almost nothing here.",
+          "After card processing and distribution fees, they average just five to seven cents of net profit per gallon.",
+          "Follow for more breakdowns of how everyday machines really work."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "fueling car tank",
+          "gas station price sign"
+        ],
+        "steps": [
+          "Air enters nozzle",
+          "Fuel blocks air hole",
+          "Vacuum snaps valve shut"
+        ],
+        "price": {
+          "label": "Net profit per gallon about",
+          "value": 0.05,
+          "prefix": "$",
+          "suffix": "/gal"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-09-s1/short.mp4",
+        "title": "How Gas Pumps Stop Automatically Without Electronics",
+        "description": "Ever wonder how a gas nozzle clicks off the second your tank is full? Discover the purely mechanical Venturi trick inside the nozzle and the surprisingly tiny profit margin station owners make per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#gasstation",
+          "#money"
+        ],
+        "script": [
+          "How does a gas pump stop without any electronics?",
+          "Inside the nozzle tip is a tiny hole connected to a vacuum pipe.",
+          "As fuel flows, air is sucked through that hole to equalize pressure.",
+          "When liquid covers the hole, air stops, creating a sudden vacuum.",
+          "That vacuum pulls a mechanical diaphragm, instantly clicking the valve shut.",
+          "Station owners spend roughly twenty thousand dollars per pump, yet make almost nothing here.",
+          "After card processing and distribution fees, they average just five to seven cents of net profit per gallon.",
+          "Follow for more breakdowns of how everyday machines really work."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "68jvpmFtN4Y",
+          "url": "https://youtube.com/shorts/68jvpmFtN4Y"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
