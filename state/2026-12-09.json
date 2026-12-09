@@ -159,7 +159,75 @@
         "hook": "Ever wonder where your suitcase vanishes on the conveyor belt? It hits an automated barcode rollercoaster.",
         "angle": "Details the array of multi-angle 360-degree optical barcode scanners and pneumatic diverter arms sorting thousands of bags per hour beneath the terminal. Concludes with the economics: airlines spend an average of $30 to track, reroute, or compensate for every mishandled bag."
       },
-      "day": "2026-12-09-s3"
+      "day": "2026-12-09-s3",
+      "script": {
+        "title": "Inside the Secret Maze Routing Your Luggage",
+        "description": "Behind the airport check-in desk lies a massive underground roller coaster sorting thousands of bags every hour. See how 360-degree scanners guide your suitcase and the real cost when one gets lost.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#airport",
+          "#aviation",
+          "#behindthescenes",
+          "#travel",
+          "#shorts"
+        ],
+        "lines": [
+          "Where does your suitcase actually vanish at check-in?",
+          "It drops into an underground maze of conveyor belts moving up to twenty miles per hour.",
+          "High-speed arrays of 360-degree laser scanners read your bag tag from any angle in milliseconds.",
+          "Powerful pneumatic diverter arms then shove the bag onto specific ramps matching your flight gate.",
+          "If a tag is smudged or hidden, it diverts to manual inspection stations instantly.",
+          "When bags do get lost, it gets expensive fast.",
+          "Airlines spend roughly thirty dollars tracking, rerouting, or delivering each mishandled suitcase.",
+          "Follow to discover the hidden mechanics running everyday travel."
+        ],
+        "search_terms": [
+          "airport baggage handling system",
+          "conveyor belt luggage scanner",
+          "airport underground luggage sorting"
+        ],
+        "steps": [
+          "360-degree scanners read tag",
+          "Pneumatic arms divert bag",
+          "Airlines reroute lost bags"
+        ],
+        "price": {
+          "label": "Cost per mishandled bag roughly",
+          "value": 30.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-09-s3/short.mp4",
+        "title": "Inside the Secret Maze Routing Your Luggage",
+        "description": "Behind the airport check-in desk lies a massive underground roller coaster sorting thousands of bags every hour. See how 360-degree scanners guide your suitcase and the real cost when one gets lost.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#airport",
+          "#aviation",
+          "#behindthescenes",
+          "#travel",
+          "#shorts"
+        ],
+        "script": [
+          "Where does your suitcase actually vanish at check-in?",
+          "It drops into an underground maze of conveyor belts moving up to twenty miles per hour.",
+          "High-speed arrays of 360-degree laser scanners read your bag tag from any angle in milliseconds.",
+          "Powerful pneumatic diverter arms then shove the bag onto specific ramps matching your flight gate.",
+          "If a tag is smudged or hidden, it diverts to manual inspection stations instantly.",
+          "When bags do get lost, it gets expensive fast.",
+          "Airlines spend roughly thirty dollars tracking, rerouting, or delivering each mishandled suitcase.",
+          "Follow to discover the hidden mechanics running everyday travel."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "hxe34iNn05c",
+          "url": "https://youtube.com/shorts/hxe34iNn05c"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
