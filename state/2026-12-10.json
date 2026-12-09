@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-10",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Stop Automatically (And Why Owners Earn $0.05/Gal)",
+        "hook": "Ever wonder how gas pumps click off automatically, and why station owners barely make a nickel per gallon?",
+        "angle": "Explains the purely mechanical Venturi effect tube inside fuel nozzles that prevents overflows, followed by a breakdown of wholesale fuel costs versus retail margins."
+      },
+      "day": "2026-12-10-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Independent ATMs Work (And Earn $3.00 Surcharges)",
+        "hook": "That bodega ATM looks sketchy, but it dispenses real cash and prints passive income for independent operators.",
+        "angle": "Details how internal optical sensors and friction rollers count five bills per second, then unpacks vault-cash financing and monthly surcharge splits."
+      },
+      "day": "2026-12-10-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How E-ZPass Scans at 65 MPH (And Costs Cities $0.14 Per Tag)",
+        "hook": "Flying under a highway toll gantry at highway speeds feels seamless, but the radio hardware and fees are wild.",
+        "angle": "Covers the 915 MHz RFID transponder communication with overhead receiver arrays and details the processing cuts taken before tax dollars reach highway maintenance."
+      },
+      "day": "2026-12-10-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Touchless Car Washes Work (And Spend Just $1.40 Per Wash)",
+        "hook": "You pay fifteen dollars for an automatic wash, but the actual water and chemicals cost barely pocket change.",
+        "angle": "Shows how dual-stage chemical impingement and high-pressure arch pumps dissolve road grime without brushes, alongside water reclamation systems that keep operating costs under $1.50."
+      },
+      "day": "2026-12-10-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a 2-Second Credit Card Swipe Works (And Where the 3% Fee Actually Goes)",
+        "hook": "Every card tap triggers a split-second global data relay across five financial institutions—all fighting over a tiny percentage of your purchase.",
+        "angle": "Chapters examine the point-of-sale terminal encryption and tokenization process, the routing path across card networks like Visa and Mastercard, and the exact mathematical breakdown of interchange, assessment, and merchant processor fees. It then analyzes the real-time machine-learning risk engines evaluating hundreds of fraud variables in milliseconds before settling funds 48 hours later."
+      },
+      "day": "2026-12-10-long"
+    }
+  },
+  "errors": [
+    "plan: Telegram sendMessage failed: Unauthorized"
+  ]
+}
