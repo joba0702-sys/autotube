@@ -83,7 +83,75 @@
         "hook": "Drop a quarter into a vending machine, and in 200 milliseconds, it measures the exact metal alloy.",
         "angle": "Breaks down optical size sensors and electromagnetic coils measuring metal conductivity to identify genuine coins and eject slugs. Explains operator unit economics: a $3,500 refurbished machine typically nets $300 to $420 monthly after product and location-fee costs."
       },
-      "day": "2026-12-09-s2"
+      "day": "2026-12-09-s2",
+      "script": {
+        "title": "How Vending Machines Spot Fakes in 200 Milliseconds",
+        "description": "Ever wonder how a vending machine catches fake coins almost instantly? Discover the electromagnetic sensor inside and the real monthly profit operators make.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#vendingmachine",
+          "#business"
+        ],
+        "lines": [
+          "Drop a quarter, and it’s scanned in 200 milliseconds.",
+          "Infrared beams first check the coin's precise diameter and thickness.",
+          "Then, it rolls past electromagnetic coils that test its metallic conductivity.",
+          "Real US quarters have a copper core wrapped in nickel, altering the magnetic field in a unique way.",
+          "Fake slugs fail the test, triggering a deflector that spits them into the reject tray.",
+          "A refurbished drink machine costs about $3,500 upfront.",
+          "After buying stock and paying roughly 15% in location fees, operators usually net $300 to $420 monthly.",
+          "Follow to see how everyday machines actually make money."
+        ],
+        "search_terms": [
+          "vending machine coin slot",
+          "coin mechanism inside",
+          "vending machine restock"
+        ],
+        "steps": [
+          "Infrared measures coin size",
+          "Coil tests metal conductivit",
+          "Fake slugs get rejected"
+        ],
+        "price": {
+          "label": "Refurbished machine costs about",
+          "value": 3500.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-09-s2/short.mp4",
+        "title": "How Vending Machines Spot Fakes in 200 Milliseconds",
+        "description": "Ever wonder how a vending machine catches fake coins almost instantly? Discover the electromagnetic sensor inside and the real monthly profit operators make.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#vendingmachine",
+          "#business"
+        ],
+        "script": [
+          "Drop a quarter, and it’s scanned in 200 milliseconds.",
+          "Infrared beams first check the coin's precise diameter and thickness.",
+          "Then, it rolls past electromagnetic coils that test its metallic conductivity.",
+          "Real US quarters have a copper core wrapped in nickel, altering the magnetic field in a unique way.",
+          "Fake slugs fail the test, triggering a deflector that spits them into the reject tray.",
+          "A refurbished drink machine costs about $3,500 upfront.",
+          "After buying stock and paying roughly 15% in location fees, operators usually net $300 to $420 monthly.",
+          "Follow to see how everyday machines actually make money."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "WLBbz3MEPCQ",
+          "url": "https://youtube.com/shorts/WLBbz3MEPCQ"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
