@@ -1,0 +1,104 @@
+{
+  "day": "2026-12-11",
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 24,
+      "views": 7087,
+      "video_count": 40,
+      "videos": [
+        {
+          "id": "yzdLZ1vX3OE",
+          "title": "Why touchless car washes cost you $15 but pennies to run #shorts",
+          "views": 95,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-10T08:51:37Z"
+        },
+        {
+          "id": "oKcqDpzr3tY",
+          "title": "How E-ZPass Scans You at 65 MPH (And Who Profits) #shorts",
+          "views": 11,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-10T06:39:27Z"
+        },
+        {
+          "id": "ENZ13NUreZI",
+          "title": "The Hidden Money Behind Corner Store ATMs #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-10T05:00:21Z"
+        },
+        {
+          "id": "OsFuGMb86RE",
+          "title": "Why Gas Pumps Click Off (And What Owners Actually Make) #shorts",
+          "views": 46,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-10T01:18:43Z"
+        },
+        {
+          "id": "hxe34iNn05c",
+          "title": "Inside the Secret Maze Routing Your Luggage #shorts",
+          "views": 192,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-09T04:39:28Z"
+        },
+        {
+          "id": "WLBbz3MEPCQ",
+          "title": "How Vending Machines Spot Fakes in 200 Milliseconds #shorts",
+          "views": 29,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-09T02:23:01Z"
+        },
+        {
+          "id": "68jvpmFtN4Y",
+          "title": "How Gas Pumps Stop Automatically Without Electronics #shorts",
+          "views": 34,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-09T00:38:27Z"
+        },
+        {
+          "id": "O5H7L321zHc",
+          "title": "Why A $16 Car Wash Costs Pennies To Run #shorts",
+          "views": 85,
+          "likes": 1,
+          "comments": 1,
+          "published": "2026-12-08T06:47:21Z"
+        },
+        {
+          "id": "btaW9bBMAiQ",
+          "title": "Why Gas Pumps Freeze Your Card & How They Know When to Stop #shorts",
+          "views": 73,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-12-08T05:40:41Z"
+        },
+        {
+          "id": "_31hfXF3x9o",
+          "title": "How Corner Store ATMs Print Passive Cash #shorts",
+          "views": 55,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-08T03:32:08Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "hxe34iNn05c",
+      "title": "Inside the Secret Maze Routing Your Luggage #shorts",
+      "views": 192,
+      "likes": 0,
+      "comments": 0,
+      "published": "2026-12-09T04:39:28Z"
+    }
+  }
+}
