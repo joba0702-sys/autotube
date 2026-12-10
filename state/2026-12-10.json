@@ -7,7 +7,75 @@
         "hook": "Ever wonder how gas pumps click off automatically, and why station owners barely make a nickel per gallon?",
         "angle": "Explains the purely mechanical Venturi effect tube inside fuel nozzles that prevents overflows, followed by a breakdown of wholesale fuel costs versus retail margins."
       },
-      "day": "2026-12-10-s1"
+      "day": "2026-12-10-s1",
+      "script": {
+        "title": "Why Gas Pumps Click Off (And What Owners Actually Make)",
+        "description": "Discover the purely mechanical trick behind automatic gas pump shutoffs and find out why station owners make almost nothing on fuel. See how the Venturi effect works and where the money actually goes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#howitworks",
+          "#business",
+          "#gasstation"
+        ],
+        "lines": [
+          "Gas pumps shut off with zero electronics involved.",
+          "Inside the nozzle tip sits a tiny sensing tube.",
+          "Flowing fuel creates suction, pulling air through that tube via the Venturi effect.",
+          "When gas covers the hole, vacuum collapses a diaphragm, instantly triggering the mechanical click.",
+          "Yet despite pumping thousands of gallons, station owners barely profit here.",
+          "Wholesale fuel costs, refinery margins, and credit card swipe fees swallow most revenue.",
+          "Operators typically net roughly five to ten cents per gallon, making their real profit on convenience store snacks.",
+          "Follow to discover the hidden mechanics and money behind everyday things."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "fuel flowing car",
+          "convenience store snacks"
+        ],
+        "steps": [
+          "Air enters nozzle tube",
+          "Fuel blocks air hole",
+          "Vacuum trips mechanical shut"
+        ],
+        "price": {
+          "label": "Average station profit about",
+          "value": 0.07,
+          "prefix": "$",
+          "suffix": "/gal"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-10-s1/short.mp4",
+        "title": "Why Gas Pumps Click Off (And What Owners Actually Make)",
+        "description": "Discover the purely mechanical trick behind automatic gas pump shutoffs and find out why station owners make almost nothing on fuel. See how the Venturi effect works and where the money actually goes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#howitworks",
+          "#business",
+          "#gasstation"
+        ],
+        "script": [
+          "Gas pumps shut off with zero electronics involved.",
+          "Inside the nozzle tip sits a tiny sensing tube.",
+          "Flowing fuel creates suction, pulling air through that tube via the Venturi effect.",
+          "When gas covers the hole, vacuum collapses a diaphragm, instantly triggering the mechanical click.",
+          "Yet despite pumping thousands of gallons, station owners barely profit here.",
+          "Wholesale fuel costs, refinery margins, and credit card swipe fees swallow most revenue.",
+          "Operators typically net roughly five to ten cents per gallon, making their real profit on convenience store snacks.",
+          "Follow to discover the hidden mechanics and money behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "OsFuGMb86RE",
+          "url": "https://youtube.com/shorts/OsFuGMb86RE"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
