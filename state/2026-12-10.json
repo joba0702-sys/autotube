@@ -235,7 +235,69 @@
         "hook": "You pay fifteen dollars for an automatic wash, but the actual water and chemicals cost barely pocket change.",
         "angle": "Shows how dual-stage chemical impingement and high-pressure arch pumps dissolve road grime without brushes, alongside water reclamation systems that keep operating costs under $1.50."
       },
-      "day": "2026-12-10-s4"
+      "day": "2026-12-10-s4",
+      "script": {
+        "title": "Why touchless car washes cost you $15 but pennies to run",
+        "description": "Ever wonder how touchless car washes clean your car without brushes while costing very little to operate? We break down the chemical science and actual running costs behind your local wash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#carwash",
+          "#howthingswork",
+          "#businesseconomics"
+        ],
+        "lines": [
+          "You pay fifteen bucks, but the actual wash costs pennies.",
+          "First, high-pressure arches blast off loose dirt with recycled water.",
+          "Next, specialized soaps called surfactants chemically bond to stubborn grease.",
+          "Finally, a high-pressure rinse sweeps the dissolved grime right off the paint.",
+          "Surprisingly, electricity, water, and chemicals cost the owner roughly one dollar and forty cents per vehicle.",
+          "Comment your favorite shortcut for keeping your car clean."
+        ],
+        "search_terms": [
+          "touchless car wash",
+          "automatic car wash sprayers",
+          "car wash facility water"
+        ],
+        "steps": [
+          "High pressure rinse",
+          "Surfactant chemical spray",
+          "Final rinse cycle"
+        ],
+        "price": {
+          "label": "Cost per wash is about",
+          "value": 1.4,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-10-s4/short.mp4",
+        "title": "Why touchless car washes cost you $15 but pennies to run",
+        "description": "Ever wonder how touchless car washes clean your car without brushes while costing very little to operate? We break down the chemical science and actual running costs behind your local wash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#carwash",
+          "#howthingswork",
+          "#businesseconomics"
+        ],
+        "script": [
+          "You pay fifteen bucks, but the actual wash costs pennies.",
+          "First, high-pressure arches blast off loose dirt with recycled water.",
+          "Next, specialized soaps called surfactants chemically bond to stubborn grease.",
+          "Finally, a high-pressure rinse sweeps the dissolved grime right off the paint.",
+          "Surprisingly, electricity, water, and chemicals cost the owner roughly one dollar and forty cents per vehicle.",
+          "Comment your favorite shortcut for keeping your car clean."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "yzdLZ1vX3OE",
+          "url": "https://youtube.com/shorts/yzdLZ1vX3OE"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
