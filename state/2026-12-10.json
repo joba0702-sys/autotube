@@ -83,7 +83,75 @@
         "hook": "That bodega ATM looks sketchy, but it dispenses real cash and prints passive income for independent operators.",
         "angle": "Details how internal optical sensors and friction rollers count five bills per second, then unpacks vault-cash financing and monthly surcharge splits."
       },
-      "day": "2026-12-10-s2"
+      "day": "2026-12-10-s2",
+      "script": {
+        "title": "The Hidden Money Behind Corner Store ATMs",
+        "description": "Bodega ATMs might look sketchy, but their internal sensors and surcharge splits make them surprisingly lucrative. Here is how independent operators turn cash dispensing into passive monthly income.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#money",
+          "#howitworks",
+          "#economics"
+        ],
+        "lines": [
+          "That sketchy bodega ATM is a tiny goldmine.",
+          "Inside, motorized rubber rollers pull bills individually, dispensing up to five per second.",
+          "High-speed optical sensors measure each bill's thickness to make sure two never stick together.",
+          "A standalone machine costs about twenty-five hundred dollars brand new.",
+          "Independent operators load roughly three to five thousand dollars of their own vault cash.",
+          "When you pay that three-dollar fee, the operator splits it, often pocketing about two dollars.",
+          "Just two hundred monthly withdrawals can generate four hundred dollars in pure profit.",
+          "Hit follow to see how everyday things make money."
+        ],
+        "search_terms": [
+          "atm machine mechanism",
+          "counting cash roller",
+          "bodega store cash"
+        ],
+        "steps": [
+          "Card PIN verified",
+          "Rollers separate bills",
+          "Optical sensors verify"
+        ],
+        "price": {
+          "label": "Basic ATM costs about",
+          "value": 2500.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-10-s2/short.mp4",
+        "title": "The Hidden Money Behind Corner Store ATMs",
+        "description": "Bodega ATMs might look sketchy, but their internal sensors and surcharge splits make them surprisingly lucrative. Here is how independent operators turn cash dispensing into passive monthly income.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#money",
+          "#howitworks",
+          "#economics"
+        ],
+        "script": [
+          "That sketchy bodega ATM is a tiny goldmine.",
+          "Inside, motorized rubber rollers pull bills individually, dispensing up to five per second.",
+          "High-speed optical sensors measure each bill's thickness to make sure two never stick together.",
+          "A standalone machine costs about twenty-five hundred dollars brand new.",
+          "Independent operators load roughly three to five thousand dollars of their own vault cash.",
+          "When you pay that three-dollar fee, the operator splits it, often pocketing about two dollars.",
+          "Just two hundred monthly withdrawals can generate four hundred dollars in pure profit.",
+          "Hit follow to see how everyday things make money."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "ENZ13NUreZI",
+          "url": "https://youtube.com/shorts/ENZ13NUreZI"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
