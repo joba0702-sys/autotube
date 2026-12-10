@@ -357,6 +357,7 @@
   },
   "errors": [
     "plan: Telegram sendMessage failed: Unauthorized",
-    "long: No module named 'PIL'"
+    "long: No module named 'PIL'",
+    "report: Telegram sendMessage failed: Unauthorized"
   ]
 }
