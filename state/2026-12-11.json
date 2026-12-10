@@ -100,5 +100,50 @@
       "comments": 0,
       "published": "2026-12-09T04:39:28Z"
     }
-  }
+  },
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Coinstar Sorts 600 Coins/Min (And Keeps 12.5%) #shorts",
+        "hook": "Ever wonder how Coinstar counts loose change in seconds while pocketing 12.5% of your cash?",
+        "angle": "Explains the acoustic sensor technology that identifies coins by their metallic bounce frequency. Breaks down how machines net over $3,000 monthly with near-zero operating overhead."
+      },
+      "day": "2026-12-11-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "Why Laundromat Washers Cost $7 (Owner Pays $0.42) #shorts",
+        "hook": "That heavy commercial washer you pay $7 for only costs the laundromat owner 42 cents to spin.",
+        "angle": "Covers industrial direct-drive inverter motors engineered for 30,000 cycles with minimal water usage. Shows the exact utility breakdown and how stores maintain 65% profit margins."
+      },
+      "day": "2026-12-11-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Self-Checkouts Detect Fraud (Inside $12,000 Kiosks) #shorts",
+        "hook": "Drop an item on the scanner, and invisible scales calculate weight discrepancy down to 0.1 grams.",
+        "angle": "Reveals the sub-millimeter load cells and overhead computer-vision cameras inside every $12,000 kiosk. Details how stores recoup costs by slashing cashier payroll by 75%."
+      },
+      "day": "2026-12-11-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How DC Fast Chargers Push 350kW (At a 400% Markup) #shorts",
+        "hook": "Plugging in your EV takes 20 minutes, but operators mark up that electricity by over 400%.",
+        "angle": "Breaks down liquid-cooled cables moving 500 amps safely into a battery pack. Explains why power companies levy massive demand charges and where the driver's $0.48/kWh fee actually goes."
+      },
+      "day": "2026-12-11-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "Inside the 2-Second Journey of a Credit Card Swipe (And Who Takes 3%)",
+        "hook": "When you tap your card for a $100 dinner, five financial giants split $3 in under two seconds.",
+        "angle": "Chapters walk step-by-step through the encrypted POS handshake, tokenization vaults, and payment routing via Visa/Mastercard networks. Viewers will discover the hidden interchange fee breakdown between issuing banks, acquiring processors, and payment gateways. The video finishes by revealing the exact profit margins of the global $10 trillion cashless economy."
+      },
+      "day": "2026-12-11-long"
+    }
+  },
+  "errors": [
+    "plan: Telegram sendMessage failed: Unauthorized"
+  ]
 }
