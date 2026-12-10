@@ -159,7 +159,75 @@
         "hook": "Flying under a highway toll gantry at highway speeds feels seamless, but the radio hardware and fees are wild.",
         "angle": "Covers the 915 MHz RFID transponder communication with overhead receiver arrays and details the processing cuts taken before tax dollars reach highway maintenance."
       },
-      "day": "2026-12-10-s3"
+      "day": "2026-12-10-s3",
+      "script": {
+        "title": "How E-ZPass Scans You at 65 MPH (And Who Profits)",
+        "description": "Ever wonder how an overhead toll gantry reads your transponder without slowing you down? Here is the radio technology behind E-ZPass and the private vendor fees taken from every toll.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#engineering",
+          "#infrastructure",
+          "#money"
+        ],
+        "lines": [
+          "You hit that toll at sixty-five miles per hour.",
+          "Overhead antennas blast a 915-megahertz radio pulse.",
+          "That beam actually powers your windshield tag, reflecting your account ID in milliseconds.",
+          "High-speed cameras sync instantly to match your license plate.",
+          "The tags cost agencies roughly ten dollars to buy.",
+          "But private processing vendors take about fourteen cents per scan.",
+          "Between merchant fees and software cuts, contractors take up to ten percent of toll revenue.",
+          "Follow along for the hidden money behind everyday things."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "ezpass windshield transponder",
+          "highway traffic high speed"
+        ],
+        "steps": [
+          "Radio wave powers tag",
+          "Tag reflects ID",
+          "Cameras verify plate"
+        ],
+        "price": {
+          "label": "Tag processing fee roughly",
+          "value": 0.14,
+          "prefix": "$",
+          "suffix": "/scan"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-10-s3/short.mp4",
+        "title": "How E-ZPass Scans You at 65 MPH (And Who Profits)",
+        "description": "Ever wonder how an overhead toll gantry reads your transponder without slowing you down? Here is the radio technology behind E-ZPass and the private vendor fees taken from every toll.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#engineering",
+          "#infrastructure",
+          "#money"
+        ],
+        "script": [
+          "You hit that toll at sixty-five miles per hour.",
+          "Overhead antennas blast a 915-megahertz radio pulse.",
+          "That beam actually powers your windshield tag, reflecting your account ID in milliseconds.",
+          "High-speed cameras sync instantly to match your license plate.",
+          "The tags cost agencies roughly ten dollars to buy.",
+          "But private processing vendors take about fourteen cents per scan.",
+          "Between merchant fees and software cuts, contractors take up to ten percent of toll revenue.",
+          "Follow along for the hidden money behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "oKcqDpzr3tY",
+          "url": "https://youtube.com/shorts/oKcqDpzr3tY"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
