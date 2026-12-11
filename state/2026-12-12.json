@@ -1,0 +1,104 @@
+{
+  "day": "2026-12-12",
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 7330,
+      "video_count": 45,
+      "videos": [
+        {
+          "id": "529NXXMkpl0",
+          "title": "The $7,280 Machine Behind $8 Movie Theater Popcorn #shorts",
+          "views": 3,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-11T15:53:39Z"
+        },
+        {
+          "id": "PKQIffWpWPU",
+          "title": "The Hidden Markup on 350kW EV Fast Chargers #shorts",
+          "views": 43,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-11T10:07:31Z"
+        },
+        {
+          "id": "zxeZ8jRjtlc",
+          "title": "The $12,000 Tech Inside Supermarket Self-Checkouts #shorts",
+          "views": 26,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-11T08:25:15Z"
+        },
+        {
+          "id": "HZLYiDi7InI",
+          "title": "The Real Cost to Run a Laundromat Washer #shorts",
+          "views": 16,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-11T07:03:33Z"
+        },
+        {
+          "id": "WlqLYHAsIPM",
+          "title": "How Coinstar Actually Sorts 600 Coins a Minute #shorts",
+          "views": 54,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-11T04:10:52Z"
+        },
+        {
+          "id": "yzdLZ1vX3OE",
+          "title": "Why touchless car washes cost you $15 but pennies to run #shorts",
+          "views": 143,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-10T08:51:37Z"
+        },
+        {
+          "id": "oKcqDpzr3tY",
+          "title": "How E-ZPass Scans You at 65 MPH (And Who Profits) #shorts",
+          "views": 17,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-10T06:39:27Z"
+        },
+        {
+          "id": "ENZ13NUreZI",
+          "title": "The Hidden Money Behind Corner Store ATMs #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-10T05:00:21Z"
+        },
+        {
+          "id": "OsFuGMb86RE",
+          "title": "Why Gas Pumps Click Off (And What Owners Actually Make) #shorts",
+          "views": 51,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-10T01:18:43Z"
+        },
+        {
+          "id": "hxe34iNn05c",
+          "title": "Inside the Secret Maze Routing Your Luggage #shorts",
+          "views": 200,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-09T04:39:28Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "hxe34iNn05c",
+      "title": "Inside the Secret Maze Routing Your Luggage #shorts",
+      "views": 200,
+      "likes": 0,
+      "comments": 0,
+      "published": "2026-12-09T04:39:28Z"
+    }
+  }
+}
