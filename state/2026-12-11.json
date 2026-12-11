@@ -336,7 +336,71 @@
         "hook": "Plugging in your EV takes 20 minutes, but operators mark up that electricity by over 400%.",
         "angle": "Breaks down liquid-cooled cables moving 500 amps safely into a battery pack. Explains why power companies levy massive demand charges and where the driver's $0.48/kWh fee actually goes."
       },
-      "day": "2026-12-11-s4"
+      "day": "2026-12-11-s4",
+      "script": {
+        "title": "The Hidden Markup on 350kW EV Fast Chargers",
+        "description": "Discover how liquid-cooled cables push 350 kilowatts into an electric vehicle and why charging station operators mark up electricity by over 400 percent.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#evcharging",
+          "#electricvehicles",
+          "#howthingswork"
+        ],
+        "lines": [
+          "That fast EV charge comes with a massive markup.",
+          "Inside the pedestal, massive power electronics convert grid AC power into high-voltage DC current.",
+          "Pushing up to five hundred amps generates extreme heat, requiring liquid-cooled cables to keep the lines from melting.",
+          "Operators pay utilities roughly twelve cents per kilowatt-hour, plus steep demand charges for peak grid strain.",
+          "They resell that juice to drivers for about forty-eight cents per kilowatt-hour.",
+          "That is a four hundred percent markup just for the convenience of speed.",
+          "Would you pay extra to charge in twenty minutes? Comment below and follow for more."
+        ],
+        "search_terms": [
+          "electric vehicle charging station",
+          "ev charger plug cable",
+          "charging station screen dashboard"
+        ],
+        "steps": [
+          "Convert AC to DC",
+          "Liquid cool cables",
+          "Deliver 350kW power"
+        ],
+        "price": {
+          "label": "Markup on fast charging",
+          "value": 400.0,
+          "prefix": "",
+          "suffix": "%"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-11-s4/short.mp4",
+        "title": "The Hidden Markup on 350kW EV Fast Chargers",
+        "description": "Discover how liquid-cooled cables push 350 kilowatts into an electric vehicle and why charging station operators mark up electricity by over 400 percent.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#evcharging",
+          "#electricvehicles",
+          "#howthingswork"
+        ],
+        "script": [
+          "That fast EV charge comes with a massive markup.",
+          "Inside the pedestal, massive power electronics convert grid AC power into high-voltage DC current.",
+          "Pushing up to five hundred amps generates extreme heat, requiring liquid-cooled cables to keep the lines from melting.",
+          "Operators pay utilities roughly twelve cents per kilowatt-hour, plus steep demand charges for peak grid strain.",
+          "They resell that juice to drivers for about forty-eight cents per kilowatt-hour.",
+          "That is a four hundred percent markup just for the convenience of speed.",
+          "Would you pay extra to charge in twenty minutes? Comment below and follow for more."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "PKQIffWpWPU",
+          "url": "https://youtube.com/shorts/PKQIffWpWPU"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
