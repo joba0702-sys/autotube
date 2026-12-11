@@ -108,7 +108,77 @@
         "hook": "Ever wonder how Coinstar counts loose change in seconds while pocketing 12.5% of your cash?",
         "angle": "Explains the acoustic sensor technology that identifies coins by their metallic bounce frequency. Breaks down how machines net over $3,000 monthly with near-zero operating overhead."
       },
-      "day": "2026-12-11-s1"
+      "day": "2026-12-11-s1",
+      "script": {
+        "title": "How Coinstar Actually Sorts 600 Coins a Minute",
+        "description": "Coinstar machines don't just rely on coin size to count your change. They use acoustic sensors that listen to the unique metallic ping of every coin as it drops. Here is the engineering and business behind your loose change.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#coinstar",
+          "#money",
+          "#engineering",
+          "#business"
+        ],
+        "lines": [
+          "How does Coinstar sort change so ridiculously fast?",
+          "Inside, your coins drop onto a steel plate.",
+          "An acoustic sensor listens to the exact pitch of each bounce.",
+          "Because every coin alloy resonates at a unique sound frequency, it instantly identifies them.",
+          "A spinning disc then flings up to six hundred coins a minute into sorting bins.",
+          "For the service, Coinstar takes about twelve and a half percent.",
+          "A single busy kiosk can net over three thousand dollars a month.",
+          "The grocery store gets a small commission, but machine maintenance is practically zero.",
+          "Follow to learn how the hidden money machine really works."
+        ],
+        "search_terms": [
+          "pouring coins into machine",
+          "coin sorting mechanism",
+          "supermarket coinstar kiosk"
+        ],
+        "steps": [
+          "Coins strike plate",
+          "Sensor reads acoustic pitch",
+          "Centrifugal disc sorts coins"
+        ],
+        "price": {
+          "label": "Busy machine monthly revenue",
+          "value": 3000.0,
+          "prefix": "$",
+          "suffix": "/mo"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-11-s1/short.mp4",
+        "title": "How Coinstar Actually Sorts 600 Coins a Minute",
+        "description": "Coinstar machines don't just rely on coin size to count your change. They use acoustic sensors that listen to the unique metallic ping of every coin as it drops. Here is the engineering and business behind your loose change.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#coinstar",
+          "#money",
+          "#engineering",
+          "#business"
+        ],
+        "script": [
+          "How does Coinstar sort change so ridiculously fast?",
+          "Inside, your coins drop onto a steel plate.",
+          "An acoustic sensor listens to the exact pitch of each bounce.",
+          "Because every coin alloy resonates at a unique sound frequency, it instantly identifies them.",
+          "A spinning disc then flings up to six hundred coins a minute into sorting bins.",
+          "For the service, Coinstar takes about twelve and a half percent.",
+          "A single busy kiosk can net over three thousand dollars a month.",
+          "The grocery store gets a small commission, but machine maintenance is practically zero.",
+          "Follow to learn how the hidden money machine really works."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "WlqLYHAsIPM",
+          "url": "https://youtube.com/shorts/WlqLYHAsIPM"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
