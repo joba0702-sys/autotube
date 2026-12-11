@@ -186,7 +186,75 @@
         "hook": "That heavy commercial washer you pay $7 for only costs the laundromat owner 42 cents to spin.",
         "angle": "Covers industrial direct-drive inverter motors engineered for 30,000 cycles with minimal water usage. Shows the exact utility breakdown and how stores maintain 65% profit margins."
       },
-      "day": "2026-12-11-s2"
+      "day": "2026-12-11-s2",
+      "script": {
+        "title": "The Real Cost to Run a Laundromat Washer",
+        "description": "Commercial laundromat washers charge around seven dollars per load, but the actual utility cost is surprisingly tiny. Here is the industrial engineering and economics behind public laundry machines.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#engineering",
+          "#economics",
+          "#howitworks"
+        ],
+        "lines": [
+          "That seven-dollar laundromat cycle costs the owner forty-two cents.",
+          "Inside, an industrial direct-drive inverter motor spins the drum.",
+          "Built to survive thirty thousand cycles, it pulls under fifteen gallons of water.",
+          "Sensors weigh the load and dispense just enough water to wet the clothes.",
+          "The electricity costs roughly seven cents, and the water about thirty-five cents.",
+          "The catch is the upfront investment: each commercial washer costs about ten thousand dollars.",
+          "Once paid off, laundromats typically pocket a sixty-five percent profit margin.",
+          "Follow to see what everyday things actually cost."
+        ],
+        "search_terms": [
+          "commercial laundromat",
+          "washing machine drum spinning",
+          "laundromat interior"
+        ],
+        "steps": [
+          "Load is weighed",
+          "Direct drive spins",
+          "Water drains quickly"
+        ],
+        "price": {
+          "label": "Commercial washer costs about",
+          "value": 10000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-11-s2/short.mp4",
+        "title": "The Real Cost to Run a Laundromat Washer",
+        "description": "Commercial laundromat washers charge around seven dollars per load, but the actual utility cost is surprisingly tiny. Here is the industrial engineering and economics behind public laundry machines.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#engineering",
+          "#economics",
+          "#howitworks"
+        ],
+        "script": [
+          "That seven-dollar laundromat cycle costs the owner forty-two cents.",
+          "Inside, an industrial direct-drive inverter motor spins the drum.",
+          "Built to survive thirty thousand cycles, it pulls under fifteen gallons of water.",
+          "Sensors weigh the load and dispense just enough water to wet the clothes.",
+          "The electricity costs roughly seven cents, and the water about thirty-five cents.",
+          "The catch is the upfront investment: each commercial washer costs about ten thousand dollars.",
+          "Once paid off, laundromats typically pocket a sixty-five percent profit margin.",
+          "Follow to see what everyday things actually cost."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "HZLYiDi7InI",
+          "url": "https://youtube.com/shorts/HZLYiDi7InI"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
