@@ -262,7 +262,73 @@
         "hook": "Drop an item on the scanner, and invisible scales calculate weight discrepancy down to 0.1 grams.",
         "angle": "Reveals the sub-millimeter load cells and overhead computer-vision cameras inside every $12,000 kiosk. Details how stores recoup costs by slashing cashier payroll by 75%."
       },
-      "day": "2026-12-11-s3"
+      "day": "2026-12-11-s3",
+      "script": {
+        "title": "The $12,000 Tech Inside Supermarket Self-Checkouts",
+        "description": "Ever wonder how self-checkouts catch an unscanned item or barcode swap instantly? Inside each $12,000 kiosk are precision load cells and computer-vision cameras designed to catch fraud. Here is how retailers spend thousands upfront to cut labor costs.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#retail",
+          "#technology",
+          "#money",
+          "#business"
+        ],
+        "lines": [
+          "That self-checkout scanner knows exactly what you dropped.",
+          "Inside the bagging area, precision load cells measure weight changes down to a fraction of an ounce.",
+          "Overhead AI cameras simultaneously cross-reference the item's visual profile against the barcode you scanned.",
+          "If you ring up a steak as cheaper onions, the system flags the weight-to-pixel mismatch immediately.",
+          "Each full kiosk costs supermarkets roughly $12,000 to install.",
+          "Yet stores gladly pay it, slashing frontline cashier payroll by about 75%.",
+          "Hit follow to see the money behind everyday tech."
+        ],
+        "search_terms": [
+          "self checkout kiosk",
+          "barcode scanner supermarket",
+          "security camera retail"
+        ],
+        "steps": [
+          "Load cells weigh item",
+          "Cameras verify barcode match",
+          "Software flags mismatch"
+        ],
+        "price": {
+          "label": "One self-checkout kiosk costs",
+          "value": 12000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-11-s3/short.mp4",
+        "title": "The $12,000 Tech Inside Supermarket Self-Checkouts",
+        "description": "Ever wonder how self-checkouts catch an unscanned item or barcode swap instantly? Inside each $12,000 kiosk are precision load cells and computer-vision cameras designed to catch fraud. Here is how retailers spend thousands upfront to cut labor costs.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#retail",
+          "#technology",
+          "#money",
+          "#business"
+        ],
+        "script": [
+          "That self-checkout scanner knows exactly what you dropped.",
+          "Inside the bagging area, precision load cells measure weight changes down to a fraction of an ounce.",
+          "Overhead AI cameras simultaneously cross-reference the item's visual profile against the barcode you scanned.",
+          "If you ring up a steak as cheaper onions, the system flags the weight-to-pixel mismatch immediately.",
+          "Each full kiosk costs supermarkets roughly $12,000 to install.",
+          "Yet stores gladly pay it, slashing frontline cashier payroll by about 75%.",
+          "Hit follow to see the money behind everyday tech."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "zxeZ8jRjtlc",
+          "url": "https://youtube.com/shorts/zxeZ8jRjtlc"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
