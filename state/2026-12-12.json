@@ -326,7 +326,75 @@
         "hook": "Underground magnetic pucks alert parking enforcement the exact second your meter expires.",
         "angle": "Covers the in-ground vehicle detection sensors that instantly zero out paid time when drivers pull away. Explains the revenue-share split between city municipalities and private meter management firms."
       },
-      "day": "2026-12-12-s4"
+      "day": "2026-12-12-s4",
+      "script": {
+        "title": "Why Parking Meters Instantly Reset Your Leftover Time",
+        "description": "Smart parking meters use buried magnetic sensors to track when cars arrive and leave. Here is the hidden tech and revenue-sharing business model powering municipal street parking.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#parking",
+          "#smartcities",
+          "#money",
+          "#tech"
+        ],
+        "lines": [
+          "Underground magnetic pucks track your exact parking spot.",
+          "In-ground magnetometers detect metal distortion when you pull away.",
+          "The second you leave, they instantly wipe leftover paid time to zero.",
+          "If time expires while parked, the sensor alerts enforcement officers nearby.",
+          "A single prime parking spot can generate roughly $18,000 a year in fees and fines.",
+          "Cities typically hand private meter companies about 20 to 30 percent of that revenue.",
+          "Each smart meter costs roughly $5,000 to purchase and install.",
+          "Follow along to uncover the hidden money behind everyday tech."
+        ],
+        "search_terms": [
+          "smart parking meter",
+          "parking enforcement officer",
+          "car parking street"
+        ],
+        "steps": [
+          "Sensor detects car",
+          "Paid time resets",
+          "Revenue is split"
+        ],
+        "price": {
+          "label": "Annual revenue per prime spot",
+          "value": 18000.0,
+          "prefix": "$",
+          "suffix": "/year"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-12-s4/short.mp4",
+        "title": "Why Parking Meters Instantly Reset Your Leftover Time",
+        "description": "Smart parking meters use buried magnetic sensors to track when cars arrive and leave. Here is the hidden tech and revenue-sharing business model powering municipal street parking.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#parking",
+          "#smartcities",
+          "#money",
+          "#tech"
+        ],
+        "script": [
+          "Underground magnetic pucks track your exact parking spot.",
+          "In-ground magnetometers detect metal distortion when you pull away.",
+          "The second you leave, they instantly wipe leftover paid time to zero.",
+          "If time expires while parked, the sensor alerts enforcement officers nearby.",
+          "A single prime parking spot can generate roughly $18,000 a year in fees and fines.",
+          "Cities typically hand private meter companies about 20 to 30 percent of that revenue.",
+          "Each smart meter costs roughly $5,000 to purchase and install.",
+          "Follow along to uncover the hidden money behind everyday tech."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "uqLFFv-rjCE",
+          "url": "https://youtube.com/shorts/uqLFFv-rjCE"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
