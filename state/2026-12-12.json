@@ -254,7 +254,71 @@
         "hook": "Freestanding ice kiosks make thousands a month selling tap water frozen into cubes for pennies.",
         "angle": "Details how standalone ice vending machines freeze, chop, and bag bulk ice on demand without human labor. Details the water, electricity, and lease costs behind their 90% operating margins."
       },
-      "day": "2026-12-12-s3"
+      "day": "2026-12-12-s3",
+      "script": {
+        "title": "The Absurd Profit Margin on Vending Machine Ice",
+        "description": "Standalone ice kiosks turn tap water into bags of ice on demand with zero human labor. Here is how these machines freeze, slice, and turn pennies into thousands every month.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#howitworks",
+          "#money"
+        ],
+        "lines": [
+          "That parking lot ice machine is basically printing money.",
+          "Inside, city tap water runs through reverse osmosis filters onto freezing plates.",
+          "A grid heats slightly to release the sheet, mechanical fingers slice it into cubes, and an internal scale drops them directly into a plastic bag.",
+          "The entire bagging process takes roughly eight seconds, using zero human labor.",
+          "For a standard twenty-pound bag selling at three dollars, the municipal water and electricity cost only about eighteen cents.",
+          "Owners pay roughly five hundred dollars a month in lot rent to store owners, keeping over eighty percent of every sale.",
+          "Follow to see what everyday things actually cost to make."
+        ],
+        "search_terms": [
+          "ice vending machine",
+          "commercial ice maker",
+          "bagging ice"
+        ],
+        "steps": [
+          "Filters tap water",
+          "Cubes grid cut",
+          "Bags on demand"
+        ],
+        "price": {
+          "label": "Cost to produce one bag",
+          "value": 0.18,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-12-s3/short.mp4",
+        "title": "The Absurd Profit Margin on Vending Machine Ice",
+        "description": "Standalone ice kiosks turn tap water into bags of ice on demand with zero human labor. Here is how these machines freeze, slice, and turn pennies into thousands every month.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#howitworks",
+          "#money"
+        ],
+        "script": [
+          "That parking lot ice machine is basically printing money.",
+          "Inside, city tap water runs through reverse osmosis filters onto freezing plates.",
+          "A grid heats slightly to release the sheet, mechanical fingers slice it into cubes, and an internal scale drops them directly into a plastic bag.",
+          "The entire bagging process takes roughly eight seconds, using zero human labor.",
+          "For a standard twenty-pound bag selling at three dollars, the municipal water and electricity cost only about eighteen cents.",
+          "Owners pay roughly five hundred dollars a month in lot rent to store owners, keeping over eighty percent of every sale.",
+          "Follow to see what everyday things actually cost to make."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "47my3prOuS4",
+          "url": "https://youtube.com/shorts/47my3prOuS4"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
