@@ -108,7 +108,71 @@
         "hook": "That fountain soda you just paid $3.50 for costs the restaurant less than a dime to make.",
         "angle": "Explains the mechanical ratio of carbonators to bag-in-box syrup that delivers 85% gross margins. Breaks down exact per-unit costs of the cup, lid, straw, and soda syrup."
       },
-      "day": "2026-12-12-s1"
+      "day": "2026-12-12-s1",
+      "script": {
+        "title": "The Real Cost of a Fast Food Fountain Soda",
+        "description": "Fast food restaurants make massive profit margins on fountain sodas. Here is how commercial dispensers mix syrup and carbonated water, and the exact cost breakdown per cup.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#fastfood",
+          "#economics",
+          "#business"
+        ],
+        "lines": [
+          "That three-dollar soda costs fast food under a dime.",
+          "Inside the fountain, tap water is filtered, chilled, and pressurized with carbon dioxide.",
+          "A mechanical valve mixes concentrated syrup from boxed bags at a five-to-one ratio.",
+          "The syrup for a large drink costs roughly four cents.",
+          "Surprisingly, the paper cup, lid, and straw cost more than the drink itself, around five cents combined.",
+          "Selling it for three dollars gives restaurants an insane ninety percent profit margin.",
+          "Follow for more breakdowns of what everyday things really cost."
+        ],
+        "search_terms": [
+          "soda fountain machine",
+          "fast food drink dispenser",
+          "bag in box syrup"
+        ],
+        "steps": [
+          "Carbonating chilled tap wate",
+          "Blending five-to-one syrup r",
+          "Dispensing high-margin drink"
+        ],
+        "price": {
+          "label": "Total cost to make soda",
+          "value": 0.09,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-12-s1/short.mp4",
+        "title": "The Real Cost of a Fast Food Fountain Soda",
+        "description": "Fast food restaurants make massive profit margins on fountain sodas. Here is how commercial dispensers mix syrup and carbonated water, and the exact cost breakdown per cup.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#fastfood",
+          "#economics",
+          "#business"
+        ],
+        "script": [
+          "That three-dollar soda costs fast food under a dime.",
+          "Inside the fountain, tap water is filtered, chilled, and pressurized with carbon dioxide.",
+          "A mechanical valve mixes concentrated syrup from boxed bags at a five-to-one ratio.",
+          "The syrup for a large drink costs roughly four cents.",
+          "Surprisingly, the paper cup, lid, and straw cost more than the drink itself, around five cents combined.",
+          "Selling it for three dollars gives restaurants an insane ninety percent profit margin.",
+          "Follow for more breakdowns of what everyday things really cost."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "W8lj99Jrarw",
+          "url": "https://youtube.com/shorts/W8lj99Jrarw"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
