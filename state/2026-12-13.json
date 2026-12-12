@@ -100,5 +100,50 @@
       "comments": 0,
       "published": "2026-12-12T03:58:44Z"
     }
-  }
+  },
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "The $80,000 Machine Behind Your $16 Car Wash #shorts",
+        "hook": "That automatic car wash uses only $1.80 in water and chemicals, so why does it cost sixteen bucks?",
+        "angle": "Breaks down the sonar sensors and high-pressure gantry tech inside a touchless wash, revealing the electricity, maintenance, and 75% profit margin per vehicle."
+      },
+      "day": "2026-12-13-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Coinstar Sorts 600 Coins a Minute (And Takes 12.9%) #shorts",
+        "hook": "Dump a hundred dollars in loose change into Coinstar, and thirteen dollars vanishes instantly before you get paid.",
+        "angle": "Explains the optical and acoustic sensors that identify coin metal compositions in milliseconds, plus the revenue split between Coinstar and grocery chains."
+      },
+      "day": "2026-12-13-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Gas Pumps Measure 1/1000th Gallon (For 7¢ Profit) #shorts",
+        "hook": "Gas pumps measure fuel down to a fraction of a drop, yet the station owner barely makes seven cents.",
+        "angle": "Examines the micro-accurate piston flow meter inside the $22,000 dispenser and uncovers why gas stations barely profit on fuel versus convenience store snacks."
+      },
+      "day": "2026-12-13-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "The $250,000 Overhead Scanner Behind Your $4 Toll #shorts",
+        "hook": "You blast past at 70 miles per hour, but this overhead gantry never misses charging your toll tag.",
+        "angle": "Covers the laser vehicle profilers and RFID antennas inside highway toll gantries, revealing maintenance costs and where billions in toll collections actually flow."
+      },
+      "day": "2026-12-13-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The Hidden Tech and Money Behind Every Credit Card Swipe (Who Takes Your 3%)",
+        "hook": "In the two seconds between tapping your card and the green checkmark, six different corporations take a cut of your money.",
+        "angle": "Chapters examine the physical NFC micro-controller handshakes inside terminals, the encrypted route through payment gateways and card networks like Visa, the exact basis-point breakdown of interchange fees between issuing banks and merchant processors, and the multi-billion-dollar fraud protection infrastructure running silently in the background."
+      },
+      "day": "2026-12-13-long"
+    }
+  },
+  "errors": [
+    "plan: Telegram sendMessage failed: Unauthorized"
+  ]
 }
