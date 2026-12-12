@@ -100,5 +100,50 @@
       "comments": 0,
       "published": "2026-12-09T04:39:28Z"
     }
-  }
+  },
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "Why a $3.50 Soda Fountain Drink Only Costs Fast Food $0.09 #shorts",
+        "hook": "That fountain soda you just paid $3.50 for costs the restaurant less than a dime to make.",
+        "angle": "Explains the mechanical ratio of carbonators to bag-in-box syrup that delivers 85% gross margins. Breaks down exact per-unit costs of the cup, lid, straw, and soda syrup."
+      },
+      "day": "2026-12-12-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How USPS Sorts 36,000 Letters an Hour for Just $0.73 #shorts",
+        "hook": "This $400,000 postal machine reads handwriting at 12 feet per second for just 73 cents postage.",
+        "angle": "Reveals the optical character recognition cameras and pneumatic diverters routing thousands of envelopes per minute. Explains the razor-thin cost economics behind bulk letter processing."
+      },
+      "day": "2026-12-12-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "Why That $3.00 Bag of Ice Only Costs the Machine $0.18 #shorts",
+        "hook": "Freestanding ice kiosks make thousands a month selling tap water frozen into cubes for pennies.",
+        "angle": "Details how standalone ice vending machines freeze, chop, and bag bulk ice on demand without human labor. Details the water, electricity, and lease costs behind their 90% operating margins."
+      },
+      "day": "2026-12-12-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Smart Parking Meters Spot You and Print $18,000 a Year #shorts",
+        "hook": "Underground magnetic pucks alert parking enforcement the exact second your meter expires.",
+        "angle": "Covers the in-ground vehicle detection sensors that instantly zero out paid time when drivers pull away. Explains the revenue-share split between city municipalities and private meter management firms."
+      },
+      "day": "2026-12-12-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a 2-Second Credit Card Tap Moves Through a $160B Network",
+        "hook": "Every time you tap to pay, your transaction bounces across five financial institutions in two seconds—and each takes a cut.",
+        "angle": "Chapters break down the physical near-field communication chip handshake at retail terminals, the fiber-optic route across Visa and Mastercard networks, and real-time fraud scoring engines. Follows the precise split of a $100 swipe to explain interchange fees, acquiring bank markups, and card network profit margins. Concludes by comparing transaction processing costs to consumer rewards and cash-back funding mechanisms."
+      },
+      "day": "2026-12-12-long"
+    }
+  },
+  "errors": [
+    "plan: Telegram sendMessage failed: Unauthorized"
+  ]
 }
