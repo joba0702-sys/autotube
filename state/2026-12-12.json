@@ -180,7 +180,73 @@
         "hook": "This $400,000 postal machine reads handwriting at 12 feet per second for just 73 cents postage.",
         "angle": "Reveals the optical character recognition cameras and pneumatic diverters routing thousands of envelopes per minute. Explains the razor-thin cost economics behind bulk letter processing."
       },
-      "day": "2026-12-12-s2"
+      "day": "2026-12-12-s2",
+      "script": {
+        "title": "How USPS Sorts 36,000 Letters an Hour for 73 Cents",
+        "description": "Ever wonder how a 73-cent stamp gets your envelope delivered anywhere in the country? See how USPS automated sorting machines read handwriting at twelve feet per second and route mail for fractions of a cent.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#usps",
+          "#engineering",
+          "#howthingswork",
+          "#logistics"
+        ],
+        "lines": [
+          "This machine reads messy handwriting at twelve feet per second.",
+          "Envelopes shoot through a USPS sorting machine at ten letters per second.",
+          "High-speed cameras snap the address, and software sprays a tracking barcode in milliseconds.",
+          "If handwriting is illegible, the image instantly beams to a remote human who deciphers it in seconds.",
+          "Pneumatic gates flick open, grouping mail in the exact order mail carriers walk their routes.",
+          "These machines cost roughly four hundred thousand dollars each, processing letters for fractions of a cent.",
+          "Follow for more breakdowns of how everyday systems work!"
+        ],
+        "search_terms": [
+          "mail sorting machine",
+          "usps sorting facility",
+          "letter conveyor belt"
+        ],
+        "steps": [
+          "Camera reads address",
+          "Barcode gets sprayed",
+          "Pneumatic gates divert"
+        ],
+        "price": {
+          "label": "Letter sorter machine costs about",
+          "value": 400000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-12-s2/short.mp4",
+        "title": "How USPS Sorts 36,000 Letters an Hour for 73 Cents",
+        "description": "Ever wonder how a 73-cent stamp gets your envelope delivered anywhere in the country? See how USPS automated sorting machines read handwriting at twelve feet per second and route mail for fractions of a cent.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#usps",
+          "#engineering",
+          "#howthingswork",
+          "#logistics"
+        ],
+        "script": [
+          "This machine reads messy handwriting at twelve feet per second.",
+          "Envelopes shoot through a USPS sorting machine at ten letters per second.",
+          "High-speed cameras snap the address, and software sprays a tracking barcode in milliseconds.",
+          "If handwriting is illegible, the image instantly beams to a remote human who deciphers it in seconds.",
+          "Pneumatic gates flick open, grouping mail in the exact order mail carriers walk their routes.",
+          "These machines cost roughly four hundred thousand dollars each, processing letters for fractions of a cent.",
+          "Follow for more breakdowns of how everyday systems work!"
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "QfOnoS7Xbic",
+          "url": "https://youtube.com/shorts/QfOnoS7Xbic"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
