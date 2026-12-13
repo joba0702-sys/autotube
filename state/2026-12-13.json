@@ -108,7 +108,75 @@
         "hook": "That automatic car wash uses only $1.80 in water and chemicals, so why does it cost sixteen bucks?",
         "angle": "Breaks down the sonar sensors and high-pressure gantry tech inside a touchless wash, revealing the electricity, maintenance, and 75% profit margin per vehicle."
       },
-      "day": "2026-12-13-s1"
+      "day": "2026-12-13-s1",
+      "script": {
+        "title": "The Wild Profit Margin Behind Touchless Car Washes",
+        "description": "A single automatic car wash run uses less than two dollars in water and soap, yet charges sixteen. Here is the robotic engineering and real economics behind the wash bay.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#engineering",
+          "#money",
+          "#carwash"
+        ],
+        "lines": [
+          "That sixteen-dollar car wash costs under two bucks to run.",
+          "Inside, ultrasonic sensors scan your car's exact shape in seconds.",
+          "A robotic arch then tracks that outline, blasting water at over one thousand PSI.",
+          "The recycled water and chemicals cost roughly a dollar fifty per cycle.",
+          "Electricity and sewer fees add about thirty cents.",
+          "The robotic gantry itself costs around eighty thousand dollars to install.",
+          "Yet with twelve dollars in gross profit per vehicle, owners can clear seventy percent margins.",
+          "Follow along for what everyday things really cost."
+        ],
+        "search_terms": [
+          "touchless car wash",
+          "pressure washer nozzle",
+          "car wash machine"
+        ],
+        "steps": [
+          "Sensors map vehicle",
+          "High pressure spray",
+          "Chemical rinse applied"
+        ],
+        "price": {
+          "label": "Touchless wash system costs about",
+          "value": 80000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-13-s1/short.mp4",
+        "title": "The Wild Profit Margin Behind Touchless Car Washes",
+        "description": "A single automatic car wash run uses less than two dollars in water and soap, yet charges sixteen. Here is the robotic engineering and real economics behind the wash bay.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#engineering",
+          "#money",
+          "#carwash"
+        ],
+        "script": [
+          "That sixteen-dollar car wash costs under two bucks to run.",
+          "Inside, ultrasonic sensors scan your car's exact shape in seconds.",
+          "A robotic arch then tracks that outline, blasting water at over one thousand PSI.",
+          "The recycled water and chemicals cost roughly a dollar fifty per cycle.",
+          "Electricity and sewer fees add about thirty cents.",
+          "The robotic gantry itself costs around eighty thousand dollars to install.",
+          "Yet with twelve dollars in gross profit per vehicle, owners can clear seventy percent margins.",
+          "Follow along for what everyday things really cost."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "wdRPUBWNWSs",
+          "url": "https://youtube.com/shorts/wdRPUBWNWSs"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
