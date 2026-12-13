@@ -258,7 +258,75 @@
         "hook": "Gas pumps measure fuel down to a fraction of a drop, yet the station owner barely makes seven cents.",
         "angle": "Examines the micro-accurate piston flow meter inside the $22,000 dispenser and uncovers why gas stations barely profit on fuel versus convenience store snacks."
       },
-      "day": "2026-12-13-s3"
+      "day": "2026-12-13-s3",
+      "script": {
+        "title": "How Gas Pumps Measure Fuel to the Drop",
+        "description": "Inside every modern gas pump is an ultra-precise flow meter measuring fuel down to one one-thousandth of a gallon. Yet despite the expensive hardware, station owners make almost nothing at the pump.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#money",
+          "#gasstation"
+        ],
+        "lines": [
+          "Gas pumps track fuel down to a single drop.",
+          "Underground turbines push gasoline up into a twenty-two-thousand-dollar dispenser.",
+          "Inside, fuel passes through a four-piston positive displacement meter.",
+          "Each tiny stroke turns an optical encoder, measuring down to one one-thousandth of a gallon.",
+          "State inspectors even lock these mechanical meters with tamper-evident wire seals.",
+          "Yet after credit card fees, station owners net roughly seven cents per gallon.",
+          "That is why they rely on overpriced drinks and snacks inside.",
+          "Follow to learn what everyday machines actually cost!"
+        ],
+        "search_terms": [
+          "gas pump interior",
+          "gasoline flow meter",
+          "gas station snacks"
+        ],
+        "steps": [
+          "Fuel enters piston meter",
+          "Encoder records tiny strokes",
+          "Display calculates exact pri"
+        ],
+        "price": {
+          "label": "One modern fuel dispenser costs",
+          "value": 22000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-13-s3/short.mp4",
+        "title": "How Gas Pumps Measure Fuel to the Drop",
+        "description": "Inside every modern gas pump is an ultra-precise flow meter measuring fuel down to one one-thousandth of a gallon. Yet despite the expensive hardware, station owners make almost nothing at the pump.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#money",
+          "#gasstation"
+        ],
+        "script": [
+          "Gas pumps track fuel down to a single drop.",
+          "Underground turbines push gasoline up into a twenty-two-thousand-dollar dispenser.",
+          "Inside, fuel passes through a four-piston positive displacement meter.",
+          "Each tiny stroke turns an optical encoder, measuring down to one one-thousandth of a gallon.",
+          "State inspectors even lock these mechanical meters with tamper-evident wire seals.",
+          "Yet after credit card fees, station owners net roughly seven cents per gallon.",
+          "That is why they rely on overpriced drinks and snacks inside.",
+          "Follow to learn what everyday machines actually cost!"
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "mZmbnjPAN6A",
+          "url": "https://youtube.com/shorts/mZmbnjPAN6A"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
