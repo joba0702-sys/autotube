@@ -184,7 +184,73 @@
         "hook": "Dump a hundred dollars in loose change into Coinstar, and thirteen dollars vanishes instantly before you get paid.",
         "angle": "Explains the optical and acoustic sensors that identify coin metal compositions in milliseconds, plus the revenue split between Coinstar and grocery chains."
       },
-      "day": "2026-12-13-s2"
+      "day": "2026-12-13-s2",
+      "script": {
+        "title": "Inside the Machine That Takes 13% of Your Change",
+        "description": "Coinstar machines identify and sort hundreds of coins every minute using precision sensors. Here is the engineering behind how they analyze metal composition in milliseconds and where your fee actually goes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#coinstar",
+          "#howitworks",
+          "#money",
+          "#engineering"
+        ],
+        "lines": [
+          "Dump a hundred in change, thirteen dollars vanishes instantly.",
+          "Inside, a spinning disk flings coins into a single-file track at roughly six hundred coins per minute.",
+          "Optical sensors measure their exact diameter and thickness in milliseconds.",
+          "Then, electromagnetic sensors test the metal alloy, bouncing fake tokens and foreign currency right into the reject chute.",
+          "That automated convenience costs a steep twelve-point-nine percent fee.",
+          "Coinstar typically splits this cut with the host store, paying the supermarket roughly one to two percent for the floor space.",
+          "Follow to see how everyday machines make their money."
+        ],
+        "search_terms": [
+          "coin sorting machine",
+          "pouring loose change",
+          "grocery store coinstar"
+        ],
+        "steps": [
+          "Disk aligns coins",
+          "Sensors analyze metal",
+          "Counter totals payout"
+        ],
+        "price": {
+          "label": "Average cash voucher fee is",
+          "value": 12.9,
+          "prefix": "",
+          "suffix": "%"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-13-s2/short.mp4",
+        "title": "Inside the Machine That Takes 13% of Your Change",
+        "description": "Coinstar machines identify and sort hundreds of coins every minute using precision sensors. Here is the engineering behind how they analyze metal composition in milliseconds and where your fee actually goes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#coinstar",
+          "#howitworks",
+          "#money",
+          "#engineering"
+        ],
+        "script": [
+          "Dump a hundred in change, thirteen dollars vanishes instantly.",
+          "Inside, a spinning disk flings coins into a single-file track at roughly six hundred coins per minute.",
+          "Optical sensors measure their exact diameter and thickness in milliseconds.",
+          "Then, electromagnetic sensors test the metal alloy, bouncing fake tokens and foreign currency right into the reject chute.",
+          "That automated convenience costs a steep twelve-point-nine percent fee.",
+          "Coinstar typically splits this cut with the host store, paying the supermarket roughly one to two percent for the floor space.",
+          "Follow to see how everyday machines make their money."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "jf8FpstVYcw",
+          "url": "https://youtube.com/shorts/jf8FpstVYcw"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
