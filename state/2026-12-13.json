@@ -334,7 +334,71 @@
         "hook": "You blast past at 70 miles per hour, but this overhead gantry never misses charging your toll tag.",
         "angle": "Covers the laser vehicle profilers and RFID antennas inside highway toll gantries, revealing maintenance costs and where billions in toll collections actually flow."
       },
-      "day": "2026-12-13-s4"
+      "day": "2026-12-13-s4",
+      "script": {
+        "title": "The $250,000 Tech Behind Highway Tolls",
+        "description": "Ever wonder how toll gantries scan your car at highway speeds without blinking? Here is the multi-laser system behind your daily commute and where that toll money actually goes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#infrastructure",
+          "#engineering",
+          "#personalfinance"
+        ],
+        "lines": [
+          "You blast past at seventy, but it never misses.",
+          "Overhead highway gantries rely on RFID antennas to ping your transponder in milliseconds.",
+          "Simultaneously, infrared laser profilers map your vehicle's 3D shape to count axles.",
+          "High-speed optical cameras photograph your plate as backup if a tag fails.",
+          "Outfitting a single gantry lane costs roughly $250,000, with thousands more in annual laser calibration.",
+          "Most of your four-dollar toll actually funds the debt bonds used to build the road, not daily maintenance.",
+          "Drop a comment if you hate toll fees, and follow for more!"
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "rfid toll transponder",
+          "car highway speed"
+        ],
+        "steps": [
+          "RFID pings transponder",
+          "Lasers scan axles",
+          "Cameras capture plates"
+        ],
+        "price": {
+          "label": "One toll gantry costs roughly",
+          "value": 250000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-13-s4/short.mp4",
+        "title": "The $250,000 Tech Behind Highway Tolls",
+        "description": "Ever wonder how toll gantries scan your car at highway speeds without blinking? Here is the multi-laser system behind your daily commute and where that toll money actually goes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#infrastructure",
+          "#engineering",
+          "#personalfinance"
+        ],
+        "script": [
+          "You blast past at seventy, but it never misses.",
+          "Overhead highway gantries rely on RFID antennas to ping your transponder in milliseconds.",
+          "Simultaneously, infrared laser profilers map your vehicle's 3D shape to count axles.",
+          "High-speed optical cameras photograph your plate as backup if a tag fails.",
+          "Outfitting a single gantry lane costs roughly $250,000, with thousands more in annual laser calibration.",
+          "Most of your four-dollar toll actually funds the debt bonds used to build the road, not daily maintenance.",
+          "Drop a comment if you hate toll fees, and follow for more!"
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "0HAQKwk9hY8",
+          "url": "https://youtube.com/shorts/0HAQKwk9hY8"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
