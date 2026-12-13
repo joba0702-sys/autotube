@@ -100,5 +100,50 @@
       "comments": 0,
       "published": "2026-12-13T02:36:02Z"
     }
-  }
+  },
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "The $90,000 Camera System Hiding at Red Lights",
+        "hook": "That metal box at the intersection isn't just snapping photos—it's splitting millions between the city and private vendors.",
+        "angle": "Explains the induction loop sensors cut into the asphalt that trigger 3D radar cameras, plus the revenue-share contract where private operators take up to 40% of every ticket."
+      },
+      "day": "2026-12-14-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "Inside the $3,200 Corner Store ATM Making $800 a Month",
+        "hook": "You pay a $3.50 surcharge, but who actually pockets the money inside that standalone corner deli ATM?",
+        "angle": "Breaks down the mechanical bill-dispensing mechanism, the $10,000 cash vaulting requirement, and how independent operators split processing fees with store owners."
+      },
+      "day": "2026-12-14-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "Why Installing One EV Fast Charger Costs $115,000",
+        "hook": "The pedestal itself is only $35,000, but connecting it to the power grid costs nearly triple that.",
+        "angle": "Covers high-voltage transformers, liquid-cooled charging cables, and the massive commercial demand charges station operators pay utilities each month."
+      },
+      "day": "2026-12-14-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "The $42,000 Freestanding Ice Kiosk Making 82% Profit",
+        "hook": "This unattended box sells tap water frozen into cubes for $3 a bag at an 80% operating margin.",
+        "angle": "Breaks down the reverse-osmosis filtration and automated bagging mechanics, alongside the water, electrical, and commercial parking spot lease costs."
+      },
+      "day": "2026-12-14-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a Credit Card Swipe Moves in 2 Seconds (And Who Takes the 3%)",
+        "hook": "Every time you tap your card for a $5 coffee, an invisible financial relay race touches five institutions before your receipt even prints.",
+        "angle": "Chapters examine the encrypted NFC handoff at the point-of-sale terminal, the sub-second routing across Visa and Mastercard networks, the exact breakdown of the 1.5% to 3.5% interchange split among acquiring and issuing banks, and how interchange fees subsidize credit card reward points at the expense of cash-paying customers."
+      },
+      "day": "2026-12-14-long"
+    }
+  },
+  "errors": [
+    "plan: Telegram sendMessage failed: Unauthorized"
+  ]
 }
