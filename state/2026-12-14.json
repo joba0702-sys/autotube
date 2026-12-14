@@ -336,7 +336,75 @@
         "hook": "This unattended box sells tap water frozen into cubes for $3 a bag at an 80% operating margin.",
         "angle": "Breaks down the reverse-osmosis filtration and automated bagging mechanics, alongside the water, electrical, and commercial parking spot lease costs."
       },
-      "day": "2026-12-14-s4"
+      "day": "2026-12-14-s4",
+      "script": {
+        "title": "The Money Behind 24/7 Outdoor Ice Kiosks",
+        "description": "Discover how automated ice vending machines turn municipal tap water into high-margin packaged ice. We break down the reverse-osmosis filtration tech and the monthly operating costs.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#business",
+          "#economics",
+          "#howitworks",
+          "#entrepreneurship",
+          "#shorts"
+        ],
+        "lines": [
+          "This metal box sells frozen water for massive profit.",
+          "Inside, municipal tap water runs through reverse-osmosis filters to remove all impurities.",
+          "An evaporator freezes the purified water, chops it into cubes, and drops it into cold storage.",
+          "When you swipe your card, an auger automatically bags and heat-seals twenty pounds of ice.",
+          "The actual water and electricity cost less than thirty cents per bag.",
+          "Owners lease a grocery parking spot for roughly five hundred dollars a month.",
+          "With kiosks costing about forty-two thousand, high-traffic spots can clear thirty thousand a year.",
+          "Follow for the real economics behind everyday machines."
+        ],
+        "search_terms": [
+          "ice vending machine",
+          "reverse osmosis filter",
+          "packaged ice dispenser"
+        ],
+        "steps": [
+          "Filters tap water",
+          "Freezes into cubes",
+          "Bags on demand"
+        ],
+        "price": {
+          "label": "New ice kiosk costs about",
+          "value": 42000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-14-s4/short.mp4",
+        "title": "The Money Behind 24/7 Outdoor Ice Kiosks",
+        "description": "Discover how automated ice vending machines turn municipal tap water into high-margin packaged ice. We break down the reverse-osmosis filtration tech and the monthly operating costs.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#business",
+          "#economics",
+          "#howitworks",
+          "#entrepreneurship",
+          "#shorts"
+        ],
+        "script": [
+          "This metal box sells frozen water for massive profit.",
+          "Inside, municipal tap water runs through reverse-osmosis filters to remove all impurities.",
+          "An evaporator freezes the purified water, chops it into cubes, and drops it into cold storage.",
+          "When you swipe your card, an auger automatically bags and heat-seals twenty pounds of ice.",
+          "The actual water and electricity cost less than thirty cents per bag.",
+          "Owners lease a grocery parking spot for roughly five hundred dollars a month.",
+          "With kiosks costing about forty-two thousand, high-traffic spots can clear thirty thousand a year.",
+          "Follow for the real economics behind everyday machines."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "3PJQZm7aqVM",
+          "url": "https://youtube.com/shorts/3PJQZm7aqVM"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
