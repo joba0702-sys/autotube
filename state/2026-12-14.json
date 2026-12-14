@@ -260,7 +260,75 @@
         "hook": "The pedestal itself is only $35,000, but connecting it to the power grid costs nearly triple that.",
         "angle": "Covers high-voltage transformers, liquid-cooled charging cables, and the massive commercial demand charges station operators pay utilities each month."
       },
-      "day": "2026-12-14-s3"
+      "day": "2026-12-14-s3",
+      "script": {
+        "title": "Why Installing One EV Fast Charger Costs $115,000",
+        "description": "An EV fast charging pedestal only costs about $35,000, but infrastructure drives the final bill past six figures. From dedicated grid transformers to liquid-cooled cables, here is the real money behind fast charging. Follow for more breakdowns of everyday engineering costs.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#evcharging",
+          "#electricvehicles",
+          "#infrastructure",
+          "#engineering"
+        ],
+        "lines": [
+          "A fast charger pedestal is only $35,000.",
+          "But getting power to it costs triple that.",
+          "To deliver 350 kilowatts, one charger pulls as much electricity as a supermarket.",
+          "Grid voltage must first pass through a heavy, dedicated pad-mounted transformer.",
+          "Inside the handle, liquid coolant constantly circulates just to keep the wire from melting.",
+          "Permits, trenching, and grid upgrades push total setup costs to roughly $115,000 per stall.",
+          "After opening, station operators pay utilities thousands monthly in demand fees just for peak spikes.",
+          "Follow to see the real costs behind everyday tech."
+        ],
+        "search_terms": [
+          "ev fast charger station",
+          "utility power transformer",
+          "electric car charging plug"
+        ],
+        "steps": [
+          "Grid voltage stepped down",
+          "Power converted to DC",
+          "Liquid cooled high delivery"
+        ],
+        "price": {
+          "label": "One fast charger install costs",
+          "value": 115000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-14-s3/short.mp4",
+        "title": "Why Installing One EV Fast Charger Costs $115,000",
+        "description": "An EV fast charging pedestal only costs about $35,000, but infrastructure drives the final bill past six figures. From dedicated grid transformers to liquid-cooled cables, here is the real money behind fast charging. Follow for more breakdowns of everyday engineering costs.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#evcharging",
+          "#electricvehicles",
+          "#infrastructure",
+          "#engineering"
+        ],
+        "script": [
+          "A fast charger pedestal is only $35,000.",
+          "But getting power to it costs triple that.",
+          "To deliver 350 kilowatts, one charger pulls as much electricity as a supermarket.",
+          "Grid voltage must first pass through a heavy, dedicated pad-mounted transformer.",
+          "Inside the handle, liquid coolant constantly circulates just to keep the wire from melting.",
+          "Permits, trenching, and grid upgrades push total setup costs to roughly $115,000 per stall.",
+          "After opening, station operators pay utilities thousands monthly in demand fees just for peak spikes.",
+          "Follow to see the real costs behind everyday tech."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "bUGnHXhmCgk",
+          "url": "https://youtube.com/shorts/bUGnHXhmCgk"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
