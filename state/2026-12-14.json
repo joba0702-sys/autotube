@@ -184,7 +184,75 @@
         "hook": "You pay a $3.50 surcharge, but who actually pockets the money inside that standalone corner deli ATM?",
         "angle": "Breaks down the mechanical bill-dispensing mechanism, the $10,000 cash vaulting requirement, and how independent operators split processing fees with store owners."
       },
-      "day": "2026-12-14-s2"
+      "day": "2026-12-14-s2",
+      "script": {
+        "title": "The Secret Economics of Corner Store ATMs",
+        "description": "Corner store ATMs look simple, but running one involves optical bill scanners, independent operators, and thousands in locked-up cash. Here is how the machine dispenses your money and who actually pockets the surcharge fee.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#money",
+          "#business",
+          "#howitworks",
+          "#entrepreneur"
+        ],
+        "lines": [
+          "Who actually keeps that three-dollar ATM fee?",
+          "Inside this standalone machine, rubber rollers pull cash from a locked cassette.",
+          "Optical sensors measure the thickness of every single bill to make sure two aren't stuck together.",
+          "A brand new machine costs about thirty-two hundred dollars.",
+          "However, the independent operator must load roughly ten thousand dollars of their own cash inside.",
+          "That surcharge gets split, with the store owner usually pocketing about a dollar per swipe.",
+          "At three hundred transactions a month, the operator pockets roughly eight hundred dollars net.",
+          "Follow for the real money behind everyday things."
+        ],
+        "search_terms": [
+          "atm cash dispenser mechanism",
+          "bodega store atm machine",
+          "counting twenty dollar bills"
+        ],
+        "steps": [
+          "Cassette feeds note",
+          "Sensor checks thickness",
+          "Tray dispenses cash"
+        ],
+        "price": {
+          "label": "New standalone ATM costs roughly",
+          "value": 3200.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-14-s2/short.mp4",
+        "title": "The Secret Economics of Corner Store ATMs",
+        "description": "Corner store ATMs look simple, but running one involves optical bill scanners, independent operators, and thousands in locked-up cash. Here is how the machine dispenses your money and who actually pockets the surcharge fee.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#money",
+          "#business",
+          "#howitworks",
+          "#entrepreneur"
+        ],
+        "script": [
+          "Who actually keeps that three-dollar ATM fee?",
+          "Inside this standalone machine, rubber rollers pull cash from a locked cassette.",
+          "Optical sensors measure the thickness of every single bill to make sure two aren't stuck together.",
+          "A brand new machine costs about thirty-two hundred dollars.",
+          "However, the independent operator must load roughly ten thousand dollars of their own cash inside.",
+          "That surcharge gets split, with the store owner usually pocketing about a dollar per swipe.",
+          "At three hundred transactions a month, the operator pockets roughly eight hundred dollars net.",
+          "Follow for the real money behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "p9iUc8Kzeag",
+          "url": "https://youtube.com/shorts/p9iUc8Kzeag"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
