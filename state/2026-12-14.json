@@ -108,7 +108,75 @@
         "hook": "That metal box at the intersection isn't just snapping photos—it's splitting millions between the city and private vendors.",
         "angle": "Explains the induction loop sensors cut into the asphalt that trigger 3D radar cameras, plus the revenue-share contract where private operators take up to 40% of every ticket."
       },
-      "day": "2026-12-14-s1"
+      "day": "2026-12-14-s1",
+      "script": {
+        "title": "The Hidden $90,000 Red Light Camera Business",
+        "description": "Red light cameras aren't just traffic monitors—they are lucrative private-public partnerships. Discover how underground induction loops trigger high-res radar cameras and why private vendors take up to 40% of every ticket.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#trafficcamera",
+          "#howitworks",
+          "#infrastructure",
+          "#money"
+        ],
+        "lines": [
+          "That red light camera isn't run by police.",
+          "Buried wire loops in the asphalt detect your car's metal frame.",
+          "If you cross on red, overhead 3D radar triggers two rapid high-res photos.",
+          "Installing one system costs roughly ninety thousand dollars.",
+          "But cities rarely buy them outright.",
+          "Private vendors install them free, taking roughly thirty to forty percent of every ticket.",
+          "A single busy camera can generate over one million dollars annually.",
+          "Follow to see what everyday tech really costs."
+        ],
+        "search_terms": [
+          "red light camera intersection",
+          "asphalt road induction loop",
+          "traffic camera flash"
+        ],
+        "steps": [
+          "Loops detect vehicle",
+          "Radar triggers photos",
+          "Vendor splits ticket"
+        ],
+        "price": {
+          "label": "Full intersection system costs roughly",
+          "value": 90000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-14-s1/short.mp4",
+        "title": "The Hidden $90,000 Red Light Camera Business",
+        "description": "Red light cameras aren't just traffic monitors—they are lucrative private-public partnerships. Discover how underground induction loops trigger high-res radar cameras and why private vendors take up to 40% of every ticket.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#trafficcamera",
+          "#howitworks",
+          "#infrastructure",
+          "#money"
+        ],
+        "script": [
+          "That red light camera isn't run by police.",
+          "Buried wire loops in the asphalt detect your car's metal frame.",
+          "If you cross on red, overhead 3D radar triggers two rapid high-res photos.",
+          "Installing one system costs roughly ninety thousand dollars.",
+          "But cities rarely buy them outright.",
+          "Private vendors install them free, taking roughly thirty to forty percent of every ticket.",
+          "A single busy camera can generate over one million dollars annually.",
+          "Follow to see what everyday tech really costs."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "SItBj509Z9Y",
+          "url": "https://youtube.com/shorts/SItBj509Z9Y"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
