@@ -108,7 +108,73 @@
         "hook": "Ever wonder why cities spend over $6,500 just to install one single smart parking meter on the curb?",
         "angle": "Breaks down the solar-cellular hardware, anti-jam optical coin validators, and the software companies taking an 8% to 15% cut of every transaction."
       },
-      "day": "2026-12-15-s1"
+      "day": "2026-12-15-s1",
+      "script": {
+        "title": "Why Cities Spend $6,500 on One Parking Meter",
+        "description": "Smart parking meters look simple on the curb, but their rugged tech and backend software carry a massive price tag. Here is how they validate your payment and where that parking money actually goes. Cities pay thousands upfront, and private tech vendors take an ongoing cut.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#urbanplanning",
+          "#citylife",
+          "#howthingswork",
+          "#money"
+        ],
+        "lines": [
+          "That curb parking meter cost your city about $6,500.",
+          "Inside the steel casing sits a miniature solar-powered computer with a dedicated cellular modem.",
+          "When you insert coins, optical infrared sensors scan their metal thickness and diameter to reject fakes instantly.",
+          "Credit card swipes get encrypted on the spot and ping city enforcement tablets within seconds.",
+          "The rugged weatherproof hardware alone runs about $4,000, while street installation adds roughly $2,500.",
+          "Even crazier, private software vendors quietly take an 8 to 15 percent cut of every single transaction.",
+          "Follow to see the hidden money behind your city."
+        ],
+        "search_terms": [
+          "parking meter close up",
+          "inserting coin parking meter",
+          "paying parking meter card"
+        ],
+        "steps": [
+          "Optical sensors verify coins",
+          "Cellular modem encrypts swip",
+          "Signal alerts parking enforc"
+        ],
+        "price": {
+          "label": "Installed smart meter costs about",
+          "value": 6500.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-15-s1/short.mp4",
+        "title": "Why Cities Spend $6,500 on One Parking Meter",
+        "description": "Smart parking meters look simple on the curb, but their rugged tech and backend software carry a massive price tag. Here is how they validate your payment and where that parking money actually goes. Cities pay thousands upfront, and private tech vendors take an ongoing cut.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#urbanplanning",
+          "#citylife",
+          "#howthingswork",
+          "#money"
+        ],
+        "script": [
+          "That curb parking meter cost your city about $6,500.",
+          "Inside the steel casing sits a miniature solar-powered computer with a dedicated cellular modem.",
+          "When you insert coins, optical infrared sensors scan their metal thickness and diameter to reject fakes instantly.",
+          "Credit card swipes get encrypted on the spot and ping city enforcement tablets within seconds.",
+          "The rugged weatherproof hardware alone runs about $4,000, while street installation adds roughly $2,500.",
+          "Even crazier, private software vendors quietly take an 8 to 15 percent cut of every single transaction.",
+          "Follow to see the hidden money behind your city."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "233HVOOD5iM",
+          "url": "https://youtube.com/shorts/233HVOOD5iM"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
