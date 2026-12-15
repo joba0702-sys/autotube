@@ -100,5 +100,50 @@
       "comments": 0,
       "published": "2026-12-14T02:22:47Z"
     }
-  }
+  },
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "Why One Smart Parking Meter Costs Cities $6,500 #shorts",
+        "hook": "Ever wonder why cities spend over $6,500 just to install one single smart parking meter on the curb?",
+        "angle": "Breaks down the solar-cellular hardware, anti-jam optical coin validators, and the software companies taking an 8% to 15% cut of every transaction."
+      },
+      "day": "2026-12-15-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "The $180,000 Tech Inside Touchless Car Washes #shorts",
+        "hook": "That touchless car wash spraying your vehicle costs $180,000 to install, but costs under $3 per run.",
+        "angle": "Reveals the 1,200 PSI laser-guided spray gantry mechanics, water reclamation filtration systems, and why owners pocket up to $15 profit per wash."
+      },
+      "day": "2026-12-15-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "The $350,000 Scanner Checking Your Carry-On #shorts",
+        "hook": "That TSA scanner spinning around your carry-on luggage costs the federal government a staggering $350,000 per lane.",
+        "angle": "Explains the high-speed 3D computed tomography (CT) imaging tech, explosive trace detection algorithms, and the defense contractors that supply them."
+      },
+      "day": "2026-12-15-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "Why One Subway Fare Gate Costs Cities $38,000 #shorts",
+        "hook": "Tapping your phone on a subway gate takes milliseconds, but that single barrier costs transit authorities $38,000.",
+        "angle": "Explores the industrial brushless servo motors rated for 10 million cycles, dual-beam optical sensors, and proprietary fare-collection software licensing."
+      },
+      "day": "2026-12-15-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The 3-Second Journey of a Credit Card Swipe (And Who Takes the 3%)",
+        "hook": "Every time you tap your card for coffee, seven different financial intermediaries divide your transaction in under two seconds.",
+        "angle": "A comprehensive breakdown of the global card processing pipeline from terminal encryption to bank settlement. Chapters will explore: 1) The POS terminal encryption handshake, 2) Payment gateways and fraud-detection supercomputers, 3) The Visa/Mastercard interchange network split, and 4) How issuing banks, merchant acquirers, and card rewards programs divide the $160 billion annual swipe fee pool."
+      },
+      "day": "2026-12-15-long"
+    }
+  },
+  "errors": [
+    "plan: Telegram sendMessage failed: Unauthorized"
+  ]
 }
