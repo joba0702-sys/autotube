@@ -182,7 +182,75 @@
         "hook": "That touchless car wash spraying your vehicle costs $180,000 to install, but costs under $3 per run.",
         "angle": "Reveals the 1,200 PSI laser-guided spray gantry mechanics, water reclamation filtration systems, and why owners pocket up to $15 profit per wash."
       },
-      "day": "2026-12-15-s2"
+      "day": "2026-12-15-s2",
+      "script": {
+        "title": "How a $180,000 Touchless Car Wash Actually Makes Money",
+        "description": "Touchless car washes use laser-guided arches and high-pressure jets to clean vehicles without physical brushes. Underground reclamation tanks keep utility costs remarkably low. Here is how the technology works and what owners pocket per cycle.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#carwash",
+          "#business",
+          "#howthingswork"
+        ],
+        "lines": [
+          "That touchless car wash costs roughly $180,000 to install.",
+          "As you pull in, optical sensors map your car's exact shape.",
+          "An automated arch glides around it, blasting high-pH cleaners and twelve-hundred-PSI water.",
+          "Underground filtration tanks secretly capture and recycle about eighty percent of that water.",
+          "Soap, water, and power cost the owner under three dollars per cycle.",
+          "Yet drivers gladly pay twelve to eighteen dollars for a wash.",
+          "That leaves up to fifteen dollars in gross profit every single run.",
+          "Follow to see what everyday machines really cost to run."
+        ],
+        "search_terms": [
+          "touchless car wash",
+          "high pressure water spray",
+          "car wash machinery"
+        ],
+        "steps": [
+          "Sensors map car contours",
+          "High-pressure gantry sprays",
+          "Filtration recycles water"
+        ],
+        "price": {
+          "label": "Touchless system costs about",
+          "value": 180000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-15-s2/short.mp4",
+        "title": "How a $180,000 Touchless Car Wash Actually Makes Money",
+        "description": "Touchless car washes use laser-guided arches and high-pressure jets to clean vehicles without physical brushes. Underground reclamation tanks keep utility costs remarkably low. Here is how the technology works and what owners pocket per cycle.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#carwash",
+          "#business",
+          "#howthingswork"
+        ],
+        "script": [
+          "That touchless car wash costs roughly $180,000 to install.",
+          "As you pull in, optical sensors map your car's exact shape.",
+          "An automated arch glides around it, blasting high-pH cleaners and twelve-hundred-PSI water.",
+          "Underground filtration tanks secretly capture and recycle about eighty percent of that water.",
+          "Soap, water, and power cost the owner under three dollars per cycle.",
+          "Yet drivers gladly pay twelve to eighteen dollars for a wash.",
+          "That leaves up to fifteen dollars in gross profit every single run.",
+          "Follow to see what everyday machines really cost to run."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "M2aS7iiYv2k",
+          "url": "https://youtube.com/shorts/M2aS7iiYv2k"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
