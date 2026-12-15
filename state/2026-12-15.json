@@ -258,7 +258,71 @@
         "hook": "That TSA scanner spinning around your carry-on luggage costs the federal government a staggering $350,000 per lane.",
         "angle": "Explains the high-speed 3D computed tomography (CT) imaging tech, explosive trace detection algorithms, and the defense contractors that supply them."
       },
-      "day": "2026-12-15-s3"
+      "day": "2026-12-15-s3",
+      "script": {
+        "title": "Why Your TSA Bag Scanner Costs More Than a Ferrari",
+        "description": "Ever wonder why airport security is so expensive? We break down the jaw-dropping tech and price tag behind those spinning carry-on scanners at TSA checkpoints.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#tsa",
+          "#howitworks",
+          "#travelhacks",
+          "#tech"
+        ],
+        "lines": [
+          "That airport bag scanner costs a staggering $350,000 per lane.",
+          "Instead of flat X-rays, it uses high-speed 3D computed tomography.",
+          "A gantry spins rapidly around your luggage, taking hundreds of cross-section images.",
+          "Advanced algorithms instantly analyze those slices for explosive materials and dense threats.",
+          "Defense contractors like Analogic supply this hospital-grade imaging tech to the federal government.",
+          "Drop a comment with the next everyday object we should break down."
+        ],
+        "search_terms": [
+          "tsa airport bag scanner",
+          "airport security checkpoint luggage",
+          "ct scanner rotating machine"
+        ],
+        "steps": [
+          "Gantry spins fast",
+          "Takes 3D slices",
+          "Algorithms flag threats"
+        ],
+        "price": {
+          "label": "One TSA lane scanner costs about",
+          "value": 350000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-15-s3/short.mp4",
+        "title": "Why Your TSA Bag Scanner Costs More Than a Ferrari",
+        "description": "Ever wonder why airport security is so expensive? We break down the jaw-dropping tech and price tag behind those spinning carry-on scanners at TSA checkpoints.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#tsa",
+          "#howitworks",
+          "#travelhacks",
+          "#tech"
+        ],
+        "script": [
+          "That airport bag scanner costs a staggering $350,000 per lane.",
+          "Instead of flat X-rays, it uses high-speed 3D computed tomography.",
+          "A gantry spins rapidly around your luggage, taking hundreds of cross-section images.",
+          "Advanced algorithms instantly analyze those slices for explosive materials and dense threats.",
+          "Defense contractors like Analogic supply this hospital-grade imaging tech to the federal government.",
+          "Drop a comment with the next everyday object we should break down."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "dRA8Zfhgzl4",
+          "url": "https://youtube.com/shorts/dRA8Zfhgzl4"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
