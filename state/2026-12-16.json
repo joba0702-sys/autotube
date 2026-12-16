@@ -108,7 +108,75 @@
         "hook": "Every time you fill your tank, you're operating an explosion-proof computer that costs more than a compact car.",
         "angle": "Explains how subterranean hydraulic pulsers and anti-spark electronics work to dispense fuel accurately, along with the razor-thin 5-cent-per-gallon profit stations actually make."
       },
-      "day": "2026-12-16-s1"
+      "day": "2026-12-16-s1",
+      "script": {
+        "title": "Why a Single Gas Pump Costs $22,000",
+        "description": "Gas pumps are precision-engineered, explosion-proof computers designed to safely meter fuel down to fractions of an ounce. Here is how they work underground and why station owners barely profit from dispensing gas.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#gasstation",
+          "#business",
+          "#money"
+        ],
+        "lines": [
+          "That gas pump costs more than your car.",
+          "Underground, a submerged turbine pushes fuel straight up to the dispenser.",
+          "Inside, heavy vapor barriers and anti-spark electronics keep electrical circuits completely isolated from gasoline fumes.",
+          "A mechanical meter spins a magnetic pulser, tracking fuel to tiny fractions of an ounce.",
+          "Installing one digital pump runs about twenty-two thousand dollars.",
+          "Yet station owners net only about five to ten cents of profit per gallon.",
+          "It takes roughly three hundred thousand gallons just to pay off a single pump.",
+          "Follow for the real money behind everyday things."
+        ],
+        "search_terms": [
+          "gas station pump",
+          "fuel dispenser inside",
+          "gas pump nozzle"
+        ],
+        "steps": [
+          "Turbine pumps fuel",
+          "Pulser measures flow",
+          "Vapor barrier seals"
+        ],
+        "price": {
+          "label": "One digital pump costs about",
+          "value": 22000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-16-s1/short.mp4",
+        "title": "Why a Single Gas Pump Costs $22,000",
+        "description": "Gas pumps are precision-engineered, explosion-proof computers designed to safely meter fuel down to fractions of an ounce. Here is how they work underground and why station owners barely profit from dispensing gas.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#gasstation",
+          "#business",
+          "#money"
+        ],
+        "script": [
+          "That gas pump costs more than your car.",
+          "Underground, a submerged turbine pushes fuel straight up to the dispenser.",
+          "Inside, heavy vapor barriers and anti-spark electronics keep electrical circuits completely isolated from gasoline fumes.",
+          "A mechanical meter spins a magnetic pulser, tracking fuel to tiny fractions of an ounce.",
+          "Installing one digital pump runs about twenty-two thousand dollars.",
+          "Yet station owners net only about five to ten cents of profit per gallon.",
+          "It takes roughly three hundred thousand gallons just to pay off a single pump.",
+          "Follow for the real money behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "cSeBvux_yz8",
+          "url": "https://youtube.com/shorts/cSeBvux_yz8"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
