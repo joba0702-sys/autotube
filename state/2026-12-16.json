@@ -184,7 +184,73 @@
         "hook": "Highway toll gantries clock your car at eighty miles per hour, but building just one costs three hundred fifty thousand.",
         "angle": "Details how overhead RFID transceivers, laser axle profilers, and high-speed shutter cameras identify cars in milliseconds, plus the private contractor fee split behind toll billing."
       },
-      "day": "2026-12-16-s2"
+      "day": "2026-12-16-s2",
+      "script": {
+        "title": "The $350,000 Machine Scanning Your Car",
+        "description": "Ever wonder what happens when you drive under an open-road toll reader at highway speeds? Here is how RFID transceivers, laser profilers, and private contractors process your car in milliseconds.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#engineering",
+          "#infrastructure",
+          "#technology"
+        ],
+        "lines": [
+          "That highway toll gantry costs roughly $350,000.",
+          "As you fly past, overhead RFID transceivers ping your transponder in milliseconds.",
+          "Simultaneously, laser light profilers scan your wheels to count physical axles for weight classes.",
+          "If the tag misses, synchronized infrared cameras snap your plate at 80 miles per hour.",
+          "Besides hardware, private contractors take roughly 10% of every toll collected to manage billing.",
+          "Maintenance and software licensing cost states another $50,000 each year per gantry.",
+          "Follow to see the money behind everyday infrastructure!"
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "ezpass scanner camera",
+          "highway traffic high speed"
+        ],
+        "steps": [
+          "RFID transponder pinged",
+          "Lasers count axles",
+          "License plate captured"
+        ],
+        "price": {
+          "label": "Toll gantry install costs about",
+          "value": 350000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-16-s2/short.mp4",
+        "title": "The $350,000 Machine Scanning Your Car",
+        "description": "Ever wonder what happens when you drive under an open-road toll reader at highway speeds? Here is how RFID transceivers, laser profilers, and private contractors process your car in milliseconds.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#engineering",
+          "#infrastructure",
+          "#technology"
+        ],
+        "script": [
+          "That highway toll gantry costs roughly $350,000.",
+          "As you fly past, overhead RFID transceivers ping your transponder in milliseconds.",
+          "Simultaneously, laser light profilers scan your wheels to count physical axles for weight classes.",
+          "If the tag misses, synchronized infrared cameras snap your plate at 80 miles per hour.",
+          "Besides hardware, private contractors take roughly 10% of every toll collected to manage billing.",
+          "Maintenance and software licensing cost states another $50,000 each year per gantry.",
+          "Follow to see the money behind everyday infrastructure!"
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "Oauq4dDggnY",
+          "url": "https://youtube.com/shorts/Oauq4dDggnY"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
