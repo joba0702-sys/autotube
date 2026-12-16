@@ -4,13 +4,45 @@
     "youtube": {
       "title": "Smart Money Minute",
       "subscribers": 23,
-      "views": 8859,
-      "video_count": 65,
+      "views": 9075,
+      "video_count": 69,
       "videos": [
+        {
+          "id": "NsisG3MnHzo",
+          "title": "How Coinstar Sorts 600 Coins a Minute #shorts",
+          "views": 73,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-16T09:14:54Z"
+        },
+        {
+          "id": "FoCRKoXwyDk",
+          "title": "Why Grocery Self-Checkout Kiosks Cost $32,000 #shorts",
+          "views": 7,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-16T08:28:37Z"
+        },
+        {
+          "id": "Oauq4dDggnY",
+          "title": "The $350,000 Machine Scanning Your Car #shorts",
+          "views": 7,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-16T06:58:07Z"
+        },
+        {
+          "id": "cSeBvux_yz8",
+          "title": "Why a Single Gas Pump Costs $22,000 #shorts",
+          "views": 27,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-16T05:00:21Z"
+        },
         {
           "id": "dRA8Zfhgzl4",
           "title": "Why Your TSA Bag Scanner Costs More Than a Ferrari #shorts",
-          "views": 64,
+          "views": 69,
           "likes": 0,
           "comments": 0,
           "published": "2026-12-15T13:19:59Z"
@@ -18,7 +50,7 @@
         {
           "id": "M2aS7iiYv2k",
           "title": "How a $180,000 Touchless Car Wash Actually Makes Money #shorts",
-          "views": 139,
+          "views": 145,
           "likes": 0,
           "comments": 0,
           "published": "2026-12-15T11:19:43Z"
@@ -34,7 +66,7 @@
         {
           "id": "3PJQZm7aqVM",
           "title": "The Money Behind 24/7 Outdoor Ice Kiosks #shorts",
-          "views": 75,
+          "views": 76,
           "likes": 0,
           "comments": 0,
           "published": "2026-12-14T09:00:51Z"
@@ -54,38 +86,6 @@
           "likes": 0,
           "comments": 0,
           "published": "2026-12-14T04:56:26Z"
-        },
-        {
-          "id": "SItBj509Z9Y",
-          "title": "The Hidden $90,000 Red Light Camera Business #shorts",
-          "views": 208,
-          "likes": 1,
-          "comments": 0,
-          "published": "2026-12-14T02:22:47Z"
-        },
-        {
-          "id": "Ym-19yl7JPI",
-          "title": "Why One Arcade Basketball Game Costs $9,000 #shorts",
-          "views": 36,
-          "likes": 0,
-          "comments": 0,
-          "published": "2026-12-13T19:52:09Z"
-        },
-        {
-          "id": "9uQFv1QLoaA",
-          "title": "Why One Shopping Cart Can Cost a Store $250 #shorts",
-          "views": 5,
-          "likes": 0,
-          "comments": 0,
-          "published": "2026-12-13T15:53:29Z"
-        },
-        {
-          "id": "qnXAYCd8NUQ",
-          "title": "Why One Mall Photo Booth Costs $25,000 #shorts",
-          "views": 18,
-          "likes": 0,
-          "comments": 0,
-          "published": "2026-12-13T10:52:39Z"
         }
       ]
     },
@@ -93,12 +93,12 @@
       "skipped": "credentials not set"
     },
     "best": {
-      "id": "SItBj509Z9Y",
-      "title": "The Hidden $90,000 Red Light Camera Business #shorts",
-      "views": 208,
-      "likes": 1,
+      "id": "M2aS7iiYv2k",
+      "title": "How a $180,000 Touchless Car Wash Actually Makes Money #shorts",
+      "views": 145,
+      "likes": 0,
       "comments": 0,
-      "published": "2026-12-14T02:22:47Z"
+      "published": "2026-12-15T11:19:43Z"
     }
   },
   "slots": {
