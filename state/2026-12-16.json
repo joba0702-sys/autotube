@@ -258,7 +258,75 @@
         "hook": "You scan your own groceries for free, yet that checkout lane cost the supermarket thirty-two thousand dollars to install.",
         "angle": "Breaks down internal cash recyclers, overhead theft-detection cameras, scale deck calibration sensors, and the 10-month labor break-even timeline for store managers."
       },
-      "day": "2026-12-16-s3"
+      "day": "2026-12-16-s3",
+      "script": {
+        "title": "Why Grocery Self-Checkout Kiosks Cost $32,000",
+        "description": "You scan your own groceries, but installing just one self-checkout lane costs supermarkets roughly $32,000. Here is the engineering packed inside and why store managers buy them anyway.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#retail",
+          "#technology",
+          "#money"
+        ],
+        "lines": [
+          "That grocery self-checkout kiosk cost thirty-two thousand dollars.",
+          "Beneath the plastic shell sits an industrial scale calibrated to fractions of an ounce.",
+          "Overhead cameras use computer vision to match what you scan against visual product databases.",
+          "Inside, automated cash recyclers validate and dispense physical bills without human intervention.",
+          "Specialized store software integration adds roughly four thousand dollars per unit.",
+          "Yet replacing one cashier saves supermarkets about forty thousand dollars annually in labor.",
+          "That means each expensive kiosk pays for itself in just ten months.",
+          "Follow for more breakdowns of everyday store economics."
+        ],
+        "search_terms": [
+          "grocery self checkout",
+          "cash recycler machine",
+          "supermarket security camera"
+        ],
+        "steps": [
+          "Scale verifies item weight",
+          "Vision camera checks scan",
+          "Recycler dispenses cash"
+        ],
+        "price": {
+          "label": "One kiosk costs about",
+          "value": 32000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-16-s3/short.mp4",
+        "title": "Why Grocery Self-Checkout Kiosks Cost $32,000",
+        "description": "You scan your own groceries, but installing just one self-checkout lane costs supermarkets roughly $32,000. Here is the engineering packed inside and why store managers buy them anyway.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#retail",
+          "#technology",
+          "#money"
+        ],
+        "script": [
+          "That grocery self-checkout kiosk cost thirty-two thousand dollars.",
+          "Beneath the plastic shell sits an industrial scale calibrated to fractions of an ounce.",
+          "Overhead cameras use computer vision to match what you scan against visual product databases.",
+          "Inside, automated cash recyclers validate and dispense physical bills without human intervention.",
+          "Specialized store software integration adds roughly four thousand dollars per unit.",
+          "Yet replacing one cashier saves supermarkets about forty thousand dollars annually in labor.",
+          "That means each expensive kiosk pays for itself in just ten months.",
+          "Follow for more breakdowns of everyday store economics."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "FoCRKoXwyDk",
+          "url": "https://youtube.com/shorts/FoCRKoXwyDk"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
