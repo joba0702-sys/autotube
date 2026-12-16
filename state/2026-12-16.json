@@ -334,7 +334,73 @@
         "hook": "Dumping pocket change into a Coinstar? Here is how acoustic sensors test your coins while taking a massive cut.",
         "angle": "Shows the magnetic diameter checks and acoustic resonance sensors that reject slugs, followed by the 50/50 net fee split between Coinstar and the host grocery chain."
       },
-      "day": "2026-12-16-s4"
+      "day": "2026-12-16-s4",
+      "script": {
+        "title": "How Coinstar Sorts 600 Coins a Minute",
+        "description": "Coinstar machines sort hundreds of coins every minute using optical, magnetic, and acoustic sensors. Here is how the technology weeds out slugs and who actually pockets the twelve percent fee.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#coinstar",
+          "#technology",
+          "#money",
+          "#howitworks"
+        ],
+        "lines": [
+          "Dumping pocket change into a Coinstar machine?",
+          "Optical sensors instantly check each coin's thickness and diameter.",
+          "Then, magnetic fields verify the alloy while acoustic sensors listen to the sound of each metal ping.",
+          "Counterfeit slugs get spit out, while roughly six hundred coins get sorted per minute.",
+          "For this service, Coinstar takes about a twelve point nine percent fee.",
+          "That cut is typically split roughly fifty-fifty between Coinstar and the supermarket.",
+          "Follow to see the real money behind everyday things!"
+        ],
+        "search_terms": [
+          "coinstar machine",
+          "coins falling",
+          "coin sorting mechanism"
+        ],
+        "steps": [
+          "Optical size scan",
+          "Acoustic frequency test",
+          "Fifty-fifty fee split"
+        ],
+        "price": {
+          "label": "Coinstar cash fee is about",
+          "value": 12.9,
+          "prefix": "",
+          "suffix": "%"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-16-s4/short.mp4",
+        "title": "How Coinstar Sorts 600 Coins a Minute",
+        "description": "Coinstar machines sort hundreds of coins every minute using optical, magnetic, and acoustic sensors. Here is how the technology weeds out slugs and who actually pockets the twelve percent fee.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#coinstar",
+          "#technology",
+          "#money",
+          "#howitworks"
+        ],
+        "script": [
+          "Dumping pocket change into a Coinstar machine?",
+          "Optical sensors instantly check each coin's thickness and diameter.",
+          "Then, magnetic fields verify the alloy while acoustic sensors listen to the sound of each metal ping.",
+          "Counterfeit slugs get spit out, while roughly six hundred coins get sorted per minute.",
+          "For this service, Coinstar takes about a twelve point nine percent fee.",
+          "That cut is typically split roughly fifty-fifty between Coinstar and the supermarket.",
+          "Follow to see the real money behind everyday things!"
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "NsisG3MnHzo",
+          "url": "https://youtube.com/shorts/NsisG3MnHzo"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
