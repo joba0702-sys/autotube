@@ -7,7 +7,75 @@
         "hook": "Every time you fill your tank, the pump clicks off using zero electricity—and the station keeps almost nothing.",
         "angle": "Explains the purely mechanical Venturi effect tube inside fuel nozzles that detects when a tank is full. Then breaks down the $0.05 to $0.07 net profit per gallon for station owners after wholesale, taxes, and merchant fees."
       },
-      "day": "2026-12-17-s1"
+      "day": "2026-12-17-s1",
+      "script": {
+        "title": "How Gas Pumps Shut Off With Zero Electricity",
+        "description": "Gas nozzles use a purely mechanical trick called the Venturi effect to stop fuel spills without any wiring. Plus, here is why station owners only keep a few cents per gallon sold.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#money",
+          "#business"
+        ],
+        "lines": [
+          "Gas pumps shut off using zero electronics.",
+          "Near the nozzle tip, there is a tiny air pipe called a Venturi tube.",
+          "Flowing fuel sucks air through it, keeping internal pressure balanced.",
+          "Once rising gasoline blocks the hole, a sudden vacuum forms, instantly snapping a mechanical spring shut.",
+          "Surprisingly, gas stations make almost nothing pumping that fuel.",
+          "After wholesale costs, heavy taxes, and card swipe fees, owners net only about five to seven cents per gallon.",
+          "That is why they rely on soda and chips inside to survive.",
+          "Follow for how everyday things work and what they cost."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "fueling car gas station",
+          "gas station price sign"
+        ],
+        "steps": [
+          "Air flows through tube",
+          "Fuel blocks air intake",
+          "Vacuum snaps valve shut"
+        ],
+        "price": {
+          "label": "Net profit per gallon about",
+          "value": 0.07,
+          "prefix": "$",
+          "suffix": "/gal"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-17-s1/short.mp4",
+        "title": "How Gas Pumps Shut Off With Zero Electricity",
+        "description": "Gas nozzles use a purely mechanical trick called the Venturi effect to stop fuel spills without any wiring. Plus, here is why station owners only keep a few cents per gallon sold.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#money",
+          "#business"
+        ],
+        "script": [
+          "Gas pumps shut off using zero electronics.",
+          "Near the nozzle tip, there is a tiny air pipe called a Venturi tube.",
+          "Flowing fuel sucks air through it, keeping internal pressure balanced.",
+          "Once rising gasoline blocks the hole, a sudden vacuum forms, instantly snapping a mechanical spring shut.",
+          "Surprisingly, gas stations make almost nothing pumping that fuel.",
+          "After wholesale costs, heavy taxes, and card swipe fees, owners net only about five to seven cents per gallon.",
+          "That is why they rely on soda and chips inside to survive.",
+          "Follow for how everyday things work and what they cost."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "832uDbJOuwk",
+          "url": "https://youtube.com/shorts/832uDbJOuwk"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
