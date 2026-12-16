@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-17",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Shut Off (And Why Owners Only Make $0.07/Gal)",
+        "hook": "Every time you fill your tank, the pump clicks off using zero electricity—and the station keeps almost nothing.",
+        "angle": "Explains the purely mechanical Venturi effect tube inside fuel nozzles that detects when a tank is full. Then breaks down the $0.05 to $0.07 net profit per gallon for station owners after wholesale, taxes, and merchant fees."
+      },
+      "day": "2026-12-17-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How ATMs Count 10 Bills a Second (And Why They Charge $4.77)",
+        "hook": "That mechanical whirring inside an ATM isn't counting—it’s scanning bills at 10 sheets per second.",
+        "angle": "Details how friction rollers and optical thickness sensors instantly detect damaged or double-fed banknotes. Breaks down where the average $4.77 out-of-network fee actually goes between the terminal operator, network, and your bank."
+      },
+      "day": "2026-12-17-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Touchless Car Washes Work (And Why They Keep $4.20/Wash)",
+        "hook": "High-pressure water cleans your car in four minutes, but the real secret is the 70% profit margin per wash.",
+        "angle": "Explores how sonar profiling arches adjust spray distances while proprietary alkaline and acidic pre-soaks dissolve road film without scrubbing. Breaks down how $1.80 in chemical and power costs translates into a lucrative $6 to $14 ticket."
+      },
+      "day": "2026-12-17-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How E-ZPass Scans at 65 MPH (And Takes $3.5 Billion a Year)",
+        "hook": "Driving under a highway toll gantry at 70 miles per hour triggers an invisible transaction in 12 milliseconds.",
+        "angle": "Explains how 915 MHz radio-frequency identification antennas wake up passive car transponders and cross-reference license plate cameras. Details how state toll agencies process billions annually while spending up to 20% on collection overhead."
+      },
+      "day": "2026-12-17-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a Credit Card Swipe Moves in 2 Seconds (And Who Takes the $300B Cut)",
+        "hook": "When you tap your card for a $5 coffee, six different financial giants settle the score before you pull your hand back.",
+        "angle": "Chapters begin with the micro-level physics of EMV chip cryptographic handshakes and NFC tokenization at point-of-sale terminals. The video then traces the 2-second data packet path through merchant processors, payment rails like Visa/Mastercard, and issuing bank fraud algorithms. Finally, it demystifies the multi-billion-dollar interchange revenue split, revealing exactly who pockets every penny of standard swipe fees."
+      },
+      "day": "2026-12-17-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
