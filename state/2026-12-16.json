@@ -100,5 +100,50 @@
       "comments": 0,
       "published": "2026-12-14T02:22:47Z"
     }
-  }
+  },
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "Why a Single Digital Gas Pump Costs $22,000 #shorts",
+        "hook": "Every time you fill your tank, you're operating an explosion-proof computer that costs more than a compact car.",
+        "angle": "Explains how subterranean hydraulic pulsers and anti-spark electronics work to dispense fuel accurately, along with the razor-thin 5-cent-per-gallon profit stations actually make."
+      },
+      "day": "2026-12-16-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "The Secret $350,000 Machine Scanning Your E-ZPass #shorts",
+        "hook": "Highway toll gantries clock your car at eighty miles per hour, but building just one costs three hundred fifty thousand.",
+        "angle": "Details how overhead RFID transceivers, laser axle profilers, and high-speed shutter cameras identify cars in milliseconds, plus the private contractor fee split behind toll billing."
+      },
+      "day": "2026-12-16-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "Why One Grocery Self-Checkout Kiosk Costs $32,000 #shorts",
+        "hook": "You scan your own groceries for free, yet that checkout lane cost the supermarket thirty-two thousand dollars to install.",
+        "angle": "Breaks down internal cash recyclers, overhead theft-detection cameras, scale deck calibration sensors, and the 10-month labor break-even timeline for store managers."
+      },
+      "day": "2026-12-16-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Coinstar Sorts 600 Coins a Minute (And Takes 12.9%) #shorts",
+        "hook": "Dumping pocket change into a Coinstar? Here is how acoustic sensors test your coins while taking a massive cut.",
+        "angle": "Shows the magnetic diameter checks and acoustic resonance sensors that reject slugs, followed by the 50/50 net fee split between Coinstar and the host grocery chain."
+      },
+      "day": "2026-12-16-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "What Actually Happens in the 2 Seconds You Tap to Pay (And Who Takes a Cut)",
+        "hook": "In the two seconds between your card beeping and the screen approving, five separate companies route, inspect, and tax your transaction.",
+        "angle": "Chapters cover EMV tokenization security protocols at the terminal, the payment gateway handoff, Visa/Mastercard clearing networks running real-time fraud algorithms, and the exact penny-by-penny interchange breakdown showing who pockets the 2.9% swipe fee."
+      },
+      "day": "2026-12-16-long"
+    }
+  },
+  "errors": [
+    "plan: Telegram sendMessage failed: Unauthorized"
+  ]
 }
