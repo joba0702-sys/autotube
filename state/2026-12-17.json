@@ -159,7 +159,75 @@
         "hook": "High-pressure water cleans your car in four minutes, but the real secret is the 70% profit margin per wash.",
         "angle": "Explores how sonar profiling arches adjust spray distances while proprietary alkaline and acidic pre-soaks dissolve road film without scrubbing. Breaks down how $1.80 in chemical and power costs translates into a lucrative $6 to $14 ticket."
       },
-      "day": "2026-12-17-s3"
+      "day": "2026-12-17-s3",
+      "script": {
+        "title": "The Hidden Math Behind Touchless Car Washes",
+        "description": "Discover how touchless car washes use sonar profiling and heavy-duty chemistry to clean your vehicle in minutes. We break down the surprisingly high profit margins behind every wash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#carwash",
+          "#business",
+          "#howitworks",
+          "#money"
+        ],
+        "lines": [
+          "No brushes touch your car, but it gets clean anyway.",
+          "First, sonar arches map your vehicle's exact shape in seconds.",
+          "Then, proprietary alkaline and acidic pre-soaks dissolve road film chemically.",
+          "High-pressure water jets blast away the loosened grime without scratching.",
+          "Each wash costs about one dollar and eighty cents in power and soap.",
+          "Yet most drivers pay between six and fourteen dollars at the terminal.",
+          "That leaves operators keeping roughly four dollars and twenty cents of pure profit per vehicle.",
+          "Drop a comment if you want to see the economics of traditional washes next."
+        ],
+        "search_terms": [
+          "touchless car wash bay",
+          "car wash robotic arm spray",
+          "automated car wash lasers"
+        ],
+        "steps": [
+          "Sonar vehicle profiling",
+          "Chemical film dissolving",
+          "High pressure rinse"
+        ],
+        "price": {
+          "label": "Average profit per wash",
+          "value": 4.2,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-17-s3/short.mp4",
+        "title": "The Hidden Math Behind Touchless Car Washes",
+        "description": "Discover how touchless car washes use sonar profiling and heavy-duty chemistry to clean your vehicle in minutes. We break down the surprisingly high profit margins behind every wash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#carwash",
+          "#business",
+          "#howitworks",
+          "#money"
+        ],
+        "script": [
+          "No brushes touch your car, but it gets clean anyway.",
+          "First, sonar arches map your vehicle's exact shape in seconds.",
+          "Then, proprietary alkaline and acidic pre-soaks dissolve road film chemically.",
+          "High-pressure water jets blast away the loosened grime without scratching.",
+          "Each wash costs about one dollar and eighty cents in power and soap.",
+          "Yet most drivers pay between six and fourteen dollars at the terminal.",
+          "That leaves operators keeping roughly four dollars and twenty cents of pure profit per vehicle.",
+          "Drop a comment if you want to see the economics of traditional washes next."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "uy-8ogTQ8ZI",
+          "url": "https://youtube.com/shorts/uy-8ogTQ8ZI"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
