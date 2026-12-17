@@ -235,7 +235,68 @@
         "hook": "Driving under a highway toll gantry at 70 miles per hour triggers an invisible transaction in 12 milliseconds.",
         "angle": "Explains how 915 MHz radio-frequency identification antennas wake up passive car transponders and cross-reference license plate cameras. Details how state toll agencies process billions annually while spending up to 20% on collection overhead."
       },
-      "day": "2026-12-17-s4"
+      "day": "2026-12-17-s4",
+      "script": {
+        "title": "How Highway Tolls Charge You at 70 MPH",
+        "description": "Ever wonder how toll gantries scan your windshield tag at highway speeds without slowing you down? Here is how 915 MHz radio tech works and the massive overhead costs behind collecting tolls.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#engineering",
+          "#howitworks",
+          "#infrastructure"
+        ],
+        "lines": [
+          "Highway tolls charge your car in twelve milliseconds.",
+          "Overhead gantries blast a 915-megahertz radio pulse downward.",
+          "That signal instantly powers your passive windshield transponder, bouncing back your account ID.",
+          "High-speed infrared cameras snap your license plate simultaneously as a backup.",
+          "Across nineteen states, the E-ZPass network processes over fourteen billion dollars annually.",
+          "Surprisingly, up to twenty percent of that revenue is spent just running the collection technology.",
+          "Follow to see what everyday systems really cost to run."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "ezpass windshield transponder",
+          "highway camera speed"
+        ],
+        "steps": [
+          "Antenna broadcasts radio pul",
+          "Transponder echoes account I",
+          "Cameras verify license plate"
+        ],
+        "price": null
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-17-s4/short.mp4",
+        "title": "How Highway Tolls Charge You at 70 MPH",
+        "description": "Ever wonder how toll gantries scan your windshield tag at highway speeds without slowing you down? Here is how 915 MHz radio tech works and the massive overhead costs behind collecting tolls.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#engineering",
+          "#howitworks",
+          "#infrastructure"
+        ],
+        "script": [
+          "Highway tolls charge your car in twelve milliseconds.",
+          "Overhead gantries blast a 915-megahertz radio pulse downward.",
+          "That signal instantly powers your passive windshield transponder, bouncing back your account ID.",
+          "High-speed infrared cameras snap your license plate simultaneously as a backup.",
+          "Across nineteen states, the E-ZPass network processes over fourteen billion dollars annually.",
+          "Surprisingly, up to twenty percent of that revenue is spent just running the collection technology.",
+          "Follow to see what everyday systems really cost to run."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "XIA8-4cD8E0",
+          "url": "https://youtube.com/shorts/XIA8-4cD8E0"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
