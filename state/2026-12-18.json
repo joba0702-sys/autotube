@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-18",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Touchless Car Washes Work (And Why Margins Hit 65%)",
+        "hook": "Every time you pay $15 for an automated car wash, less than $2 goes toward water and soap.",
+        "angle": "Explains optical vehicle contouring and high-pressure chemical injection systems, then reveals the operator's $1.85 per-car operating cost against a 65% profit margin."
+      },
+      "day": "2026-12-18-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "Inside an ATM Cash Dispenser (And the $3.50 Fee Breakdown)",
+        "hook": "ATMs use optical friction rollers to detect bills down to a millimeter—and pocket billions in surcharges.",
+        "angle": "Details how optical double-detect sensors prevent bill sticking at 10 notes per second, followed by a breakdown of how banks and independent ATM deployers split the average $3.50 out-of-network fee."
+      },
+      "day": "2026-12-18-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How E-ZPass Scans at 65 MPH (And Banks $0.12 Per Vehicle)",
+        "hook": "That plastic box on your windshield communicates with overhead gantries in 12 milliseconds—while skimming tiny transaction fees.",
+        "angle": "Explores 915 MHz RFID transponder backscatter technology at highway speeds and breaks down the ~$0.12 processing cut collected on every toll by private clearinghouses."
+      },
+      "day": "2026-12-18-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Gas Pumps Measure Every Drop (And the $0.05 Store Profit)",
+        "hook": "Mechanical piston meters calibrate fuel to 0.1%, but gas stations only keep about 5 cents per gallon.",
+        "angle": "Unpacks the internal positive-displacement piston meter that measures fuel flow, contrasting retail pump prices against wholesale rack costs, distribution, and the station owner's razor-thin $0.05 net profit."
+      },
+      "day": "2026-12-18-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a Credit Card Swipe Actually Works (And Where Your 2.9% Fee Goes)",
+        "hook": "When you tap your card at a terminal, an encrypted token circles the globe and settles in 1.4 seconds—fueling a $160 billion interchange machine.",
+        "angle": "Chapters trace the physical-to-digital journey: EMV chip cryptography and tokenization at the terminal, the sub-second authorization loop through acquiring banks and card network switches (Visa/Mastercard), and the issuing bank's fraud scoring engines. The second half dissects the financial waterfall: interchange rates, assessment fees, gateway processor cuts, and how card-swipe fees ultimately fund travel rewards programs."
+      },
+      "day": "2026-12-18-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
