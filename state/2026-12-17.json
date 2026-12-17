@@ -83,7 +83,75 @@
         "hook": "That mechanical whirring inside an ATM isn't counting—it’s scanning bills at 10 sheets per second.",
         "angle": "Details how friction rollers and optical thickness sensors instantly detect damaged or double-fed banknotes. Breaks down where the average $4.77 out-of-network fee actually goes between the terminal operator, network, and your bank."
       },
-      "day": "2026-12-17-s2"
+      "day": "2026-12-17-s2",
+      "script": {
+        "title": "Inside an ATM: Counting 10 Bills a Second",
+        "description": "Ever wonder what happens inside an ATM when it dispenses your cash? Here is how optical sensors scan ten bills a second and where the average fee really goes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#money",
+          "#technology",
+          "#economics"
+        ],
+        "lines": [
+          "That ATM whirring isn't counting—it's scanning.",
+          "High-speed friction rollers shoot ten bills per second past optical thickness sensors.",
+          "If two bills stick together by even a fraction of a millimeter, they're instantly diverted to a reject bin.",
+          "So why does an out-of-network withdrawal average roughly $4.77 in fees?",
+          "About $3.15 goes to the machine operator for maintenance and cash loading.",
+          "Your own bank takes about $1.60 just for approving an off-network request.",
+          "Networks take a few pennies, while operators pay roughly $2,500 to buy the machine.",
+          "Follow to learn what everyday technology actually costs."
+        ],
+        "search_terms": [
+          "atm cash dispenser",
+          "counting paper money",
+          "optical sensor mechanism"
+        ],
+        "steps": [
+          "Friction rollers feed",
+          "Thickness sensor scans",
+          "Reject bin diverts"
+        ],
+        "price": {
+          "label": "Average out-of-network fee",
+          "value": 4.77,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-17-s2/short.mp4",
+        "title": "Inside an ATM: Counting 10 Bills a Second",
+        "description": "Ever wonder what happens inside an ATM when it dispenses your cash? Here is how optical sensors scan ten bills a second and where the average fee really goes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#money",
+          "#technology",
+          "#economics"
+        ],
+        "script": [
+          "That ATM whirring isn't counting—it's scanning.",
+          "High-speed friction rollers shoot ten bills per second past optical thickness sensors.",
+          "If two bills stick together by even a fraction of a millimeter, they're instantly diverted to a reject bin.",
+          "So why does an out-of-network withdrawal average roughly $4.77 in fees?",
+          "About $3.15 goes to the machine operator for maintenance and cash loading.",
+          "Your own bank takes about $1.60 just for approving an off-network request.",
+          "Networks take a few pennies, while operators pay roughly $2,500 to buy the machine.",
+          "Follow to learn what everyday technology actually costs."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "xBkBcanR9_I",
+          "url": "https://youtube.com/shorts/xBkBcanR9_I"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
