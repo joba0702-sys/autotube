@@ -7,7 +7,73 @@
         "hook": "Every time you pay $15 for an automated car wash, less than $2 goes toward water and soap.",
         "angle": "Explains optical vehicle contouring and high-pressure chemical injection systems, then reveals the operator's $1.85 per-car operating cost against a 65% profit margin."
       },
-      "day": "2026-12-18-s1"
+      "day": "2026-12-18-s1",
+      "script": {
+        "title": "The Hidden Profit Margin of Touchless Car Washes",
+        "description": "Touchless car washes clean vehicles using laser contouring and two-step chemical baths instead of brushes. Behind that fifteen-dollar ticket, the actual operating cost is surprisingly tiny.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#carwash",
+          "#business",
+          "#howitworks",
+          "#money",
+          "#shorts"
+        ],
+        "lines": [
+          "That fifteen-dollar car wash costs under two dollars to run.",
+          "Touchless bays don't use brushes; they use optical lasers to map your car's exact shape.",
+          "Robotic arches then spray alternating alkaline and acid solutions that chemically dissolve road film without touching paint.",
+          "Next, high-pressure oscillating jets blast away residue using about forty gallons of water.",
+          "Between chemicals, power, and water, an operator spends roughly one dollar and eighty-five cents per wash.",
+          "That leaves automated bay owners with profit margins often reaching sixty-five percent.",
+          "Do you prefer touchless or friction washes? Follow for more breakdown videos."
+        ],
+        "search_terms": [
+          "touchless car wash",
+          "car wash spray arch",
+          "pressure washer foam car"
+        ],
+        "steps": [
+          "Lasers scan vehicle",
+          "Chemicals dissolve dirt",
+          "High pressure rinse"
+        ],
+        "price": {
+          "label": "Operating cost per wash",
+          "value": 1.85,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-18-s1/short.mp4",
+        "title": "The Hidden Profit Margin of Touchless Car Washes",
+        "description": "Touchless car washes clean vehicles using laser contouring and two-step chemical baths instead of brushes. Behind that fifteen-dollar ticket, the actual operating cost is surprisingly tiny.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#carwash",
+          "#business",
+          "#howitworks",
+          "#money",
+          "#shorts"
+        ],
+        "script": [
+          "That fifteen-dollar car wash costs under two dollars to run.",
+          "Touchless bays don't use brushes; they use optical lasers to map your car's exact shape.",
+          "Robotic arches then spray alternating alkaline and acid solutions that chemically dissolve road film without touching paint.",
+          "Next, high-pressure oscillating jets blast away residue using about forty gallons of water.",
+          "Between chemicals, power, and water, an operator spends roughly one dollar and eighty-five cents per wash.",
+          "That leaves automated bay owners with profit margins often reaching sixty-five percent.",
+          "Do you prefer touchless or friction washes? Follow for more breakdown videos."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "5JFqgslhZCc",
+          "url": "https://youtube.com/shorts/5JFqgslhZCc"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
