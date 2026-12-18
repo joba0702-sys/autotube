@@ -111,5 +111,106 @@
   "errors": [
     "short: Telegram sendMessage failed: Unauthorized",
     "report: Telegram sendMessage failed: Unauthorized"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 9361,
+      "video_count": 75,
+      "videos": [
+        {
+          "id": "zmjHhErTH7U",
+          "title": "Why Your $4 Slushie Costs the Store About $1 #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-18T10:51:52Z"
+        },
+        {
+          "id": "5JFqgslhZCc",
+          "title": "The Hidden Profit Margin of Touchless Car Washes #shorts",
+          "views": 745,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-12-17T23:28:21Z"
+        },
+        {
+          "id": "XIA8-4cD8E0",
+          "title": "How Highway Tolls Charge You at 70 MPH #shorts",
+          "views": 32,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-17T18:56:49Z"
+        },
+        {
+          "id": "uy-8ogTQ8ZI",
+          "title": "The Hidden Math Behind Touchless Car Washes #shorts",
+          "views": 29,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-17T17:11:49Z"
+        },
+        {
+          "id": "xBkBcanR9_I",
+          "title": "Inside an ATM: Counting 10 Bills a Second #shorts",
+          "views": 56,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-17T01:23:04Z"
+        },
+        {
+          "id": "832uDbJOuwk",
+          "title": "How Gas Pumps Shut Off With Zero Electricity #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-16T23:30:54Z"
+        },
+        {
+          "id": "NsisG3MnHzo",
+          "title": "How Coinstar Sorts 600 Coins a Minute #shorts",
+          "views": 93,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-16T09:14:54Z"
+        },
+        {
+          "id": "FoCRKoXwyDk",
+          "title": "Why Grocery Self-Checkout Kiosks Cost $32,000 #shorts",
+          "views": 9,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-16T08:28:37Z"
+        },
+        {
+          "id": "Oauq4dDggnY",
+          "title": "The $350,000 Machine Scanning Your Car #shorts",
+          "views": 6,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-16T06:58:07Z"
+        },
+        {
+          "id": "cSeBvux_yz8",
+          "title": "Why a Single Gas Pump Costs $22,000 #shorts",
+          "views": 32,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-16T05:00:21Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "5JFqgslhZCc",
+      "title": "The Hidden Profit Margin of Touchless Car Washes #shorts",
+      "views": 745,
+      "likes": 2,
+      "comments": 0,
+      "published": "2026-12-17T23:28:21Z"
+    }
+  }
 }
