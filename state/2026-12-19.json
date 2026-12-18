@@ -1,6 +1,49 @@
 {
   "day": "2026-12-19",
   "errors": [
-    "report: Telegram sendMessage failed: Unauthorized"
-  ]
+    "report: Telegram sendMessage failed: Unauthorized",
+    "short: Telegram sendMessage failed: Unauthorized"
+  ],
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How ATM Cash Dispensers Actually Work (And The $3 Fee Secret)",
+        "hook": "Ever wonder how an ATM spits out crisp twenty-dollar bills in seconds? Here is the hidden machinery.",
+        "angle": "Explain the cash cassette mechanism and the interbank ATM network fees where independent operators pocket up to $3.50 per transaction."
+      },
+      "day": "2026-12-19-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Contactless Card Payments Work In 0.5 Seconds (Plus The 2% Cut)",
+        "hook": "You tap your card and the gate opens instantly. How does your bank approve it in half a second?",
+        "angle": "Break down the NFC radio wave transmission to the terminal and the interchange fees that quietly route 2% of every tap to middlemen."
+      },
+      "day": "2026-12-19-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Toll Roads Actually Bill Your License Plate (And The 40% Late Fee)",
+        "hook": "You drive past a toll booth without stopping. Who is actually tracking your car at 70 miles per hour?",
+        "angle": "Explore the automated license plate recognition (ALPR) camera tech and the predatory administrative fees that turn a $2 toll into a $25 bill."
+      },
+      "day": "2026-12-19-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Gas Pump Credit Card Readers Work (And The 10 Cent Hold)",
+        "hook": "You swipe at the gas pump and hear that whirring sound. What is happening inside before it pumps a single drop?",
+        "angle": "Detail the secure modem communication to the payment gateway and the $100 temporary pre-authorization hold that ties up everyday bank accounts."
+      },
+      "day": "2026-12-19-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How A Credit Card Swipe Travels Around The World In 3 Seconds (And Who Gets Your Money)",
+        "hook": "Every time you swipe or tap your credit card, a massive invisible financial relay race happens across the globe in under three seconds. Where does your money actually go?",
+        "angle": "This deep-dive video covers the complete journey of a transaction through five chapters: the physical terminal and encryption, the acquiring bank and payment gateways, the credit card networks (Visa/Mastercard) and their routing fees, the issuing bank's risk and rewards, and finally a breakdown of where every single penny of the typical 2.5% merchant fee ends up."
+      },
+      "day": "2026-12-19-long"
+    }
+  }
 }
