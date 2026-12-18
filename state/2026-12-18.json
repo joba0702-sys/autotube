@@ -233,7 +233,75 @@
         "hook": "Mechanical piston meters calibrate fuel to 0.1%, but gas stations only keep about 5 cents per gallon.",
         "angle": "Unpacks the internal positive-displacement piston meter that measures fuel flow, contrasting retail pump prices against wholesale rack costs, distribution, and the station owner's razor-thin $0.05 net profit."
       },
-      "day": "2026-12-18-s4"
+      "day": "2026-12-18-s4",
+      "script": {
+        "title": "Inside Gas Pumps: Extreme Precision, $0.05 Profit",
+        "description": "Discover how positive-displacement piston meters accurately measure every drop of fuel, and see why station owners only pocket about a nickel per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#money",
+          "#business",
+          "#howitworks"
+        ],
+        "lines": [
+          "Gas pumps are insanely accurate, but stations barely profit.",
+          "Inside the dispenser sits a positive-displacement piston meter.",
+          "Gasoline physically pushes four sealed pistons, measuring volume mechanically before digital sensors track it.",
+          "State inspectors ensure accuracy within about zero-point-one percent.",
+          "Yet on a four-dollar gallon, roughly three dollars covers wholesale oil and refining.",
+          "Taxes and credit card fees eat another seventy cents.",
+          "That leaves the station owner with just about five cents in profit.",
+          "They make real money on snacks—subscribe for more hidden business costs!"
+        ],
+        "search_terms": [
+          "gas pump internal meter",
+          "fuel nozzle dispensing gas",
+          "gas station convenience store"
+        ],
+        "steps": [
+          "Pistons displace fuel",
+          "Sensors calculate volume",
+          "Fuel reaches nozzle"
+        ],
+        "price": {
+          "label": "Station net profit is roughly",
+          "value": 0.05,
+          "prefix": "$",
+          "suffix": "/gallon"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-18-s4/short.mp4",
+        "title": "Inside Gas Pumps: Extreme Precision, $0.05 Profit",
+        "description": "Discover how positive-displacement piston meters accurately measure every drop of fuel, and see why station owners only pocket about a nickel per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#money",
+          "#business",
+          "#howitworks"
+        ],
+        "script": [
+          "Gas pumps are insanely accurate, but stations barely profit.",
+          "Inside the dispenser sits a positive-displacement piston meter.",
+          "Gasoline physically pushes four sealed pistons, measuring volume mechanically before digital sensors track it.",
+          "State inspectors ensure accuracy within about zero-point-one percent.",
+          "Yet on a four-dollar gallon, roughly three dollars covers wholesale oil and refining.",
+          "Taxes and credit card fees eat another seventy cents.",
+          "That leaves the station owner with just about five cents in profit.",
+          "They make real money on snacks—subscribe for more hidden business costs!"
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "pG11TwOf8lk",
+          "url": "https://youtube.com/shorts/pG11TwOf8lk"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
