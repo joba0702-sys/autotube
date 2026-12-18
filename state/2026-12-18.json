@@ -157,7 +157,75 @@
         "hook": "That plastic box on your windshield communicates with overhead gantries in 12 milliseconds—while skimming tiny transaction fees.",
         "angle": "Explores 915 MHz RFID transponder backscatter technology at highway speeds and breaks down the ~$0.12 processing cut collected on every toll by private clearinghouses."
       },
-      "day": "2026-12-18-s3"
+      "day": "2026-12-18-s3",
+      "script": {
+        "title": "How E-ZPass Scans at 65 MPH (and Takes a Cut)",
+        "description": "Ever wonder how your E-ZPass charges you at highway speeds without slowing down? Here is how 915 MHz RFID backscatter works and how private clearinghouses profit from every toll.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#engineering",
+          "#tollroad",
+          "#finance"
+        ],
+        "lines": [
+          "That windshield plastic box talks in twelve milliseconds.",
+          "As you fly by at sixty-five miles per hour, overhead gantries blast a 915 megahertz radio signal.",
+          "Your transponder doesn't broadcast—it reflects that radio energy back, encoding your account number through RFID backscatter.",
+          "In a fraction of a second, the system pairs your tag with overhead cameras.",
+          "Behind the scenes, private clearinghouses manage this vast inter-agency network.",
+          "They take a processing cut of roughly twelve cents on every single toll transaction.",
+          "With billions of scans yearly, those pennies generate hundreds of millions for private contractors.",
+          "Follow to uncover the hidden money behind everyday tech."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "ezpass transponder windshield",
+          "cars speeding under toll"
+        ],
+        "steps": [
+          "Gantry beams radio signal",
+          "Tag reflects encoded data",
+          "Clearinghouse debits account"
+        ],
+        "price": {
+          "label": "Clearinghouse fee per toll",
+          "value": 0.12,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-18-s3/short.mp4",
+        "title": "How E-ZPass Scans at 65 MPH (and Takes a Cut)",
+        "description": "Ever wonder how your E-ZPass charges you at highway speeds without slowing down? Here is how 915 MHz RFID backscatter works and how private clearinghouses profit from every toll.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#engineering",
+          "#tollroad",
+          "#finance"
+        ],
+        "script": [
+          "That windshield plastic box talks in twelve milliseconds.",
+          "As you fly by at sixty-five miles per hour, overhead gantries blast a 915 megahertz radio signal.",
+          "Your transponder doesn't broadcast—it reflects that radio energy back, encoding your account number through RFID backscatter.",
+          "In a fraction of a second, the system pairs your tag with overhead cameras.",
+          "Behind the scenes, private clearinghouses manage this vast inter-agency network.",
+          "They take a processing cut of roughly twelve cents on every single toll transaction.",
+          "With billions of scans yearly, those pennies generate hundreds of millions for private contractors.",
+          "Follow to uncover the hidden money behind everyday tech."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "ubhSKXUWwrs",
+          "url": "https://youtube.com/shorts/ubhSKXUWwrs"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
