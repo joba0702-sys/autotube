@@ -81,7 +81,75 @@
         "hook": "ATMs use optical friction rollers to detect bills down to a millimeter—and pocket billions in surcharges.",
         "angle": "Details how optical double-detect sensors prevent bill sticking at 10 notes per second, followed by a breakdown of how banks and independent ATM deployers split the average $3.50 out-of-network fee."
       },
-      "day": "2026-12-18-s2"
+      "day": "2026-12-18-s2",
+      "script": {
+        "title": "Inside an ATM Dispenser (And Who Keeps the $3 Fee)",
+        "description": "ATMs use high-speed optical sensors to ensure you never get an extra twenty-dollar bill. Here is how cash dispensers count notes flawlessly and how operators split the out-of-network surcharge.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#money",
+          "#engineering",
+          "#banking",
+          "#howitworks"
+        ],
+        "lines": [
+          "How does an ATM never give you extra cash?",
+          "Friction rollers grab individual bills at roughly ten notes per second.",
+          "Optical sensors measure each note's thickness down to fractions of a millimeter.",
+          "If bills stick together, an internal diverter sends them into a reject cassette.",
+          "Independent operators buy these dispensers for about three thousand dollars.",
+          "When you pay a typical three-dollar-fifty fee, the operator pockets roughly two dollars.",
+          "Payment networks and your bank split the rest.",
+          "Hit follow to see the money behind everyday machines."
+        ],
+        "search_terms": [
+          "atm cash dispenser inside",
+          "counting paper money roller",
+          "withdrawing cash atm"
+        ],
+        "steps": [
+          "Friction rollers pull note",
+          "Optical sensor measures thic",
+          "Diverter gates reject double"
+        ],
+        "price": {
+          "label": "Retail ATM dispenser costs roughly",
+          "value": 3000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-18-s2/short.mp4",
+        "title": "Inside an ATM Dispenser (And Who Keeps the $3 Fee)",
+        "description": "ATMs use high-speed optical sensors to ensure you never get an extra twenty-dollar bill. Here is how cash dispensers count notes flawlessly and how operators split the out-of-network surcharge.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#money",
+          "#engineering",
+          "#banking",
+          "#howitworks"
+        ],
+        "script": [
+          "How does an ATM never give you extra cash?",
+          "Friction rollers grab individual bills at roughly ten notes per second.",
+          "Optical sensors measure each note's thickness down to fractions of a millimeter.",
+          "If bills stick together, an internal diverter sends them into a reject cassette.",
+          "Independent operators buy these dispensers for about three thousand dollars.",
+          "When you pay a typical three-dollar-fifty fee, the operator pockets roughly two dollars.",
+          "Payment networks and your bank split the rest.",
+          "Hit follow to see the money behind everyday machines."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "KOOnh-cw_Ag",
+          "url": "https://youtube.com/shorts/KOOnh-cw_Ag"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
