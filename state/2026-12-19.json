@@ -11,7 +11,75 @@
         "hook": "Ever wonder how an ATM spits out crisp twenty-dollar bills in seconds? Here is the hidden machinery.",
         "angle": "Explain the cash cassette mechanism and the interbank ATM network fees where independent operators pocket up to $3.50 per transaction."
       },
-      "day": "2026-12-19-s1"
+      "day": "2026-12-19-s1",
+      "script": {
+        "title": "How ATMs Dispense Cash and Who Keeps the $3 Fee",
+        "description": "Discover the precision machinery inside cash dispensers, from optical thickness sensors to hidden reject bins. Plus, see who actually keeps the $3 surcharge fee every time you withdraw cash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#business",
+          "#engineering"
+        ],
+        "lines": [
+          "Ever wonder how ATMs spit out cash so fast?",
+          "Inside, locked steel cassettes hold thousands of banknotes.",
+          "High-speed rollers grab single bills while optical sensors measure thickness down to fractions of a millimeter.",
+          "If two bills stick together, the machine instantly diverts them into a hidden reject bin.",
+          "A standard retail ATM costs roughly $2,500 to buy.",
+          "Independent operators load their own cash and connect to payment networks.",
+          "That three-dollar out-of-network fee isn't just a penalty—the machine owner pockets about $2.50 of it directly.",
+          "Hit follow to learn how everyday money machines work."
+        ],
+        "search_terms": [
+          "atm cash dispenser mechanism",
+          "counting cash paper rollers",
+          "person withdrawing atm cash"
+        ],
+        "steps": [
+          "Rollers pull bill",
+          "Sensors check thickness",
+          "Cash is dispensed"
+        ],
+        "price": {
+          "label": "Retail ATM costs roughly",
+          "value": 2500.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-19-s1/short.mp4",
+        "title": "How ATMs Dispense Cash and Who Keeps the $3 Fee",
+        "description": "Discover the precision machinery inside cash dispensers, from optical thickness sensors to hidden reject bins. Plus, see who actually keeps the $3 surcharge fee every time you withdraw cash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#business",
+          "#engineering"
+        ],
+        "script": [
+          "Ever wonder how ATMs spit out cash so fast?",
+          "Inside, locked steel cassettes hold thousands of banknotes.",
+          "High-speed rollers grab single bills while optical sensors measure thickness down to fractions of a millimeter.",
+          "If two bills stick together, the machine instantly diverts them into a hidden reject bin.",
+          "A standard retail ATM costs roughly $2,500 to buy.",
+          "Independent operators load their own cash and connect to payment networks.",
+          "That three-dollar out-of-network fee isn't just a penalty—the machine owner pockets about $2.50 of it directly.",
+          "Hit follow to learn how everyday money machines work."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "GTKesEDTeb0",
+          "url": "https://youtube.com/shorts/GTKesEDTeb0"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
