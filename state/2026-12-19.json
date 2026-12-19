@@ -164,7 +164,75 @@
         "hook": "You drive past a toll booth without stopping. Who is actually tracking your car at 70 miles per hour?",
         "angle": "Explore the automated license plate recognition (ALPR) camera tech and the predatory administrative fees that turn a $2 toll into a $25 bill."
       },
-      "day": "2026-12-19-s3"
+      "day": "2026-12-19-s3",
+      "script": {
+        "title": "How Toll Roads Turn a $2 Fee Into $25",
+        "description": "High-speed toll gantries scan your license plate using infrared cameras and automated software in milliseconds. If you miss the paper bill in the mail, administrative penalties multiply the original cost.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#tollroad",
+          "#cars",
+          "#money",
+          "#tech"
+        ],
+        "lines": [
+          "Who tracks your car through tolls at seventy?",
+          "Overhead gantries use invisible infrared flashes and automated license plate readers.",
+          "The camera snaps your plate, converts the image to text in milliseconds, and pulls your address from the DMV.",
+          "Processing that photo bill costs the agency about two dollars.",
+          "But if you miss the thirty-day mail window, automated penalty fees kick in.",
+          "That two-dollar toll suddenly spikes to roughly twenty-five dollars.",
+          "In some systems, late fees generate over forty percent of total revenue.",
+          "Ever gotten hit by a surprise toll bill? Follow for more."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "license plate camera",
+          "unopened mail envelope"
+        ],
+        "steps": [
+          "Infrared camera scans plate",
+          "Software queries DMV records",
+          "Mailed bill adds penalties"
+        ],
+        "price": {
+          "label": "Average late fee penalty adds",
+          "value": 25.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-19-s3/short.mp4",
+        "title": "How Toll Roads Turn a $2 Fee Into $25",
+        "description": "High-speed toll gantries scan your license plate using infrared cameras and automated software in milliseconds. If you miss the paper bill in the mail, administrative penalties multiply the original cost.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#tollroad",
+          "#cars",
+          "#money",
+          "#tech"
+        ],
+        "script": [
+          "Who tracks your car through tolls at seventy?",
+          "Overhead gantries use invisible infrared flashes and automated license plate readers.",
+          "The camera snaps your plate, converts the image to text in milliseconds, and pulls your address from the DMV.",
+          "Processing that photo bill costs the agency about two dollars.",
+          "But if you miss the thirty-day mail window, automated penalty fees kick in.",
+          "That two-dollar toll suddenly spikes to roughly twenty-five dollars.",
+          "In some systems, late fees generate over forty percent of total revenue.",
+          "Ever gotten hit by a surprise toll bill? Follow for more."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "tW3jcZ5n4Uw",
+          "url": "https://youtube.com/shorts/tW3jcZ5n4Uw"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
