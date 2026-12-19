@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-20",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Stop Automatically (And Their $0.07 Profit)",
+        "hook": "Ever wonder how gas pumps know when to click off, and how little profit stations make?",
+        "angle": "Explains the mechanical Venturi tube inside the nozzle that shuts off fuel flow when liquid covers the sensing hole, followed by a unit-economics breakdown showing station owners net only 5 to 7 cents per gallon after wholesale and card fees."
+      },
+      "day": "2026-12-20-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How ATMs Never Give You Double Bills (And Split a $3.50 Fee)",
+        "hook": "This tiny optical sensor inside an ATM guarantees you never get two bills stuck together.",
+        "angle": "Examines the mechanical picker wheels and optical thickness detectors that measure bills down to fractions of a millimeter, then reveals how a typical $3.50 surcharge gets sliced between the independent ATM operator, processor, and host business."
+      },
+      "day": "2026-12-20-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Touchless Car Washes Work (And Cost Just $1.40 to Run)",
+        "hook": "That high-pressure spray uses water recycling tech that costs the owner under two bucks.",
+        "angle": "Breaks down ultrasonic vehicle profiling arrays and reclaim pit filtration systems, revealing how a $12 premium wash cycle costs the owner roughly $1.40 in electricity, water, and bulk chemical concentrates."
+      },
+      "day": "2026-12-20-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Self-Checkouts Detect Your Apples (And Lost Stores $4B)",
+        "hook": "Every time you weigh an apple at self-checkout, load cells and cameras run an audit.",
+        "angle": "Covers dual-point tare scales, overhead computer-vision produce scanners, and the economics of self-checkout lanes that save retailers $70,000 per lane annually while causing an estimated $4 billion in inventory shrink."
+      },
+      "day": "2026-12-20-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "What Really Happens in the 2 Seconds You Tap to Pay (And Who Takes the 3%)",
+        "hook": "Every tap of a credit card triggers a 7-step global relay race across five financial institutions in under two seconds.",
+        "angle": "Chapters begin with the physical NFC coil and encrypted token exchange between your card and terminal, trace the packet across payment gateways, merchant acquirers, Visa/Mastercard networks, and issuing banks for real-time fraud scoring, and conclude with the complete financial settlement showing who keeps each cent of the standard 2.9% + $0.30 merchant fee."
+      },
+      "day": "2026-12-20-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
