@@ -87,7 +87,75 @@
         "hook": "You tap your card and the gate opens instantly. How does your bank approve it in half a second?",
         "angle": "Break down the NFC radio wave transmission to the terminal and the interchange fees that quietly route 2% of every tap to middlemen."
       },
-      "day": "2026-12-19-s2"
+      "day": "2026-12-19-s2",
+      "script": {
+        "title": "What Actually Happens During A 0.5-Second Card Tap",
+        "description": "When you tap your contactless card, a microchip powers up without a battery and verifies your purchase in milliseconds. Behind that instant beep sits a complex financial network charging merchants roughly two percent per transaction. Here is how contactless payments really work and who gets paid.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#technology",
+          "#money",
+          "#howitworks",
+          "#business"
+        ],
+        "lines": [
+          "You tap your card, and it approves instantly.",
+          "The terminal’s radio waves actually power your card's microchip without a battery.",
+          "That chip generates a one-time cryptographic code so your real number is never sent.",
+          "This token zips across fiber networks to your bank and back in under 500 milliseconds.",
+          "But that half-second tap quietly costs the store about two percent.",
+          "That interchange fee splits between the card networks, payment processors, and issuing banks.",
+          "In the US, these swipe fees generate roughly one hundred billion dollars every year.",
+          "Follow to see the hidden money behind everyday tech."
+        ],
+        "search_terms": [
+          "contactless payment terminal",
+          "credit card microchip",
+          "cash register payment"
+        ],
+        "steps": [
+          "Terminal powers card",
+          "Token is generated",
+          "Bank verifies funds"
+        ],
+        "price": {
+          "label": "Average merchant tap fee about",
+          "value": 2.0,
+          "prefix": "",
+          "suffix": "%"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-19-s2/short.mp4",
+        "title": "What Actually Happens During A 0.5-Second Card Tap",
+        "description": "When you tap your contactless card, a microchip powers up without a battery and verifies your purchase in milliseconds. Behind that instant beep sits a complex financial network charging merchants roughly two percent per transaction. Here is how contactless payments really work and who gets paid.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#technology",
+          "#money",
+          "#howitworks",
+          "#business"
+        ],
+        "script": [
+          "You tap your card, and it approves instantly.",
+          "The terminal’s radio waves actually power your card's microchip without a battery.",
+          "That chip generates a one-time cryptographic code so your real number is never sent.",
+          "This token zips across fiber networks to your bank and back in under 500 milliseconds.",
+          "But that half-second tap quietly costs the store about two percent.",
+          "That interchange fee splits between the card networks, payment processors, and issuing banks.",
+          "In the US, these swipe fees generate roughly one hundred billion dollars every year.",
+          "Follow to see the hidden money behind everyday tech."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "jI049-FHpHg",
+          "url": "https://youtube.com/shorts/jI049-FHpHg"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
