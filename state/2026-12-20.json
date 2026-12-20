@@ -7,7 +7,75 @@
         "hook": "Ever wonder how gas pumps know when to click off, and how little profit stations make?",
         "angle": "Explains the mechanical Venturi tube inside the nozzle that shuts off fuel flow when liquid covers the sensing hole, followed by a unit-economics breakdown showing station owners net only 5 to 7 cents per gallon after wholesale and card fees."
       },
-      "day": "2026-12-20-s1"
+      "day": "2026-12-20-s1",
+      "script": {
+        "title": "How Gas Pumps Actually Stop (And Their $0.07 Profit)",
+        "description": "Discover the purely mechanical trick that prevents gas pumps from overflowing without any electronics. Plus, see why gas stations make almost nothing on fuel itself.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#economics",
+          "#money"
+        ],
+        "lines": [
+          "Gas pumps shut off using zero electronics.",
+          "Inside the nozzle tip is a tiny sensing tube called a Venturi.",
+          "As gas flows, it pulls air through this tube to keep internal pressure balanced.",
+          "The second rising fuel covers that hole, a vacuum forms and snaps the valve shut.",
+          "Yet station owners barely make anything on that fuel.",
+          "After wholesale costs, taxes, and card fees, they net roughly seven cents a gallon.",
+          "Most of their actual profit comes from snacks inside.",
+          "Follow for more behind-the-scenes economics."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "fueling car nozzle",
+          "convenience store interior"
+        ],
+        "steps": [
+          "Air enters Venturi tube",
+          "Fuel blocks air hole",
+          "Vacuum snaps valve shut"
+        ],
+        "price": {
+          "label": "Net profit per gallon about",
+          "value": 0.07,
+          "prefix": "$",
+          "suffix": "/gal"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-20-s1/short.mp4",
+        "title": "How Gas Pumps Actually Stop (And Their $0.07 Profit)",
+        "description": "Discover the purely mechanical trick that prevents gas pumps from overflowing without any electronics. Plus, see why gas stations make almost nothing on fuel itself.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#economics",
+          "#money"
+        ],
+        "script": [
+          "Gas pumps shut off using zero electronics.",
+          "Inside the nozzle tip is a tiny sensing tube called a Venturi.",
+          "As gas flows, it pulls air through this tube to keep internal pressure balanced.",
+          "The second rising fuel covers that hole, a vacuum forms and snaps the valve shut.",
+          "Yet station owners barely make anything on that fuel.",
+          "After wholesale costs, taxes, and card fees, they net roughly seven cents a gallon.",
+          "Most of their actual profit comes from snacks inside.",
+          "Follow for more behind-the-scenes economics."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "862TQw0SEag",
+          "url": "https://youtube.com/shorts/862TQw0SEag"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
