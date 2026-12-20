@@ -44,5 +44,106 @@
   },
   "errors": [
     "short: Telegram sendMessage failed: Unauthorized"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 11114,
+      "video_count": 85,
+      "videos": [
+        {
+          "id": "H44Y69VWKxM",
+          "title": "Why Hotel Minibar Water Costs $6 #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T10:58:15Z"
+        },
+        {
+          "id": "GrVfn1tA5JQ",
+          "title": "Where Your $2 Powerball Ticket Actually Goes #shorts",
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T05:52:04Z"
+        },
+        {
+          "id": "tW3jcZ5n4Uw",
+          "title": "How Toll Roads Turn a $2 Fee Into $25 #shorts",
+          "views": 36,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-19T20:10:31Z"
+        },
+        {
+          "id": "jI049-FHpHg",
+          "title": "What Actually Happens During A 0.5-Second Card Tap #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-19T18:12:15Z"
+        },
+        {
+          "id": "GTKesEDTeb0",
+          "title": "How ATMs Dispense Cash and Who Keeps the $3 Fee #shorts",
+          "views": 49,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-19T15:44:04Z"
+        },
+        {
+          "id": "GIX1MxPHk9Q",
+          "title": "How a $550 Shared Scooter Makes Money $1 at a Time #shorts",
+          "views": 3,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-19T10:46:18Z"
+        },
+        {
+          "id": "pG11TwOf8lk",
+          "title": "Inside Gas Pumps: Extreme Precision, $0.05 Profit #shorts",
+          "views": 32,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-18T21:04:45Z"
+        },
+        {
+          "id": "ubhSKXUWwrs",
+          "title": "How E-ZPass Scans at 65 MPH (and Takes a Cut) #shorts",
+          "views": 610,
+          "likes": 2,
+          "comments": 0,
+          "published": "2026-12-18T18:44:15Z"
+        },
+        {
+          "id": "KOOnh-cw_Ag",
+          "title": "Inside an ATM Dispenser (And Who Keeps the $3 Fee) #shorts",
+          "views": 26,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-18T16:46:18Z"
+        },
+        {
+          "id": "gyHxGI_HaHs",
+          "title": "Why One Pinball Machine Costs $7,000 (And Who Profits) #shorts",
+          "views": 7,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-18T15:52:17Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "ubhSKXUWwrs",
+      "title": "How E-ZPass Scans at 65 MPH (and Takes a Cut) #shorts",
+      "views": 610,
+      "likes": 2,
+      "comments": 0,
+      "published": "2026-12-18T18:44:15Z"
+    }
+  }
 }
