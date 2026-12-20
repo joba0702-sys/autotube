@@ -83,7 +83,73 @@
         "hook": "This tiny optical sensor inside an ATM guarantees you never get two bills stuck together.",
         "angle": "Examines the mechanical picker wheels and optical thickness detectors that measure bills down to fractions of a millimeter, then reveals how a typical $3.50 surcharge gets sliced between the independent ATM operator, processor, and host business."
       },
-      "day": "2026-12-20-s2"
+      "day": "2026-12-20-s2",
+      "script": {
+        "title": "How ATMs Never Dispense Two Bills (and Who Takes the Fee)",
+        "description": "ATMs use precision optical sensors to measure bill thickness and prevent double dispensing. Here is how that mechanical magic works and who actually splits your $3.50 withdrawal fee.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#atm",
+          "#money",
+          "#business"
+        ],
+        "lines": [
+          "This tiny optical sensor stops ATMs from overpaying you.",
+          "Inside, rubber picker wheels pull one bill at a time from the cassette.",
+          "It passes under an optical sensor measuring paper thickness down to a hundredth of a millimeter.",
+          "If two bills stick together, the machine diverts them into a hidden reject bin.",
+          "An independent ATM unit costs roughly $2,500 to buy.",
+          "That $3.50 surcharge gets split: the store owner usually pockets about $2.00, the ATM operator gets roughly $1.25, and the payment network takes around 25 cents.",
+          "Follow to learn how the machines around you actually work."
+        ],
+        "search_terms": [
+          "atm cash dispenser inside",
+          "counting money machine",
+          "person withdrawing cash atm"
+        ],
+        "steps": [
+          "Picker grabs single bill",
+          "Sensor measures bill thickne",
+          "Double bills get diverted"
+        ],
+        "price": {
+          "label": "Standalone ATM costs about",
+          "value": 2500.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-20-s2/short.mp4",
+        "title": "How ATMs Never Dispense Two Bills (and Who Takes the Fee)",
+        "description": "ATMs use precision optical sensors to measure bill thickness and prevent double dispensing. Here is how that mechanical magic works and who actually splits your $3.50 withdrawal fee.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#atm",
+          "#money",
+          "#business"
+        ],
+        "script": [
+          "This tiny optical sensor stops ATMs from overpaying you.",
+          "Inside, rubber picker wheels pull one bill at a time from the cassette.",
+          "It passes under an optical sensor measuring paper thickness down to a hundredth of a millimeter.",
+          "If two bills stick together, the machine diverts them into a hidden reject bin.",
+          "An independent ATM unit costs roughly $2,500 to buy.",
+          "That $3.50 surcharge gets split: the store owner usually pockets about $2.00, the ATM operator gets roughly $1.25, and the payment network takes around 25 cents.",
+          "Follow to learn how the machines around you actually work."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "10hH_AjC51s",
+          "url": "https://youtube.com/shorts/10hH_AjC51s"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
