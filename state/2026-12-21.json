@@ -1,6 +1,49 @@
 {
   "day": "2026-12-21",
   "errors": [
-    "report: Telegram sendMessage failed: Unauthorized"
-  ]
+    "report: Telegram sendMessage failed: Unauthorized",
+    "short: Telegram sendMessage failed: Unauthorized"
+  ],
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Measure Fuel (And Make Just $0.05 a Gallon)",
+        "hook": "Every time you pump a gallon of gas, the gas station owner makes less than a nickel.",
+        "angle": "Explains the mechanical piston pulsers measuring gas down to the milliliter alongside the slim $0.03 to $0.07 retail profit margin per gallon."
+      },
+      "day": "2026-12-21-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Dry Cleaners Clean Clothes (And Why Shirts Cost $7 to Wash)",
+        "hook": "There is zero water inside a dry cleaning machine, yet a single shirt costs seven dollars.",
+        "angle": "Breaks down the closed-loop chemical solvent cycle and the steep hazardous-waste and equipment amortizations that price everyday garments."
+      },
+      "day": "2026-12-21-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Self-Serve Car Washes Work (And Why They Yield 43% Margins)",
+        "hook": "That four-minute high-pressure wash costs you four dollars, but water and soap cost the owner twenty cents.",
+        "angle": "Details how injector manifolds and high-pressure electric pumps function with minimal labor, creating one of the highest margin commercial setups."
+      },
+      "day": "2026-12-21-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Ice Vending Machines Work (And Generate $3,000/Month)",
+        "hook": "Unmanned ice kiosks turn twenty-five cents of tap water into three-dollar bagged ice completely on autopilot.",
+        "angle": "Shows the internal reverse osmosis and automated auger-bagging mechanism that allows a standalone metal box to produce pure passive cash flow."
+      },
+      "day": "2026-12-21-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How Credit Card Swipes Actually Work (And How Banks Split the $100B Interchange)",
+        "hook": "When your card beeps, an encrypted signal bounces across three institutions in 1.4 seconds—leaving 2.5% of your purchase sliced among players you never see.",
+        "angle": "Covers the end-to-end mechanical and digital lifecycle of a payment transaction. Chapters explore the NFC terminal hardware handshake, the packet route through card networks (Visa/Mastercard) and issuing banks, the exact fee waterfall (interchange, assessment, and processor markup), and the fraud risk reserves that power modern cashless retail."
+      },
+      "day": "2026-12-21-long"
+    }
+  }
 }
