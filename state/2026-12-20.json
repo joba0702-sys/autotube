@@ -157,7 +157,75 @@
         "hook": "That high-pressure spray uses water recycling tech that costs the owner under two bucks.",
         "angle": "Breaks down ultrasonic vehicle profiling arrays and reclaim pit filtration systems, revealing how a $12 premium wash cycle costs the owner roughly $1.40 in electricity, water, and bulk chemical concentrates."
       },
-      "day": "2026-12-20-s3"
+      "day": "2026-12-20-s3",
+      "script": {
+        "title": "The $1.40 Secret Behind Touchless Car Washes",
+        "description": "Ever wonder how touchless car washes clean your vehicle without brushes? Here is how ultrasonic sensors and water reclamation keep the owner's operating cost around $1.40 per wash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#engineering",
+          "#carwash",
+          "#money"
+        ],
+        "lines": [
+          "That twelve-dollar touchless wash costs the owner roughly $1.40.",
+          "First, ultrasonic sensors map your vehicle's exact contours in seconds.",
+          "Robotic spray arches then blast high-alkaline detergents within inches of your paint without touching it.",
+          "Below the grate, a multi-stage reclaim pit filters dirt and oil so up to eighty percent of the wash water gets recycled.",
+          "Diluted bulk chemicals cost roughly forty cents per wash.",
+          "Fresh rinse water and industrial dryer electricity add about a dollar.",
+          "That leaves the operator roughly ten dollars of gross margin on every cycle.",
+          "Follow to see the real margins behind everyday businesses."
+        ],
+        "search_terms": [
+          "touchless car wash",
+          "high pressure water jet car",
+          "industrial water filtration"
+        ],
+        "steps": [
+          "Ultrasonic sensors map car",
+          "High-pressure chemical spray",
+          "Reclaim pit filters water"
+        ],
+        "price": {
+          "label": "Cost to run one cycle",
+          "value": 1.4,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-20-s3/short.mp4",
+        "title": "The $1.40 Secret Behind Touchless Car Washes",
+        "description": "Ever wonder how touchless car washes clean your vehicle without brushes? Here is how ultrasonic sensors and water reclamation keep the owner's operating cost around $1.40 per wash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#engineering",
+          "#carwash",
+          "#money"
+        ],
+        "script": [
+          "That twelve-dollar touchless wash costs the owner roughly $1.40.",
+          "First, ultrasonic sensors map your vehicle's exact contours in seconds.",
+          "Robotic spray arches then blast high-alkaline detergents within inches of your paint without touching it.",
+          "Below the grate, a multi-stage reclaim pit filters dirt and oil so up to eighty percent of the wash water gets recycled.",
+          "Diluted bulk chemicals cost roughly forty cents per wash.",
+          "Fresh rinse water and industrial dryer electricity add about a dollar.",
+          "That leaves the operator roughly ten dollars of gross margin on every cycle.",
+          "Follow to see the real margins behind everyday businesses."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "bHipb5W5NSM",
+          "url": "https://youtube.com/shorts/bHipb5W5NSM"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
