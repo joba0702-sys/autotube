@@ -7,7 +7,75 @@
         "hook": "That fifteen-dollar premium car wash? It actually costs the owner less than two dollars to run.",
         "angle": "Explains how ultrasonic scanning arches, chemical injection pumps, and water reclaim tanks work together. Then breaks down the utility, soap, and mechanical maintenance costs per wash cycle."
       },
-      "day": "2026-12-22-s1"
+      "day": "2026-12-22-s1",
+      "script": {
+        "title": "What That $15 Touchless Car Wash Really Costs",
+        "description": "Touchless car washes look expensive to operate, but the cost per cycle is surprisingly low. Here is how robotic spray arches and water reclaim systems work together behind the scenes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#carwash",
+          "#business",
+          "#howitworks",
+          "#money"
+        ],
+        "lines": [
+          "That fifteen-dollar car wash costs under two dollars to run.",
+          "First, ultrasonic sensors scan your car's exact shape.",
+          "Robotic arms then blast heated chemicals, followed by water pressurized to over one thousand PSI.",
+          "Surprisingly, underground reclaim tanks filter and recycle up to eighty percent of that water for undercar rinses.",
+          "The specialized soap and wax cost the owner roughly forty-five cents.",
+          "Electricity, water, and mechanical wear add about a dollar and forty cents.",
+          "That brings the total operating cost to roughly one-eighty-five per wash.",
+          "Follow to see the real cost behind everyday businesses."
+        ],
+        "search_terms": [
+          "touchless car wash",
+          "robotic car wash spray",
+          "car wash soap foam"
+        ],
+        "steps": [
+          "Ultrasonic sensors scan car",
+          "High-pressure chemical appli",
+          "Underground water reclamatio"
+        ],
+        "price": {
+          "label": "Operating cost per wash",
+          "value": 1.85,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-22-s1/short.mp4",
+        "title": "What That $15 Touchless Car Wash Really Costs",
+        "description": "Touchless car washes look expensive to operate, but the cost per cycle is surprisingly low. Here is how robotic spray arches and water reclaim systems work together behind the scenes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#carwash",
+          "#business",
+          "#howitworks",
+          "#money"
+        ],
+        "script": [
+          "That fifteen-dollar car wash costs under two dollars to run.",
+          "First, ultrasonic sensors scan your car's exact shape.",
+          "Robotic arms then blast heated chemicals, followed by water pressurized to over one thousand PSI.",
+          "Surprisingly, underground reclaim tanks filter and recycle up to eighty percent of that water for undercar rinses.",
+          "The specialized soap and wax cost the owner roughly forty-five cents.",
+          "Electricity, water, and mechanical wear add about a dollar and forty cents.",
+          "That brings the total operating cost to roughly one-eighty-five per wash.",
+          "Follow to see the real cost behind everyday businesses."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "7yhawir7lic",
+          "url": "https://youtube.com/shorts/7yhawir7lic"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
