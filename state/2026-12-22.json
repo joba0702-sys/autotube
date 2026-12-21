@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-22",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Touchless Car Washes Work (And Cost Just $1.85 to Run)",
+        "hook": "That fifteen-dollar premium car wash? It actually costs the owner less than two dollars to run.",
+        "angle": "Explains how ultrasonic scanning arches, chemical injection pumps, and water reclaim tanks work together. Then breaks down the utility, soap, and mechanical maintenance costs per wash cycle."
+      },
+      "day": "2026-12-22-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Laundromat Dryers Work (And Burn 32¢ in Gas Per Run)",
+        "hook": "Ever wonder why drying clothes costs two-fifty when the burner uses pennies of natural gas?",
+        "angle": "Details the axial airflow system, centrifugal blower, and computer ignition that power commercial tumble dryers. Follows up with a cost audit comparing gas and electricity usage against operator lease overhead."
+      },
+      "day": "2026-12-22-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Gas Pumps Actually Work (And Make Just 5¢ a Gallon)",
+        "hook": "Gas stations barely profit on fuel—the pump makes roughly five cents per gallon dispensed.",
+        "angle": "Breaks down the mechanical operation of underground submersible turbine pumps, proportional blending valves, and automatic shut-off venturi nozzles. Contrasts raw wholesale rack pricing with retail margins to explain why the real money is inside the store."
+      },
+      "day": "2026-12-22-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Arcade Claw Machines Work (And Pay Out Every 18 Tries)",
+        "hook": "Claw machines aren't purely skill—their solenoids are programmed to drop prizes until reaching a preset profit target.",
+        "angle": "Deconstructs the voltage-regulated solenoid coil inside the claw that varies grip strength based on software algorithms. Unpacks the operator payout settings and the exact cost of $0.40 plush toys versus $1.00 credit pricing."
+      },
+      "day": "2026-12-22-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The 3-Second Journey of a Credit Card Swipe (And Who Takes the 2.9%)",
+        "hook": "When you tap your card for a four-dollar coffee, a global financial network moves data across thousands of miles to split your money before your receipt even prints.",
+        "angle": "Chapter one dissects the physical hardware: NFC radio frequencies, EMV microchip cryptography, and POS terminal communication. Chapter two tracks the transaction route through payment gateways, acquiring banks, card networks (Visa/Mastercard), and issuing banks. Chapter three reveals the math behind the 2.9% interchange fee, documenting exactly how much each player keeps on every single swipe."
+      },
+      "day": "2026-12-22-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
