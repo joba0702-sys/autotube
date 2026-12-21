@@ -45,5 +45,106 @@
       },
       "day": "2026-12-21-long"
     }
+  },
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 11216,
+      "video_count": 88,
+      "videos": [
+        {
+          "id": "bHipb5W5NSM",
+          "title": "The $1.40 Secret Behind Touchless Car Washes #shorts",
+          "views": 79,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T20:32:36Z"
+        },
+        {
+          "id": "10hH_AjC51s",
+          "title": "How ATMs Never Dispense Two Bills (and Who Takes the Fee) #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T18:13:54Z"
+        },
+        {
+          "id": "862TQw0SEag",
+          "title": "How Gas Pumps Actually Stop (And Their $0.07 Profit) #shorts",
+          "views": 31,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T15:58:59Z"
+        },
+        {
+          "id": "H44Y69VWKxM",
+          "title": "Why Hotel Minibar Water Costs $6 #shorts",
+          "views": 12,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T10:58:15Z"
+        },
+        {
+          "id": "GrVfn1tA5JQ",
+          "title": "Where Your $2 Powerball Ticket Actually Goes #shorts",
+          "views": 3,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T05:52:04Z"
+        },
+        {
+          "id": "tW3jcZ5n4Uw",
+          "title": "How Toll Roads Turn a $2 Fee Into $25 #shorts",
+          "views": 37,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-19T20:10:31Z"
+        },
+        {
+          "id": "jI049-FHpHg",
+          "title": "What Actually Happens During A 0.5-Second Card Tap #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-19T18:12:15Z"
+        },
+        {
+          "id": "GTKesEDTeb0",
+          "title": "How ATMs Dispense Cash and Who Keeps the $3 Fee #shorts",
+          "views": 50,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-19T15:44:04Z"
+        },
+        {
+          "id": "GIX1MxPHk9Q",
+          "title": "How a $550 Shared Scooter Makes Money $1 at a Time #shorts",
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-19T10:46:18Z"
+        },
+        {
+          "id": "pG11TwOf8lk",
+          "title": "Inside Gas Pumps: Extreme Precision, $0.05 Profit #shorts",
+          "views": 32,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-18T21:04:45Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "bHipb5W5NSM",
+      "title": "The $1.40 Secret Behind Touchless Car Washes #shorts",
+      "views": 79,
+      "likes": 0,
+      "comments": 0,
+      "published": "2026-12-20T20:32:36Z"
+    }
   }
 }
