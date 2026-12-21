@@ -11,7 +11,75 @@
         "hook": "Every time you pump a gallon of gas, the gas station owner makes less than a nickel.",
         "angle": "Explains the mechanical piston pulsers measuring gas down to the milliliter alongside the slim $0.03 to $0.07 retail profit margin per gallon."
       },
-      "day": "2026-12-21-s1"
+      "day": "2026-12-21-s1",
+      "script": {
+        "title": "How Gas Pumps Count Every Drop for Almost Zero Profit",
+        "description": "Ever wonder how gas pumps measure fuel with pinpoint accuracy while gas station owners barely make a profit? Behind the nozzle sits an intricate piston meter that tracks fuel milliliter by milliliter. Here is how the mechanism works and where the money actually goes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#moneyfacts",
+          "#howitworks",
+          "#gasstation"
+        ],
+        "lines": [
+          "Gas stations make less than a nickel per gallon.",
+          "Inside the pump sits an ultra-precise mechanical flow meter.",
+          "Pressurized fuel pushes tiny pistons, spinning a shaft attached to an electronic pulser.",
+          "Every turn creates electrical pulses measuring gas down to the milliliter.",
+          "Installing a single commercial pump costs roughly twenty thousand dollars.",
+          "Yet after refinery costs, delivery, taxes, and card swipe fees, retailers net about five cents.",
+          "That is why high-margin snacks inside drive almost all their profit.",
+          "Follow to see how everyday machines actually make money."
+        ],
+        "search_terms": [
+          "gas pump nozzle refueling",
+          "gas dispenser internal meter",
+          "convenience store cash register"
+        ],
+        "steps": [
+          "Fuel pushes internal pistons",
+          "Pulser converts rotation",
+          "Computer displays gallons"
+        ],
+        "price": {
+          "label": "Net profit per gallon roughly",
+          "value": 0.05,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-21-s1/short.mp4",
+        "title": "How Gas Pumps Count Every Drop for Almost Zero Profit",
+        "description": "Ever wonder how gas pumps measure fuel with pinpoint accuracy while gas station owners barely make a profit? Behind the nozzle sits an intricate piston meter that tracks fuel milliliter by milliliter. Here is how the mechanism works and where the money actually goes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#moneyfacts",
+          "#howitworks",
+          "#gasstation"
+        ],
+        "script": [
+          "Gas stations make less than a nickel per gallon.",
+          "Inside the pump sits an ultra-precise mechanical flow meter.",
+          "Pressurized fuel pushes tiny pistons, spinning a shaft attached to an electronic pulser.",
+          "Every turn creates electrical pulses measuring gas down to the milliliter.",
+          "Installing a single commercial pump costs roughly twenty thousand dollars.",
+          "Yet after refinery costs, delivery, taxes, and card swipe fees, retailers net about five cents.",
+          "That is why high-margin snacks inside drive almost all their profit.",
+          "Follow to see how everyday machines actually make money."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "XmAomXVrw-I",
+          "url": "https://youtube.com/shorts/XmAomXVrw-I"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
