@@ -231,7 +231,73 @@
         "hook": "Claw machines aren't purely skill—their solenoids are programmed to drop prizes until reaching a preset profit target.",
         "angle": "Deconstructs the voltage-regulated solenoid coil inside the claw that varies grip strength based on software algorithms. Unpacks the operator payout settings and the exact cost of $0.40 plush toys versus $1.00 credit pricing."
       },
-      "day": "2026-12-22-s4"
+      "day": "2026-12-22-s4",
+      "script": {
+        "title": "Why Arcade Claw Machines Are Programmed to Drop Prizes",
+        "description": "Claw machines rely on computer-controlled voltage rather than pure player skill. Operators set strict payout algorithms that weaken the solenoid until the machine turns a profit. Here is the hidden engineering and math behind every credit.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#clawmachine",
+          "#arcade",
+          "#howitworks",
+          "#engineering"
+        ],
+        "lines": [
+          "That arcade claw isn't weak by accident.",
+          "Inside the carriage, a solenoid coil uses electricity to control grip strength.",
+          "Operators program the machine with a target profit rate, adjusting the voltage sent to that coil.",
+          "Most attempts get low voltage, so the claw purposely drops the toy halfway up.",
+          "Full grabbing power only triggers once every twelve to twenty plays, averaging about eighteen tries.",
+          "At one dollar per play, the machine rakes in eighteen dollars before surrendering a plush that costs roughly forty cents wholesale.",
+          "Follow to see how the machines around you actually work."
+        ],
+        "search_terms": [
+          "arcade claw machine",
+          "claw machine prize drop",
+          "inside claw machine mechanism"
+        ],
+        "steps": [
+          "Software tracks credits",
+          "Voltage throttles grip",
+          "Full power unlocks"
+        ],
+        "price": {
+          "label": "Wholesale plush cost roughly",
+          "value": 0.4,
+          "prefix": "$",
+          "suffix": "/prize"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-22-s4/short.mp4",
+        "title": "Why Arcade Claw Machines Are Programmed to Drop Prizes",
+        "description": "Claw machines rely on computer-controlled voltage rather than pure player skill. Operators set strict payout algorithms that weaken the solenoid until the machine turns a profit. Here is the hidden engineering and math behind every credit.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#clawmachine",
+          "#arcade",
+          "#howitworks",
+          "#engineering"
+        ],
+        "script": [
+          "That arcade claw isn't weak by accident.",
+          "Inside the carriage, a solenoid coil uses electricity to control grip strength.",
+          "Operators program the machine with a target profit rate, adjusting the voltage sent to that coil.",
+          "Most attempts get low voltage, so the claw purposely drops the toy halfway up.",
+          "Full grabbing power only triggers once every twelve to twenty plays, averaging about eighteen tries.",
+          "At one dollar per play, the machine rakes in eighteen dollars before surrendering a plush that costs roughly forty cents wholesale.",
+          "Follow to see how the machines around you actually work."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "0OLWbJglM4Y",
+          "url": "https://youtube.com/shorts/0OLWbJglM4Y"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
