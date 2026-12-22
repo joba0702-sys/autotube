@@ -155,7 +155,75 @@
         "hook": "Gas stations barely profit on fuel—the pump makes roughly five cents per gallon dispensed.",
         "angle": "Breaks down the mechanical operation of underground submersible turbine pumps, proportional blending valves, and automatic shut-off venturi nozzles. Contrasts raw wholesale rack pricing with retail margins to explain why the real money is inside the store."
       },
-      "day": "2026-12-22-s3"
+      "day": "2026-12-22-s3",
+      "script": {
+        "title": "How Gas Pumps Work (And Why They Make Almost Nothing)",
+        "description": "Gas pumps use ingenious mechanical engineering to fuel your car safely, but the station barely makes a dime on fuel. Here is how the pump operates and why the real money is on the snack shelves inside.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#engineering",
+          "#business"
+        ],
+        "lines": [
+          "Gas stations barely make money on your fuel.",
+          "Underground turbine pumps push gas up rather than sucking it.",
+          "Blending valves mix regular and premium fuel underground to create midgrade.",
+          "The automatic shut-off click is entirely mechanical, triggered by air pressure in a tiny venturi tube.",
+          "After wholesale rack pricing, taxes, and card swipe fees, margins vanish.",
+          "The station owner typically pockets a net profit of roughly five cents per gallon.",
+          "The pumps actually exist just to lure you inside for high-margin snacks.",
+          "Follow to see the hidden money behind everyday things!"
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "underground fuel tank",
+          "convenience store interior"
+        ],
+        "steps": [
+          "Turbines push fuel up",
+          "Venturi mechanically stops f",
+          "In-store items yield profit"
+        ],
+        "price": {
+          "label": "Net profit per gallon roughly",
+          "value": 0.05,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-22-s3/short.mp4",
+        "title": "How Gas Pumps Work (And Why They Make Almost Nothing)",
+        "description": "Gas pumps use ingenious mechanical engineering to fuel your car safely, but the station barely makes a dime on fuel. Here is how the pump operates and why the real money is on the snack shelves inside.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#engineering",
+          "#business"
+        ],
+        "script": [
+          "Gas stations barely make money on your fuel.",
+          "Underground turbine pumps push gas up rather than sucking it.",
+          "Blending valves mix regular and premium fuel underground to create midgrade.",
+          "The automatic shut-off click is entirely mechanical, triggered by air pressure in a tiny venturi tube.",
+          "After wholesale rack pricing, taxes, and card swipe fees, margins vanish.",
+          "The station owner typically pockets a net profit of roughly five cents per gallon.",
+          "The pumps actually exist just to lure you inside for high-margin snacks.",
+          "Follow to see the hidden money behind everyday things!"
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "lJAFZNYTGuE",
+          "url": "https://youtube.com/shorts/lJAFZNYTGuE"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
