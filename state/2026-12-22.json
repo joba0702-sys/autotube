@@ -288,5 +288,106 @@
     "short: Telegram sendMessage failed: Unauthorized",
     "long: No module named 'PIL'",
     "report: Telegram sendMessage failed: Unauthorized"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 11317,
+      "video_count": 91,
+      "videos": [
+        {
+          "id": "SUbGEXnO1Ls",
+          "title": "Why Laundromat Dryers Cost Two-Fifty #shorts",
+          "views": 42,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-22T02:05:52Z"
+        },
+        {
+          "id": "7yhawir7lic",
+          "title": "What That $15 Touchless Car Wash Really Costs #shorts",
+          "views": 7,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-21T23:35:09Z"
+        },
+        {
+          "id": "XmAomXVrw-I",
+          "title": "How Gas Pumps Count Every Drop for Almost Zero Profit #shorts",
+          "views": 11,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-21T20:10:55Z"
+        },
+        {
+          "id": "bHipb5W5NSM",
+          "title": "The $1.40 Secret Behind Touchless Car Washes #shorts",
+          "views": 93,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T20:32:36Z"
+        },
+        {
+          "id": "10hH_AjC51s",
+          "title": "How ATMs Never Dispense Two Bills (and Who Takes the Fee) #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T18:13:54Z"
+        },
+        {
+          "id": "862TQw0SEag",
+          "title": "How Gas Pumps Actually Stop (And Their $0.07 Profit) #shorts",
+          "views": 33,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T15:58:59Z"
+        },
+        {
+          "id": "H44Y69VWKxM",
+          "title": "Why Hotel Minibar Water Costs $6 #shorts",
+          "views": 13,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T10:58:15Z"
+        },
+        {
+          "id": "GrVfn1tA5JQ",
+          "title": "Where Your $2 Powerball Ticket Actually Goes #shorts",
+          "views": 3,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T05:52:04Z"
+        },
+        {
+          "id": "tW3jcZ5n4Uw",
+          "title": "How Toll Roads Turn a $2 Fee Into $25 #shorts",
+          "views": 37,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-19T20:10:31Z"
+        },
+        {
+          "id": "jI049-FHpHg",
+          "title": "What Actually Happens During A 0.5-Second Card Tap #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-19T18:12:15Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "bHipb5W5NSM",
+      "title": "The $1.40 Secret Behind Touchless Car Washes #shorts",
+      "views": 93,
+      "likes": 0,
+      "comments": 0,
+      "published": "2026-12-20T20:32:36Z"
+    }
+  }
 }
