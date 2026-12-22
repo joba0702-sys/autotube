@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-23",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Touchless Car Washes Work (And Make $4.38 Profit Per Wash)",
+        "hook": "Ever wonder how a touchless wash cleans your car in three minutes—and what it actually costs to run?",
+        "angle": "Breaks down ultrasonic vehicle profiling, high-pressure oscillating water jets, and recycled water filtration. Shows the cost breakdown of a $12 wash ticket against water, chemicals, power, and final operator margins."
+      },
+      "day": "2026-12-23-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Gas Pumps Blend Octane (And Why Stations Keep Just $0.05/Gal)",
+        "hook": "Gas stations don't store mid-grade fuel—the pump blends it live, and the owner barely keeps a nickel per gallon.",
+        "angle": "Explains how proportional blend valves pull simultaneously from underground 87 and 93 octane tanks to make 89 on demand. Details how a $3.50 gallon breaks down across crude oil, refinery, taxes, and the station owner's razor-thin cut."
+      },
+      "day": "2026-12-23-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How E-ZPass Scans at 65 MPH (And Why $1.20 Never Hits the Road)",
+        "hook": "How does a plastic box on your windshield talk to overhead scanners at highway speeds without a battery?",
+        "angle": "Reveals the physics of passive 915 MHz RFID backscatter technology reading transponders at full speed. Maps out where toll money actually disappears, including collection vendor processing cuts, credit fees, and bond debt servicing."
+      },
+      "day": "2026-12-23-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How ATMs Count Single Bills (And Who Splits Your $4.77 Surcharge)",
+        "hook": "Inside every ATM is a friction roller spinning at 1,200 RPM—and a multi-party split of your four-dollar fee.",
+        "angle": "Demonstrates mechanical double-detect optical sensors that measure note thickness to prevent dispensing two stuck bills. Traces who splits the out-of-network surcharge between the merchant host, ATM deployer, network, and bank."
+      },
+      "day": "2026-12-23-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a Credit Card Payment Travels the World in 2 Seconds (And Takes 2.8% Every Time)",
+        "hook": "When you tap your card for a five-dollar coffee, seven companies talk across continents before the register even beeps.",
+        "angle": "Chapters break down the physical NFC induction handshake between card chip and terminal, followed by the sub-second packet journey across closed networks like VisaNet and Mastercard Banknet. Next, it examines real-time fraud scoring algorithms and bank settlement ledgers operating behind the scenes. Finally, it itemizes the penny-by-penny breakdown of merchant discount rates to show exactly how banks, card networks, and payment gateways slice up that 2.8% plus 10-cent swipe fee."
+      },
+      "day": "2026-12-23-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
