@@ -83,7 +83,71 @@
         "hook": "Ever wonder why drying clothes costs two-fifty when the burner uses pennies of natural gas?",
         "angle": "Details the axial airflow system, centrifugal blower, and computer ignition that power commercial tumble dryers. Follows up with a cost audit comparing gas and electricity usage against operator lease overhead."
       },
-      "day": "2026-12-22-s2"
+      "day": "2026-12-22-s2",
+      "script": {
+        "title": "Why Laundromat Dryers Cost Two-Fifty",
+        "description": "Ever wonder where your laundry money actually goes? We break down the gas burners and overhead inside a commercial dryer.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#laundromat",
+          "#howitworks",
+          "#money",
+          "#business"
+        ],
+        "lines": [
+          "Ever wonder why drying clothes costs two-fifty?",
+          "A centrifugal blower pulls outside air through a steel drum.",
+          "Electronic igniters fire up a natural gas burner underneath.",
+          "That gas actually costs about thirty-two cents per run.",
+          "The rest covers machine leases, utilities, and store rent.",
+          "Drop a comment with what we should break down next."
+        ],
+        "search_terms": [
+          "laundromat commercial dryer interior",
+          "gas burner flame close up",
+          "industrial laundry machine tumbling"
+        ],
+        "steps": [
+          "Air is pulled",
+          "Gas is ignited",
+          "Clothes are tumbled"
+        ],
+        "price": {
+          "label": "One gas cycle costs about",
+          "value": 0.32,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-22-s2/short.mp4",
+        "title": "Why Laundromat Dryers Cost Two-Fifty",
+        "description": "Ever wonder where your laundry money actually goes? We break down the gas burners and overhead inside a commercial dryer.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#laundromat",
+          "#howitworks",
+          "#money",
+          "#business"
+        ],
+        "script": [
+          "Ever wonder why drying clothes costs two-fifty?",
+          "A centrifugal blower pulls outside air through a steel drum.",
+          "Electronic igniters fire up a natural gas burner underneath.",
+          "That gas actually costs about thirty-two cents per run.",
+          "The rest covers machine leases, utilities, and store rent.",
+          "Drop a comment with what we should break down next."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "SUbGEXnO1Ls",
+          "url": "https://youtube.com/shorts/SUbGEXnO1Ls"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
