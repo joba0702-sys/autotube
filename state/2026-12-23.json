@@ -7,7 +7,75 @@
         "hook": "Ever wonder how a touchless wash cleans your car in three minutes—and what it actually costs to run?",
         "angle": "Breaks down ultrasonic vehicle profiling, high-pressure oscillating water jets, and recycled water filtration. Shows the cost breakdown of a $12 wash ticket against water, chemicals, power, and final operator margins."
       },
-      "day": "2026-12-23-s1"
+      "day": "2026-12-23-s1",
+      "script": {
+        "title": "How Touchless Car Washes Work (And What They Make)",
+        "description": "Discover the technology behind touchless car washes and the economics of running one. From ultrasonic profiling to recycled water, here is the breakdown of a typical $12 wash ticket.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#carwash",
+          "#businessbreakdown",
+          "#howitworks",
+          "#profitmargins",
+          "#shorts"
+        ],
+        "lines": [
+          "How do touchless car washes clean without touching?",
+          "First, ultrasonic sensors map your car's exact shape.",
+          "Robotic arches spray hot alkaline detergents, followed by water pressurized to roughly twelve hundred PSI.",
+          "Surprising fact: up to eighty percent of that water is filtered underground and reused.",
+          "A standard wash ticket costs about twelve dollars.",
+          "Electricity, water, and specialized chemicals cost the operator roughly three dollars and sixty cents total.",
+          "After maintenance and lease fees, the owner pockets about four dollars and thirty-eight cents per car.",
+          "Follow along to see the real cost of everyday things!"
+        ],
+        "search_terms": [
+          "touchless car wash machine",
+          "high pressure water jets",
+          "car wash control panel"
+        ],
+        "steps": [
+          "Sensors map car profile",
+          "High pressure chemical blast",
+          "Underground water reclamatio"
+        ],
+        "price": {
+          "label": "Average profit per car wash",
+          "value": 4.38,
+          "prefix": "$",
+          "suffix": "/wash"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-23-s1/short.mp4",
+        "title": "How Touchless Car Washes Work (And What They Make)",
+        "description": "Discover the technology behind touchless car washes and the economics of running one. From ultrasonic profiling to recycled water, here is the breakdown of a typical $12 wash ticket.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#carwash",
+          "#businessbreakdown",
+          "#howitworks",
+          "#profitmargins",
+          "#shorts"
+        ],
+        "script": [
+          "How do touchless car washes clean without touching?",
+          "First, ultrasonic sensors map your car's exact shape.",
+          "Robotic arches spray hot alkaline detergents, followed by water pressurized to roughly twelve hundred PSI.",
+          "Surprising fact: up to eighty percent of that water is filtered underground and reused.",
+          "A standard wash ticket costs about twelve dollars.",
+          "Electricity, water, and specialized chemicals cost the operator roughly three dollars and sixty cents total.",
+          "After maintenance and lease fees, the owner pockets about four dollars and thirty-eight cents per car.",
+          "Follow along to see the real cost of everyday things!"
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "rkq-CV3QEUs",
+          "url": "https://youtube.com/shorts/rkq-CV3QEUs"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
