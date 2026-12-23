@@ -159,7 +159,75 @@
         "hook": "How does a plastic box on your windshield talk to overhead scanners at highway speeds without a battery?",
         "angle": "Reveals the physics of passive 915 MHz RFID backscatter technology reading transponders at full speed. Maps out where toll money actually disappears, including collection vendor processing cuts, credit fees, and bond debt servicing."
       },
-      "day": "2026-12-23-s3"
+      "day": "2026-12-23-s3",
+      "script": {
+        "title": "How E-ZPass Scans at 65 MPH and Where Tolls Go",
+        "description": "Discover how 915 MHz radio waves read toll transponders at 65 miles per hour without slowing down traffic. We break down the physics of RFID backscatter and reveal where your toll dollars actually end up.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#engineering",
+          "#infrastructure",
+          "#money"
+        ],
+        "lines": [
+          "How does a plastic windshield tag scan at highway speed?",
+          "Overhead gantries blast a 915-megahertz radio pulse at your car.",
+          "Your transponder reflects that energy back using radio backscatter, beaming your account ID in milliseconds.",
+          "High-speed sensors log your lane exit before you even tap the brakes.",
+          "But on a five-dollar toll, roughly a dollar never touches highway asphalt.",
+          "Credit card processing eats about fifteen cents, private collection vendors take roughly forty cents, and municipal bond debt consumes the rest.",
+          "Gantries cost up to one million dollars per lane just to install.",
+          "Follow to uncover the hidden money behind everyday tech."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "ezpass windshield transponder",
+          "highway traffic high speed"
+        ],
+        "steps": [
+          "Radio pulse beamed",
+          "Tag backscatters ID",
+          "Sensor logs account"
+        ],
+        "price": {
+          "label": "Toll gantry lane installation",
+          "value": 1000000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-23-s3/short.mp4",
+        "title": "How E-ZPass Scans at 65 MPH and Where Tolls Go",
+        "description": "Discover how 915 MHz radio waves read toll transponders at 65 miles per hour without slowing down traffic. We break down the physics of RFID backscatter and reveal where your toll dollars actually end up.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#engineering",
+          "#infrastructure",
+          "#money"
+        ],
+        "script": [
+          "How does a plastic windshield tag scan at highway speed?",
+          "Overhead gantries blast a 915-megahertz radio pulse at your car.",
+          "Your transponder reflects that energy back using radio backscatter, beaming your account ID in milliseconds.",
+          "High-speed sensors log your lane exit before you even tap the brakes.",
+          "But on a five-dollar toll, roughly a dollar never touches highway asphalt.",
+          "Credit card processing eats about fifteen cents, private collection vendors take roughly forty cents, and municipal bond debt consumes the rest.",
+          "Gantries cost up to one million dollars per lane just to install.",
+          "Follow to uncover the hidden money behind everyday tech."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "R_t1mVEF5zc",
+          "url": "https://youtube.com/shorts/R_t1mVEF5zc"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
