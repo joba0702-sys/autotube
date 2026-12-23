@@ -83,7 +83,75 @@
         "hook": "Gas stations don't store mid-grade fuel—the pump blends it live, and the owner barely keeps a nickel per gallon.",
         "angle": "Explains how proportional blend valves pull simultaneously from underground 87 and 93 octane tanks to make 89 on demand. Details how a $3.50 gallon breaks down across crude oil, refinery, taxes, and the station owner's razor-thin cut."
       },
-      "day": "2026-12-23-s2"
+      "day": "2026-12-23-s2",
+      "script": {
+        "title": "How Gas Pumps Blend Fuel and Why Owners Keep Pennies",
+        "description": "Ever wonder how gas stations dispense three fuel grades using only two underground tanks? Discover how proportional blend valves work on demand and why station owners make surprisingly little on every gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#economics",
+          "#gasstation",
+          "#howthingswork"
+        ],
+        "lines": [
+          "Gas stations never store mid-grade fuel underground.",
+          "Instead, a proportional blend valve inside the pump mixes fuel live.",
+          "To make mid-grade, the pump pulls roughly two-thirds eighty-seven octane and one-third ninety-three.",
+          "Yet on a three-dollar-fifty-cent gallon, the station owner sees almost nothing.",
+          "Crude oil takes about two dollars, refining takes sixty cents, and taxes swallow fifty cents.",
+          "After card processing fees, the station often keeps barely five to seven cents.",
+          "That is why snacks and drinks inside generate almost all their actual profit.",
+          "Follow for the hidden economics behind everyday things."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "underground fuel tank",
+          "gas station convenience store"
+        ],
+        "steps": [
+          "Tanks hold two grades",
+          "Valve blends octane live",
+          "Owner nets pennies"
+        ],
+        "price": {
+          "label": "Station net profit roughly",
+          "value": 0.05,
+          "prefix": "$",
+          "suffix": "/gal"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-23-s2/short.mp4",
+        "title": "How Gas Pumps Blend Fuel and Why Owners Keep Pennies",
+        "description": "Ever wonder how gas stations dispense three fuel grades using only two underground tanks? Discover how proportional blend valves work on demand and why station owners make surprisingly little on every gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#economics",
+          "#gasstation",
+          "#howthingswork"
+        ],
+        "script": [
+          "Gas stations never store mid-grade fuel underground.",
+          "Instead, a proportional blend valve inside the pump mixes fuel live.",
+          "To make mid-grade, the pump pulls roughly two-thirds eighty-seven octane and one-third ninety-three.",
+          "Yet on a three-dollar-fifty-cent gallon, the station owner sees almost nothing.",
+          "Crude oil takes about two dollars, refining takes sixty cents, and taxes swallow fifty cents.",
+          "After card processing fees, the station often keeps barely five to seven cents.",
+          "That is why snacks and drinks inside generate almost all their actual profit.",
+          "Follow for the hidden economics behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "D39QbdeJppY",
+          "url": "https://youtube.com/shorts/D39QbdeJppY"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
