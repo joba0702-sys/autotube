@@ -43,6 +43,7 @@
     }
   },
   "errors": [
-    "short: Telegram sendMessage failed: Unauthorized"
+    "short: Telegram sendMessage failed: Unauthorized",
+    "report: Telegram sendMessage failed: Unauthorized"
   ]
 }
