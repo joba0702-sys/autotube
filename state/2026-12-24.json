@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-24",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Stop Spills (And Make Just $0.05/Gal)",
+        "hook": "Ever wonder how gas pumps know when to click off? It’s pure physics—and stations barely make five cents.",
+        "angle": "Explains the mechanical Venturi tube inside the nozzle that cuts fuel flow using air pressure changes, then details the $3.50 gas price breakdown where retailers take home tiny pennies."
+      },
+      "day": "2026-12-24-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Car Washes Recycle 85% of Water (And Net $4.20/Wash)",
+        "hook": "That $15 car wash doesn't use fresh city water. Here’s the 85% recycled filtration loop driving huge margins.",
+        "angle": "Breaks down the subterranean hydrocyclone settling pits that filter grit and oil so water can be reused, followed by the unit economics showing an 80% gross profit margin per wash."
+      },
+      "day": "2026-12-24-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Toll Gantries Scan at 80 MPH (And Bill $0.12 Fees)",
+        "hook": "How does highway tolling catch your license plate at eighty miles per hour without slowing down? It costs pennies.",
+        "angle": "Reveals how overhead RFID transceivers ping transponders in milliseconds alongside synced optical character recognition cameras, plus the 12-cent-per-car administrative cost behind automated tolling."
+      },
+      "day": "2026-12-24-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Vending Machines Detect Fake Cash (For 600% Markup)",
+        "hook": "When you slide a dollar bill into a vending machine, optical sensors scan it in under one second.",
+        "angle": "Demonstrates the infrared sensors and magnetic heads verifying bill ink conductivity and thickness, followed by the retail breakdown showing a 600% beverage markup to cover location rent."
+      },
+      "day": "2026-12-24-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The 2-Second Journey of a Credit Card Swipe (And Who Takes the 2.9%)",
+        "hook": "Every time you tap your card for a five-dollar coffee, a global financial relay races across four separate institutions in under two seconds—all to slice up a twenty-cent fee.",
+        "angle": "Chapters break down the physical NFC chip handshake and encryption tokenization at the terminal, followed by the secure routing across payment gateways and the card networks (Visa/Mastercard). Finally, the video analyzes the interchange fee hierarchy, showing exactly what percentage the card-issuing bank, payment processor, and card brand pocket before the merchant gets paid."
+      },
+      "day": "2026-12-24-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
