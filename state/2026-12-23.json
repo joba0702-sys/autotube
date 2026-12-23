@@ -113,5 +113,106 @@
   "errors": [
     "short: Telegram sendMessage failed: Unauthorized",
     "report: Telegram sendMessage failed: Unauthorized"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 11423,
+      "video_count": 95,
+      "videos": [
+        {
+          "id": "cjp2BenQyms",
+          "title": "Why a Cruise Drink Package Costs $100 a Day #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-23T10:46:26Z"
+        },
+        {
+          "id": "rkq-CV3QEUs",
+          "title": "How Touchless Car Washes Work (And What They Make) #shorts",
+          "views": 9,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-23T00:20:50Z"
+        },
+        {
+          "id": "0OLWbJglM4Y",
+          "title": "Why Arcade Claw Machines Are Programmed to Drop Prizes #shorts",
+          "views": 5,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-22T20:21:37Z"
+        },
+        {
+          "id": "lJAFZNYTGuE",
+          "title": "How Gas Pumps Work (And Why They Make Almost Nothing) #shorts",
+          "views": 4,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-22T18:05:57Z"
+        },
+        {
+          "id": "SUbGEXnO1Ls",
+          "title": "Why Laundromat Dryers Cost Two-Fifty #shorts",
+          "views": 55,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-22T02:05:52Z"
+        },
+        {
+          "id": "7yhawir7lic",
+          "title": "What That $15 Touchless Car Wash Really Costs #shorts",
+          "views": 9,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-21T23:35:09Z"
+        },
+        {
+          "id": "XmAomXVrw-I",
+          "title": "How Gas Pumps Count Every Drop for Almost Zero Profit #shorts",
+          "views": 13,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-21T20:10:55Z"
+        },
+        {
+          "id": "bHipb5W5NSM",
+          "title": "The $1.40 Secret Behind Touchless Car Washes #shorts",
+          "views": 109,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T20:32:36Z"
+        },
+        {
+          "id": "10hH_AjC51s",
+          "title": "How ATMs Never Dispense Two Bills (and Who Takes the Fee) #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T18:13:54Z"
+        },
+        {
+          "id": "862TQw0SEag",
+          "title": "How Gas Pumps Actually Stop (And Their $0.07 Profit) #shorts",
+          "views": 36,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-20T15:58:59Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "bHipb5W5NSM",
+      "title": "The $1.40 Secret Behind Touchless Car Washes #shorts",
+      "views": 109,
+      "likes": 0,
+      "comments": 0,
+      "published": "2026-12-20T20:32:36Z"
+    }
+  }
 }
