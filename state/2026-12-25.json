@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-25",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Know When to Stop (And Their $0.05 Margin)",
+        "hook": "Gas pumps click off automatically using zero electronics, while the station only makes 5 cents a gallon on your fill-up.",
+        "angle": "Explains the pure mechanical physics of the Venturi tube inside the nozzle that triggers the shutoff valve. Then breaks down the $3.50 gallon price tag to reveal why retailers make almost nothing on fuel."
+      },
+      "day": "2026-12-25-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Ice Vending Machines Turn Tap Water Into $3,000/Month",
+        "hook": "These standalone ice kiosks turn 25 cents worth of city tap water into three-dollar bags completely unsupervised.",
+        "angle": "Details the automated reverse-osmosis filtration, industrial freezing grid, and robotic bagging system inside the kiosk. Breaks down the $45,000 upfront hardware cost, utility bills, and monthly net profit."
+      },
+      "day": "2026-12-25-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How E-ZPass Scans at 70 MPH (And Spends $0.32 Per Toll)",
+        "hook": "You blast past highway toll gantries at 70 miles per hour, but the billing magic happens in 11 milliseconds.",
+        "angle": "Reveals how overhead RFID antennas wake up your windshield transponder and sync with roadbed induction loops. Examines the hidden cost structure of toll processing and maintenance that burns roughly 32 cents per transaction."
+      },
+      "day": "2026-12-25-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Airport Luggage Belts Sort Bags (And The $3,800 Rule)",
+        "hook": "Drop your suitcase at check-in, and a 12-mile underground rollercoaster uses 360-degree laser arrays to route it.",
+        "angle": "Shows how barcode laser arrays and high-speed tilt-tray sorters move bags across terminals in minutes. Details airline operating costs per bag handled versus federal payout liabilities of up to $3,800 for lost luggage."
+      },
+      "day": "2026-12-25-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The 2-Second Journey of a Credit Card Swipe (And The $170B Fee Machine)",
+        "hook": "In the two seconds between tapping your phone and hearing the terminal beep, your payment ping-pongs through five financial giants who split a massive hidden cut.",
+        "angle": "Chapters break down the step-by-step technical journey: the NFC handshake, merchant point-of-sale encryption, payment gateways, card networks (Visa/Mastercard), and issuing bank fraud algorithms. Then, we map the entire financial breakdown of a $100 purchase to show where the 3% swipe fee lands across interchange, network assessments, and merchant processors. Finally, we explore who actually pays this $170 billion annual bill and why cash customers end up subsidizing credit card reward programs."
+      },
+      "day": "2026-12-25-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
