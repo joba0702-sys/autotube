@@ -79,7 +79,73 @@
         "hook": "That $15 car wash doesn't use fresh city water. Here’s the 85% recycled filtration loop driving huge margins.",
         "angle": "Breaks down the subterranean hydrocyclone settling pits that filter grit and oil so water can be reused, followed by the unit economics showing an 80% gross profit margin per wash."
       },
-      "day": "2026-12-24-s2"
+      "day": "2026-12-24-s2",
+      "script": {
+        "title": "How Car Washes Recycle Water and Print Money",
+        "description": "Most commercial car washes recycle up to 85% of their water using underground filtration pits and hydrocyclones. Here is how that closed loop works and the massive profit margins it creates per vehicle.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#business",
+          "#carwash",
+          "#money"
+        ],
+        "lines": [
+          "That fifteen-dollar car wash rarely uses fresh water.",
+          "Dirty runoff drains into subterranean settling tanks, where heavy grit drops to the bottom.",
+          "Next, spinning hydrocyclones and oil skimmers separate grease and microscopic grime.",
+          "Roughly eighty-five percent of the water is recycled right back into the wash nozzles.",
+          "Fresh tap water is saved strictly for the spot-free final rinse.",
+          "This reclaim loop slashes utility expenses to pennies, keeping operating costs around three dollars per car.",
+          "Follow for more breakdowns of the money behind everyday things."
+        ],
+        "search_terms": [
+          "car wash tunnel",
+          "industrial water filtration",
+          "dirty water drain"
+        ],
+        "steps": [
+          "Runoff enters settling pits",
+          "Hydrocyclones filter grime",
+          "Recycled water reinjected"
+        ],
+        "price": {
+          "label": "Operating cost per wash roughly",
+          "value": 3.0,
+          "prefix": "$",
+          "suffix": "/car"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-24-s2/short.mp4",
+        "title": "How Car Washes Recycle Water and Print Money",
+        "description": "Most commercial car washes recycle up to 85% of their water using underground filtration pits and hydrocyclones. Here is how that closed loop works and the massive profit margins it creates per vehicle.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#business",
+          "#carwash",
+          "#money"
+        ],
+        "script": [
+          "That fifteen-dollar car wash rarely uses fresh water.",
+          "Dirty runoff drains into subterranean settling tanks, where heavy grit drops to the bottom.",
+          "Next, spinning hydrocyclones and oil skimmers separate grease and microscopic grime.",
+          "Roughly eighty-five percent of the water is recycled right back into the wash nozzles.",
+          "Fresh tap water is saved strictly for the spot-free final rinse.",
+          "This reclaim loop slashes utility expenses to pennies, keeping operating costs around three dollars per car.",
+          "Follow for more breakdowns of the money behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "XYZLauDpvXc",
+          "url": "https://youtube.com/shorts/XYZLauDpvXc"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
