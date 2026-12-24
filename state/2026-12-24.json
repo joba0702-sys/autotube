@@ -7,7 +7,71 @@
         "hook": "Ever wonder how gas pumps know when to click off? It’s pure physics—and stations barely make five cents.",
         "angle": "Explains the mechanical Venturi tube inside the nozzle that cuts fuel flow using air pressure changes, then details the $3.50 gas price breakdown where retailers take home tiny pennies."
       },
-      "day": "2026-12-24-s1"
+      "day": "2026-12-24-s1",
+      "script": {
+        "title": "How Gas Pumps Click Off (And Why They Barely Make Money)",
+        "description": "Discover the hidden physics that automatically stop gas pump spills, and find out how much stations actually profit per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#gasstation",
+          "#howthingswork",
+          "#physics",
+          "#money"
+        ],
+        "lines": [
+          "Ever wonder how gas pumps magically click off?",
+          "It is not digital sensors, but pure physics hiding in the nozzle.",
+          "A tiny Venturi tube uses rushing air pressure changes to pull a diaphragm.",
+          "When rising fuel blocks that tiny air hole, a mechanical flapper instantly snaps shut.",
+          "Now for the real surprise: stations make roughly five cents profit per gallon.",
+          "Comment what everyday object we should explain next."
+        ],
+        "search_terms": [
+          "gas station pump nozzle",
+          "pumping gasoline into car",
+          "gas station price sign"
+        ],
+        "steps": [
+          "Air flows through nozzle",
+          "Liquid blocks air hole",
+          "Internal flapper snaps shut"
+        ],
+        "price": {
+          "label": "Retailer profit per gallon is",
+          "value": 0.05,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-24-s1/short.mp4",
+        "title": "How Gas Pumps Click Off (And Why They Barely Make Money)",
+        "description": "Discover the hidden physics that automatically stop gas pump spills, and find out how much stations actually profit per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#gasstation",
+          "#howthingswork",
+          "#physics",
+          "#money"
+        ],
+        "script": [
+          "Ever wonder how gas pumps magically click off?",
+          "It is not digital sensors, but pure physics hiding in the nozzle.",
+          "A tiny Venturi tube uses rushing air pressure changes to pull a diaphragm.",
+          "When rising fuel blocks that tiny air hole, a mechanical flapper instantly snaps shut.",
+          "Now for the real surprise: stations make roughly five cents profit per gallon.",
+          "Comment what everyday object we should explain next."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "5adJLGqvHdU",
+          "url": "https://youtube.com/shorts/5adJLGqvHdU"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
