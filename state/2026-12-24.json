@@ -153,7 +153,75 @@
         "hook": "How does highway tolling catch your license plate at eighty miles per hour without slowing down? It costs pennies.",
         "angle": "Reveals how overhead RFID transceivers ping transponders in milliseconds alongside synced optical character recognition cameras, plus the 12-cent-per-car administrative cost behind automated tolling."
       },
-      "day": "2026-12-24-s3"
+      "day": "2026-12-24-s3",
+      "script": {
+        "title": "How Highway Tolls Scan Cars at 80 MPH",
+        "description": "Ever wonder how open road tolling catches your car at full highway speed? Here is the tech behind toll gantries and what each scan really costs agencies.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#highways",
+          "#engineering",
+          "#money"
+        ],
+        "lines": [
+          "How do highway tolls scan you at eighty mph?",
+          "Overhead RFID antennas fire radio pulses directly at your windshield transponder.",
+          "In roughly ten milliseconds, the chip bounces back your unique account ID.",
+          "If you have no pass, road sensors trigger synchronized infrared strobe cameras.",
+          "Optical character recognition reads your license plate, even in heavy rain or pitch darkness.",
+          "Building one highway gantry costs roughly one million dollars upfront.",
+          "But once it's running, processing each car costs agencies only about twelve cents.",
+          "Follow to see the hidden costs behind everyday systems."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "car windshield transponder",
+          "license plate recognition camera"
+        ],
+        "steps": [
+          "RFID pings transponder",
+          "Cameras capture plate",
+          "Software bills account"
+        ],
+        "price": {
+          "label": "Cost to process one toll",
+          "value": 0.12,
+          "prefix": "$",
+          "suffix": "/car"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-24-s3/short.mp4",
+        "title": "How Highway Tolls Scan Cars at 80 MPH",
+        "description": "Ever wonder how open road tolling catches your car at full highway speed? Here is the tech behind toll gantries and what each scan really costs agencies.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#highways",
+          "#engineering",
+          "#money"
+        ],
+        "script": [
+          "How do highway tolls scan you at eighty mph?",
+          "Overhead RFID antennas fire radio pulses directly at your windshield transponder.",
+          "In roughly ten milliseconds, the chip bounces back your unique account ID.",
+          "If you have no pass, road sensors trigger synchronized infrared strobe cameras.",
+          "Optical character recognition reads your license plate, even in heavy rain or pitch darkness.",
+          "Building one highway gantry costs roughly one million dollars upfront.",
+          "But once it's running, processing each car costs agencies only about twelve cents.",
+          "Follow to see the hidden costs behind everyday systems."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "oE54uASyQPw",
+          "url": "https://youtube.com/shorts/oE54uASyQPw"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
