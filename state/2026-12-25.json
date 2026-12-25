@@ -157,7 +157,75 @@
         "hook": "You blast past highway toll gantries at 70 miles per hour, but the billing magic happens in 11 milliseconds.",
         "angle": "Reveals how overhead RFID antennas wake up your windshield transponder and sync with roadbed induction loops. Examines the hidden cost structure of toll processing and maintenance that burns roughly 32 cents per transaction."
       },
-      "day": "2026-12-25-s3"
+      "day": "2026-12-25-s3",
+      "script": {
+        "title": "How E-ZPass Scans at 70 MPH (And What It Costs)",
+        "description": "Discover how highway toll gantries identify your vehicle in just eleven milliseconds using overhead radio waves and asphalt sensors. We break down the technology and the surprising thirty-two-cent processing cost behind every scan.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#ezpass",
+          "#engineering",
+          "#infrastructure",
+          "#technology",
+          "#shorts"
+        ],
+        "lines": [
+          "You clear highway tolls in eleven milliseconds flat.",
+          "Overhead RFID antennas beam radio pulses down to your windshield.",
+          "That signal briefly powers your tiny transponder to ping back your ID.",
+          "Simultaneously, magnetic wire loops buried in the asphalt pinpoint your lane.",
+          "High-speed cameras snap your plate as a backup if the ping fails.",
+          "Yet processing each toll burns roughly thirty-two cents.",
+          "Credit card fees, software servers, and camera maintenance eat that entire cut.",
+          "Hit follow to see the hidden money behind your daily drive."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "ezpass transponder windshield",
+          "traffic camera highway"
+        ],
+        "steps": [
+          "Radio wakes transponder",
+          "Pavement loops confirm lane",
+          "Back office bills account"
+        ],
+        "price": {
+          "label": "Processing cost per transaction",
+          "value": 0.32,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-25-s3/short.mp4",
+        "title": "How E-ZPass Scans at 70 MPH (And What It Costs)",
+        "description": "Discover how highway toll gantries identify your vehicle in just eleven milliseconds using overhead radio waves and asphalt sensors. We break down the technology and the surprising thirty-two-cent processing cost behind every scan.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#ezpass",
+          "#engineering",
+          "#infrastructure",
+          "#technology",
+          "#shorts"
+        ],
+        "script": [
+          "You clear highway tolls in eleven milliseconds flat.",
+          "Overhead RFID antennas beam radio pulses down to your windshield.",
+          "That signal briefly powers your tiny transponder to ping back your ID.",
+          "Simultaneously, magnetic wire loops buried in the asphalt pinpoint your lane.",
+          "High-speed cameras snap your plate as a backup if the ping fails.",
+          "Yet processing each toll burns roughly thirty-two cents.",
+          "Credit card fees, software servers, and camera maintenance eat that entire cut.",
+          "Hit follow to see the hidden money behind your daily drive."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "0Mh9jQDo9Qw",
+          "url": "https://youtube.com/shorts/0Mh9jQDo9Qw"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
