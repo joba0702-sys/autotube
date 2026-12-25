@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-26",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Claw Machines Rig Your Grip (And Take $18 to Win a $1 Toy)",
+        "hook": "That arcade claw isn't slipping by accident—the computer is programmed to drop full voltage only once every 21 tries.",
+        "angle": "Explains how the solenoid and pressure sensor algorithm works to limit grip strength until a payout threshold is met. Breaks down unit economics: $0.75 per play against a wholesale $1.20 plush toy."
+      },
+      "day": "2026-12-26-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Touchless Car Washes Work (And Make $4.10 Profit per Wash)",
+        "hook": "You pay $12 for an automatic car wash, but the water, electricity, and chemicals cost the owner just $0.86.",
+        "angle": "Reveals the infrared contour scanners and high-pressure chemical delivery system that cleans without brushes. Details operating costs, water reclamation systems, and the monthly subscription revenue model."
+      },
+      "day": "2026-12-26-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How E-ZPass Scans at 70 MPH (And Handles $1.4B in Tolls)",
+        "hook": "How does an overhead sensor scan a plastic tag at 75 miles per hour without ever missing a bill?",
+        "angle": "Breaks down passive RFID antenna physics and the automated license plate reader (ALPR) backup system. Explains where toll money flows, including transponder maintenance, collection fees, and highway bond payments."
+      },
+      "day": "2026-12-26-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How ATMs Never Miscount Cash (And Make $18,000 a Year in Fees)",
+        "hook": "Inside every ATM is an optical micrometer measuring bills to the hundredth of a millimeter to prevent double feeds.",
+        "angle": "Demonstrates the friction-feed rollers, reject bin sensors, and lockbox mechanics inside freestanding retail ATMs. Breaks down who earns the $3.50 surcharge between the store owner, ATM operator, and processor."
+      },
+      "day": "2026-12-26-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a 3-Second Credit Card Swipe Works (And Splits a $140 Billion Fee Empire)",
+        "hook": "Every time you tap your card for coffee, six financial giants carve up a cut of your purchase in under two seconds.",
+        "angle": "We trace a $100 transaction millisecond by millisecond from the point-of-sale terminal through the payment gateway, card networks, and acquiring banks. Chapters will analyze interchange fee breakdowns, Visa and Mastercard's tollbooth business model, and the hidden infrastructure keeping retail payments alive."
+      },
+      "day": "2026-12-26-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
