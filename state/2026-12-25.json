@@ -81,7 +81,75 @@
         "hook": "These standalone ice kiosks turn 25 cents worth of city tap water into three-dollar bags completely unsupervised.",
         "angle": "Details the automated reverse-osmosis filtration, industrial freezing grid, and robotic bagging system inside the kiosk. Breaks down the $45,000 upfront hardware cost, utility bills, and monthly net profit."
       },
-      "day": "2026-12-25-s2"
+      "day": "2026-12-25-s2",
+      "script": {
+        "title": "The Hidden Money Behind Outdoor Ice Vending Machines",
+        "description": "Automated ice kiosks look simple, but they house full reverse-osmosis filtration and industrial freezing systems inside. Here is how they manufacture crystal-clear ice on demand and the real economics behind operating one.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#howitworks",
+          "#entrepreneur",
+          "#money"
+        ],
+        "lines": [
+          "These kiosks turn cheap tap water into pure cash.",
+          "Inside, city water passes through commercial reverse-osmosis filters.",
+          "It then cascades over refrigerated plates, freezing in layers without trapping air bubbles.",
+          "When ordered, an automated internal auger weighs and bags the cubes on demand.",
+          "Each bag costs the owner only about twenty-five cents in utilities.",
+          "A kiosk costs roughly forty-five thousand dollars upfront, plus parking lot rent.",
+          "Busy locations can net about three thousand dollars a month completely unmanned.",
+          "Would you buy one? Follow for more business breakdowns."
+        ],
+        "search_terms": [
+          "ice vending machine",
+          "commercial ice maker",
+          "ice cubes pouring"
+        ],
+        "steps": [
+          "Filtered with reverse-osmosi",
+          "Cascade frozen on plates",
+          "Weighed and bagged automatic"
+        ],
+        "price": {
+          "label": "Turnkey ice kiosk costs about",
+          "value": 45000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-25-s2/short.mp4",
+        "title": "The Hidden Money Behind Outdoor Ice Vending Machines",
+        "description": "Automated ice kiosks look simple, but they house full reverse-osmosis filtration and industrial freezing systems inside. Here is how they manufacture crystal-clear ice on demand and the real economics behind operating one.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#howitworks",
+          "#entrepreneur",
+          "#money"
+        ],
+        "script": [
+          "These kiosks turn cheap tap water into pure cash.",
+          "Inside, city water passes through commercial reverse-osmosis filters.",
+          "It then cascades over refrigerated plates, freezing in layers without trapping air bubbles.",
+          "When ordered, an automated internal auger weighs and bags the cubes on demand.",
+          "Each bag costs the owner only about twenty-five cents in utilities.",
+          "A kiosk costs roughly forty-five thousand dollars upfront, plus parking lot rent.",
+          "Busy locations can net about three thousand dollars a month completely unmanned.",
+          "Would you buy one? Follow for more business breakdowns."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "A8bBgPaWuNY",
+          "url": "https://youtube.com/shorts/A8bBgPaWuNY"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
