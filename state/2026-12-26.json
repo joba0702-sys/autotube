@@ -7,7 +7,73 @@
         "hook": "That arcade claw isn't slipping by accident—the computer is programmed to drop full voltage only once every 21 tries.",
         "angle": "Explains how the solenoid and pressure sensor algorithm works to limit grip strength until a payout threshold is met. Breaks down unit economics: $0.75 per play against a wholesale $1.20 plush toy."
       },
-      "day": "2026-12-26-s1"
+      "day": "2026-12-26-s1",
+      "script": {
+        "title": "Why Arcade Claw Machines Never Grip Your Toy",
+        "description": "Arcade claw machines aren't just games of skill—they are programmed payout systems. Here is how variable voltage solenoids ensure the machine profits before dropping a prize.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#clawmachine",
+          "#arcade",
+          "#howthingswork",
+          "#money"
+        ],
+        "lines": [
+          "That arcade claw isn't slipping by accident.",
+          "Inside the crane, a solenoid powers the mechanical grip using variable electrical voltage.",
+          "The computer deliberately keeps voltage low on most tries, so the fingers drop your toy mid-air.",
+          "It only sends full power when an algorithm hits a target profit threshold—often roughly once every twenty plays.",
+          "Operators buy those plush prizes wholesale for about a dollar and twenty cents each.",
+          "At seventy-five cents a swipe, the machine collects roughly fifteen dollars before allowing a single win.",
+          "Follow to uncover the hidden money behind everyday things."
+        ],
+        "search_terms": [
+          "arcade claw machine",
+          "solenoid mechanism",
+          "claw grabbing toy"
+        ],
+        "steps": [
+          "Solenoid gets low voltage",
+          "Fingers slip mid-air",
+          "Full power triggers payout"
+        ],
+        "price": {
+          "label": "Wholesale plush costs about",
+          "value": 1.2,
+          "prefix": "$",
+          "suffix": "/toy"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-26-s1/short.mp4",
+        "title": "Why Arcade Claw Machines Never Grip Your Toy",
+        "description": "Arcade claw machines aren't just games of skill—they are programmed payout systems. Here is how variable voltage solenoids ensure the machine profits before dropping a prize.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#clawmachine",
+          "#arcade",
+          "#howthingswork",
+          "#money"
+        ],
+        "script": [
+          "That arcade claw isn't slipping by accident.",
+          "Inside the crane, a solenoid powers the mechanical grip using variable electrical voltage.",
+          "The computer deliberately keeps voltage low on most tries, so the fingers drop your toy mid-air.",
+          "It only sends full power when an algorithm hits a target profit threshold—often roughly once every twenty plays.",
+          "Operators buy those plush prizes wholesale for about a dollar and twenty cents each.",
+          "At seventy-five cents a swipe, the machine collects roughly fifteen dollars before allowing a single win.",
+          "Follow to uncover the hidden money behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "iGD_7Uy5eqM",
+          "url": "https://youtube.com/shorts/iGD_7Uy5eqM"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
