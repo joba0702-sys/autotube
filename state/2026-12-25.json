@@ -7,7 +7,73 @@
         "hook": "Gas pumps click off automatically using zero electronics, while the station only makes 5 cents a gallon on your fill-up.",
         "angle": "Explains the pure mechanical physics of the Venturi tube inside the nozzle that triggers the shutoff valve. Then breaks down the $3.50 gallon price tag to reveal why retailers make almost nothing on fuel."
       },
-      "day": "2026-12-25-s1"
+      "day": "2026-12-25-s1",
+      "script": {
+        "title": "How Gas Pumps Stop Automatically And Their Secret Profit",
+        "description": "Ever wonder how gas nozzles click off by themselves without any electricity? We explore the hidden physics of the shutoff valve and reveal the surprisingly tiny profit gas stations make on every gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#gasstation",
+          "#engineering",
+          "#howthingswork",
+          "#money"
+        ],
+        "lines": [
+          "This gas pump shuts off using zero electronics.",
+          "As fuel rushes through the nozzle, a tiny side channel creates suction via air pressure.",
+          "The rising liquid eventually blocks that airflow, flipping a mechanical lever that instantly snaps the valve shut.",
+          "So how does the station make money on this?",
+          "Out of a roughly three-dollar-fifty gallon, the retailer actually pockets only about five cents.",
+          "Most stations barely break even on fuel, relying entirely on inside store snacks for real profit.",
+          "Follow to see the hidden economics of everyday life."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "pumping gasoline car",
+          "gas station convenience store"
+        ],
+        "steps": [
+          "Fuel creates suction",
+          "Liquid blocks airflow",
+          "Lever snaps shut"
+        ],
+        "price": {
+          "label": "Gas station profit per gallon is about",
+          "value": 0.05,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-25-s1/short.mp4",
+        "title": "How Gas Pumps Stop Automatically And Their Secret Profit",
+        "description": "Ever wonder how gas nozzles click off by themselves without any electricity? We explore the hidden physics of the shutoff valve and reveal the surprisingly tiny profit gas stations make on every gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#gasstation",
+          "#engineering",
+          "#howthingswork",
+          "#money"
+        ],
+        "script": [
+          "This gas pump shuts off using zero electronics.",
+          "As fuel rushes through the nozzle, a tiny side channel creates suction via air pressure.",
+          "The rising liquid eventually blocks that airflow, flipping a mechanical lever that instantly snaps the valve shut.",
+          "So how does the station make money on this?",
+          "Out of a roughly three-dollar-fifty gallon, the retailer actually pockets only about five cents.",
+          "Most stations barely break even on fuel, relying entirely on inside store snacks for real profit.",
+          "Follow to see the hidden economics of everyday life."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "-1AicQGLGKk",
+          "url": "https://youtube.com/shorts/-1AicQGLGKk"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
