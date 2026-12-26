@@ -111,5 +111,106 @@
   "errors": [
     "short: Telegram sendMessage failed: Unauthorized",
     "report: Telegram sendMessage failed: Unauthorized"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 11740,
+      "video_count": 110,
+      "videos": [
+        {
+          "id": "7R7cSXaz2Jg",
+          "title": "What a $14,000 Fire Hydrant Really Costs Your Town #shorts",
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-26T10:46:47Z"
+        },
+        {
+          "id": "iGD_7Uy5eqM",
+          "title": "Why Arcade Claw Machines Never Grip Your Toy #shorts",
+          "views": 38,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T23:53:02Z"
+        },
+        {
+          "id": "0Mh9jQDo9Qw",
+          "title": "How E-ZPass Scans at 70 MPH (And What It Costs) #shorts",
+          "views": 35,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T19:42:00Z"
+        },
+        {
+          "id": "A8bBgPaWuNY",
+          "title": "The Hidden Money Behind Outdoor Ice Vending Machines #shorts",
+          "views": 28,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T17:34:15Z"
+        },
+        {
+          "id": "ayOiOWbEKmc",
+          "title": "Why a $75,000 Elevator Barely Makes Otis Any Profit #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T15:55:25Z"
+        },
+        {
+          "id": "LEj6v7wP2U0",
+          "title": "Why One Pizza Oven Costs $20,000 (And the Shop Keeps 70¢) #shorts",
+          "views": 5,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T10:46:33Z"
+        },
+        {
+          "id": "-1AicQGLGKk",
+          "title": "How Gas Pumps Stop Automatically And Their Secret Profit #shorts",
+          "views": 47,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T00:05:13Z"
+        },
+        {
+          "id": "oE54uASyQPw",
+          "title": "How Highway Tolls Scan Cars at 80 MPH #shorts",
+          "views": 12,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-24T20:01:53Z"
+        },
+        {
+          "id": "XYZLauDpvXc",
+          "title": "How Car Washes Recycle Water and Print Money #shorts",
+          "views": 34,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-24T17:36:34Z"
+        },
+        {
+          "id": "-BBu3EOVEeg",
+          "title": "Why Printer Ink Costs $34,000 a Gallon #shorts",
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-24T15:54:33Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "-1AicQGLGKk",
+      "title": "How Gas Pumps Stop Automatically And Their Secret Profit #shorts",
+      "views": 47,
+      "likes": 0,
+      "comments": 0,
+      "published": "2026-12-25T00:05:13Z"
+    }
+  }
 }
