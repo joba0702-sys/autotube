@@ -233,7 +233,75 @@
         "hook": "Inside every ATM is an optical micrometer measuring bills to the hundredth of a millimeter to prevent double feeds.",
         "angle": "Demonstrates the friction-feed rollers, reject bin sensors, and lockbox mechanics inside freestanding retail ATMs. Breaks down who earns the $3.50 surcharge between the store owner, ATM operator, and processor."
       },
-      "day": "2026-12-26-s4"
+      "day": "2026-12-26-s4",
+      "script": {
+        "title": "How ATMs Never Miscount Cash and Who Keeps the Fees",
+        "description": "Discover the optical sensors ATMs use to measure bills down to the hundredth of a millimeter to prevent double feeds. We also break down who pockets your $3.50 withdrawal surcharge.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#money",
+          "#business",
+          "#howitworks"
+        ],
+        "lines": [
+          "ATMs never give extra bills, and here's why.",
+          "Rubber pick rollers grab one banknote from the cassette.",
+          "An optical sensor instantly measures thickness to hundredths of a millimeter.",
+          "If bills stick together, it diverts them into a secure reject bin.",
+          "A basic freestanding ATM costs about $2,500 to buy.",
+          "On a standard $3.50 fee, the store owner pockets about two dollars.",
+          "The machine operator and processor take the rest, averaging roughly $18,000 yearly.",
+          "Follow to see how everyday machines make money."
+        ],
+        "search_terms": [
+          "atm cash dispenser inside",
+          "counting paper money machine",
+          "retail convenience store atm"
+        ],
+        "steps": [
+          "Rollers pick bills",
+          "Optical sensor measures",
+          "Reject bin catches"
+        ],
+        "price": {
+          "label": "Retail ATM machine costs about",
+          "value": 2500.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-26-s4/short.mp4",
+        "title": "How ATMs Never Miscount Cash and Who Keeps the Fees",
+        "description": "Discover the optical sensors ATMs use to measure bills down to the hundredth of a millimeter to prevent double feeds. We also break down who pockets your $3.50 withdrawal surcharge.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#money",
+          "#business",
+          "#howitworks"
+        ],
+        "script": [
+          "ATMs never give extra bills, and here's why.",
+          "Rubber pick rollers grab one banknote from the cassette.",
+          "An optical sensor instantly measures thickness to hundredths of a millimeter.",
+          "If bills stick together, it diverts them into a secure reject bin.",
+          "A basic freestanding ATM costs about $2,500 to buy.",
+          "On a standard $3.50 fee, the store owner pockets about two dollars.",
+          "The machine operator and processor take the rest, averaging roughly $18,000 yearly.",
+          "Follow to see how everyday machines make money."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "zDFHTm-BG1A",
+          "url": "https://youtube.com/shorts/zDFHTm-BG1A"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
