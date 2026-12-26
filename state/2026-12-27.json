@@ -1,6 +1,49 @@
 {
   "day": "2026-12-27",
   "errors": [
-    "report: Telegram sendMessage failed: Unauthorized"
-  ]
+    "report: Telegram sendMessage failed: Unauthorized",
+    "short: Telegram sendMessage failed: Unauthorized"
+  ],
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Know When to Stop (And Make Just $0.07/Gal)",
+        "hook": "That click when your gas tank is full isn't digital—and the station barely made seven cents on it.",
+        "angle": "Explains the purely mechanical Venturi effect tube inside nozzle valves that prevents fuel overflow, then breaks down how gas stations make virtually zero profit on fuel itself compared to inside convenience sales."
+      },
+      "day": "2026-12-27-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Touchless Car Washes Scan Cars (At $4.50 Profit Per Wash)",
+        "hook": "That laser arch isn't just spraying water—it’s scanning your car's 3D profile to maximize a 70% profit margin.",
+        "angle": "Breaks down ultrasonic position sensors and high-pressure chemical spray timing, then reveals how recycling 80% of wash water keeps operational costs under $2 per vehicle."
+      },
+      "day": "2026-12-27-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Airport Baggage Belts Sort Luggage (For $3.85 Per Bag)",
+        "hook": "Your checked bag drops onto ten miles of underground conveyor belts, sorted by lasers in under ten minutes.",
+        "angle": "Walks through the high-speed barcode scanner tunnels and pneumatic pusher arms moving 60 bags a minute, contrasted with the $35 fee airlines charge passengers."
+      },
+      "day": "2026-12-27-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Claw Machines Rig Grip Strength (To Keep 82% Of Coins)",
+        "hook": "You didn't just miss that plushie—claw machines are programmed to deliver full grip power only once every 15 plays.",
+        "angle": "Unpacks the solenoid voltage settings that govern claw clamping PSI based on owner-set payout percentages, showing how operators turn $0.75 plush toys into steady cash engines."
+      },
+      "day": "2026-12-27-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a Credit Card Swipe Moves Money in 2 Seconds (And Who Takes the 3%)",
+        "hook": "In the two seconds between your card tap and the green checkmark, your data travels across five institutions, splitting your purchase into fractions of a cent.",
+        "angle": "Chapters follow a $100 purchase step-by-step: first, hardware tokenization at the POS terminal; second, encryption routes through payment gateways to card networks like Visa; third, risk scoring and fraud analysis at the issuing bank; and fourth, the final settlement math revealing how interchange fees, acquirer cuts, and processor percentages divide the retailer's $3 processing loss."
+      },
+      "day": "2026-12-27-long"
+    }
+  }
 }
