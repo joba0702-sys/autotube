@@ -157,7 +157,75 @@
         "hook": "How does an overhead sensor scan a plastic tag at 75 miles per hour without ever missing a bill?",
         "angle": "Breaks down passive RFID antenna physics and the automated license plate reader (ALPR) backup system. Explains where toll money flows, including transponder maintenance, collection fees, and highway bond payments."
       },
-      "day": "2026-12-26-s3"
+      "day": "2026-12-26-s3",
+      "script": {
+        "title": "How E-ZPass Charges You at 70 MPH",
+        "description": "Ever wonder how highway toll gantries read your transponder at full speed without failing? Here is the radio physics behind toll tags and where the billions collected actually flow.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#infrastructure",
+          "#engineering",
+          "#money"
+        ],
+        "lines": [
+          "How does E-ZPass scan you at 70 mph?",
+          "Overhead gantries blast a directional radio beam at your windshield.",
+          "That pulse temporarily powers the transponder's internal microchip to ping back your ID in milliseconds.",
+          "If the signal drops, automated cameras snap your plate as instant backup.",
+          "Those windshield tags cost toll authorities roughly ten dollars to make.",
+          "Where do billions in toll money actually go?",
+          "Up to forty percent pays off municipal highway construction bonds, while card processors and tech vendors take about ten percent.",
+          "Follow to see what everyday things actually cost."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "ezpass windshield tag",
+          "traffic surveillance camera"
+        ],
+        "steps": [
+          "Gantry beams radio pulse",
+          "Transponder pings ID back",
+          "Cameras snapshot missing tag"
+        ],
+        "price": {
+          "label": "Toll transponder unit costs about",
+          "value": 10.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-26-s3/short.mp4",
+        "title": "How E-ZPass Charges You at 70 MPH",
+        "description": "Ever wonder how highway toll gantries read your transponder at full speed without failing? Here is the radio physics behind toll tags and where the billions collected actually flow.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#ezpass",
+          "#infrastructure",
+          "#engineering",
+          "#money"
+        ],
+        "script": [
+          "How does E-ZPass scan you at 70 mph?",
+          "Overhead gantries blast a directional radio beam at your windshield.",
+          "That pulse temporarily powers the transponder's internal microchip to ping back your ID in milliseconds.",
+          "If the signal drops, automated cameras snap your plate as instant backup.",
+          "Those windshield tags cost toll authorities roughly ten dollars to make.",
+          "Where do billions in toll money actually go?",
+          "Up to forty percent pays off municipal highway construction bonds, while card processors and tech vendors take about ten percent.",
+          "Follow to see what everyday things actually cost."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "VND65bAnBNk",
+          "url": "https://youtube.com/shorts/VND65bAnBNk"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
