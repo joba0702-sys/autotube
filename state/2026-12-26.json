@@ -81,7 +81,75 @@
         "hook": "You pay $12 for an automatic car wash, but the water, electricity, and chemicals cost the owner just $0.86.",
         "angle": "Reveals the infrared contour scanners and high-pressure chemical delivery system that cleans without brushes. Details operating costs, water reclamation systems, and the monthly subscription revenue model."
       },
-      "day": "2026-12-26-s2"
+      "day": "2026-12-26-s2",
+      "script": {
+        "title": "The Hidden Economics of Touchless Car Washes",
+        "description": "Discover how touchless car washes use infrared scanners and high-pressure chemicals to clean your vehicle without brushes. Here is the breakdown of operating costs, water reclamation, and monthly subscription profits.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#carwash",
+          "#business",
+          "#howitworks",
+          "#money"
+        ],
+        "lines": [
+          "That twelve-dollar car wash costs the owner roughly eighty-six cents.",
+          "Infrared sensors first map your car so the robotic arm stays eighteen inches away.",
+          "It blasts alternating alkaline and acidic chemicals at twelve hundred PSI to strip dirt without touching it.",
+          "Underground reclamation tanks actually filter and recycle up to seventy percent of that water.",
+          "Between water, power, and soap, direct costs stay around a dollar per car.",
+          "After overhead, owners net about four dollars in profit every wash.",
+          "But their real goldmine is monthly subscriptions that get paid even when it rains.",
+          "Follow to learn the real money behind everyday things."
+        ],
+        "search_terms": [
+          "touchless car wash",
+          "pressure washer spray",
+          "underground water filtration"
+        ],
+        "steps": [
+          "Infrared contour mapping",
+          "Chemical high-pressure spray",
+          "Water recycling filtration"
+        ],
+        "price": {
+          "label": "Operating cost per wash roughly",
+          "value": 0.86,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-26-s2/short.mp4",
+        "title": "The Hidden Economics of Touchless Car Washes",
+        "description": "Discover how touchless car washes use infrared scanners and high-pressure chemicals to clean your vehicle without brushes. Here is the breakdown of operating costs, water reclamation, and monthly subscription profits.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#carwash",
+          "#business",
+          "#howitworks",
+          "#money"
+        ],
+        "script": [
+          "That twelve-dollar car wash costs the owner roughly eighty-six cents.",
+          "Infrared sensors first map your car so the robotic arm stays eighteen inches away.",
+          "It blasts alternating alkaline and acidic chemicals at twelve hundred PSI to strip dirt without touching it.",
+          "Underground reclamation tanks actually filter and recycle up to seventy percent of that water.",
+          "Between water, power, and soap, direct costs stay around a dollar per car.",
+          "After overhead, owners net about four dollars in profit every wash.",
+          "But their real goldmine is monthly subscriptions that get paid even when it rains.",
+          "Follow to learn the real money behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "45MitY3lEys",
+          "url": "https://youtube.com/shorts/45MitY3lEys"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
