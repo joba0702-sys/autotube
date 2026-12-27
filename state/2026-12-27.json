@@ -87,7 +87,73 @@
         "hook": "That laser arch isn't just spraying water—it’s scanning your car's 3D profile to maximize a 70% profit margin.",
         "angle": "Breaks down ultrasonic position sensors and high-pressure chemical spray timing, then reveals how recycling 80% of wash water keeps operational costs under $2 per vehicle."
       },
-      "day": "2026-12-27-s2"
+      "day": "2026-12-27-s2",
+      "script": {
+        "title": "The Secret Economics of Touchless Car Washes",
+        "description": "Ever wonder how touchless car washes clean your vehicle without a single brush? Here is how ultrasonic sensors scan your car and the hidden margins behind every wash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#carwash",
+          "#engineering",
+          "#howitworks",
+          "#business"
+        ],
+        "lines": [
+          "That car wash arch is actively scanning your vehicle.",
+          "As you enter, ultrasonic sensors map your car's exact shape.",
+          "The computer keeps spray nozzles inches away, using intense water pressure instead of brushes.",
+          "Beneath the concrete, reclamation tanks filter and recycle roughly eighty percent of that water.",
+          "Because of this, power, soap, and water cost owners under two dollars per wash.",
+          "Charging ten to fifteen dollars leaves a massive seventy percent profit margin.",
+          "Follow along for the hidden economics of everyday machines."
+        ],
+        "search_terms": [
+          "touchless car wash",
+          "ultrasonic sensor scanning",
+          "car wash machinery"
+        ],
+        "steps": [
+          "Sensors map vehicle",
+          "Targeted high-pressure spray",
+          "Water filtered and recycled"
+        ],
+        "price": {
+          "label": "Operating cost per wash",
+          "value": 2.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-27-s2/short.mp4",
+        "title": "The Secret Economics of Touchless Car Washes",
+        "description": "Ever wonder how touchless car washes clean your vehicle without a single brush? Here is how ultrasonic sensors scan your car and the hidden margins behind every wash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#carwash",
+          "#engineering",
+          "#howitworks",
+          "#business"
+        ],
+        "script": [
+          "That car wash arch is actively scanning your vehicle.",
+          "As you enter, ultrasonic sensors map your car's exact shape.",
+          "The computer keeps spray nozzles inches away, using intense water pressure instead of brushes.",
+          "Beneath the concrete, reclamation tanks filter and recycle roughly eighty percent of that water.",
+          "Because of this, power, soap, and water cost owners under two dollars per wash.",
+          "Charging ten to fifteen dollars leaves a massive seventy percent profit margin.",
+          "Follow along for the hidden economics of everyday machines."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "Q3Zy8nr1hEs",
+          "url": "https://youtube.com/shorts/Q3Zy8nr1hEs"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
