@@ -45,5 +45,106 @@
       },
       "day": "2026-12-27-long"
     }
+  },
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 11908,
+      "video_count": 113,
+      "videos": [
+        {
+          "id": "zDFHTm-BG1A",
+          "title": "How ATMs Never Miscount Cash and Who Keeps the Fees #shorts",
+          "views": 40,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-26T20:44:43Z"
+        },
+        {
+          "id": "VND65bAnBNk",
+          "title": "How E-ZPass Charges You at 70 MPH #shorts",
+          "views": 48,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-26T18:46:49Z"
+        },
+        {
+          "id": "45MitY3lEys",
+          "title": "The Hidden Economics of Touchless Car Washes #shorts",
+          "views": 29,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-26T16:51:28Z"
+        },
+        {
+          "id": "7R7cSXaz2Jg",
+          "title": "What a $14,000 Fire Hydrant Really Costs Your Town #shorts",
+          "views": 15,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-26T10:46:47Z"
+        },
+        {
+          "id": "iGD_7Uy5eqM",
+          "title": "Why Arcade Claw Machines Never Grip Your Toy #shorts",
+          "views": 52,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T23:53:02Z"
+        },
+        {
+          "id": "0Mh9jQDo9Qw",
+          "title": "How E-ZPass Scans at 70 MPH (And What It Costs) #shorts",
+          "views": 35,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T19:42:00Z"
+        },
+        {
+          "id": "A8bBgPaWuNY",
+          "title": "The Hidden Money Behind Outdoor Ice Vending Machines #shorts",
+          "views": 30,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T17:34:15Z"
+        },
+        {
+          "id": "ayOiOWbEKmc",
+          "title": "Why a $75,000 Elevator Barely Makes Otis Any Profit #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T15:55:25Z"
+        },
+        {
+          "id": "LEj6v7wP2U0",
+          "title": "Why One Pizza Oven Costs $20,000 (And the Shop Keeps 70¢) #shorts",
+          "views": 6,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T10:46:33Z"
+        },
+        {
+          "id": "-1AicQGLGKk",
+          "title": "How Gas Pumps Stop Automatically And Their Secret Profit #shorts",
+          "views": 48,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T00:05:13Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "iGD_7Uy5eqM",
+      "title": "Why Arcade Claw Machines Never Grip Your Toy #shorts",
+      "views": 52,
+      "likes": 0,
+      "comments": 0,
+      "published": "2026-12-25T23:53:02Z"
+    }
   }
 }
