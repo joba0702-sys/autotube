@@ -7,7 +7,77 @@
         "hook": "Ever wonder how a gas nozzle instantly clicks off before overflowing, and who actually keeps your $50?",
         "angle": "Explains the purely mechanical Venturi tube sensor inside the nozzle, followed by the breakdown showing retailers keep under 10 cents net profit per gallon."
       },
-      "day": "2026-12-28-s1"
+      "day": "2026-12-28-s1",
+      "script": {
+        "title": "How Gas Pumps Actually Stop (And Station Profits)",
+        "description": "Gas nozzles use clever fluid mechanics rather than electronics to shut off at the perfect moment. Meanwhile, station owners take home surprisingly razor-thin margins on each gallon pumped.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#money",
+          "#science",
+          "#business"
+        ],
+        "lines": [
+          "How does a gas pump know when to stop?",
+          "There are zero electronics in the nozzle.",
+          "Instead, it uses a tiny pipe called a Venturi tube.",
+          "Flowing fuel pulls air through a hole near the tip, creating light suction.",
+          "Once rising gas covers that hole, a vacuum suddenly builds and trips a mechanical lever.",
+          "That immediate click saves you from overflowing.",
+          "But on that fifty-dollar fill-up, the station owner nets only about seven cents per gallon.",
+          "Most of their real profit comes from selling you snacks and drinks inside.",
+          "Follow to learn how the everyday world actually works."
+        ],
+        "search_terms": [
+          "gas nozzle close up",
+          "pumping gas into car",
+          "gas station convenience store"
+        ],
+        "steps": [
+          "Venturi tube creates suction",
+          "Rising fuel blocks airflow",
+          "Mechanical lever triggers sh"
+        ],
+        "price": {
+          "label": "Retailer net fuel profit roughly",
+          "value": 0.07,
+          "prefix": "$",
+          "suffix": "/gal"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-28-s1/short.mp4",
+        "title": "How Gas Pumps Actually Stop (And Station Profits)",
+        "description": "Gas nozzles use clever fluid mechanics rather than electronics to shut off at the perfect moment. Meanwhile, station owners take home surprisingly razor-thin margins on each gallon pumped.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#money",
+          "#science",
+          "#business"
+        ],
+        "script": [
+          "How does a gas pump know when to stop?",
+          "There are zero electronics in the nozzle.",
+          "Instead, it uses a tiny pipe called a Venturi tube.",
+          "Flowing fuel pulls air through a hole near the tip, creating light suction.",
+          "Once rising gas covers that hole, a vacuum suddenly builds and trips a mechanical lever.",
+          "That immediate click saves you from overflowing.",
+          "But on that fifty-dollar fill-up, the station owner nets only about seven cents per gallon.",
+          "Most of their real profit comes from selling you snacks and drinks inside.",
+          "Follow to learn how the everyday world actually works."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "qRc4sWXluCY",
+          "url": "https://youtube.com/shorts/qRc4sWXluCY"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
