@@ -2,7 +2,8 @@
   "day": "2026-12-27",
   "errors": [
     "report: Telegram sendMessage failed: Unauthorized",
-    "short: Telegram sendMessage failed: Unauthorized"
+    "short: Telegram sendMessage failed: Unauthorized",
+    "long: No module named 'PIL'"
   ],
   "slots": {
     "s1": {
@@ -177,7 +178,134 @@
         "hook": "In the two seconds between your card tap and the green checkmark, your data travels across five institutions, splitting your purchase into fractions of a cent.",
         "angle": "Chapters follow a $100 purchase step-by-step: first, hardware tokenization at the POS terminal; second, encryption routes through payment gateways to card networks like Visa; third, risk scoring and fraud analysis at the issuing bank; and fourth, the final settlement math revealing how interchange fees, acquirer cuts, and processor percentages divide the retailer's $3 processing loss."
       },
-      "day": "2026-12-27-long"
+      "day": "2026-12-27-long",
+      "script": {
+        "title": "How a Card Swipe Moves Money in 2 Seconds (And Who Takes the 3%)",
+        "description": "Every time you tap your credit card at a checkout counter, an invisible relay race takes place across five different financial institutions in under two seconds. While the transaction feels instant, the merchant rarely gets the full amount you spent.\n\nFrom microchip encryption and gateway routing to risk engines and clearing houses, this video breaks down the path of a single one-hundred-dollar purchase. We explore the hidden technology behind point-of-sale terminals and map out exactly where the roughly three-percent processing fee goes.\n\nLearn how interchange rates, network tolls, and processor markups divide retailer revenue, how rewards programs are actually funded, and what cashless convenience really costs our economy.",
+        "tags": [
+          "credit card processing",
+          "interchange fees",
+          "how credit cards work",
+          "payment gateway",
+          "merchant fees",
+          "personal finance",
+          "fintech explained",
+          "economics of credit cards",
+          "point of sale system",
+          "smart money minute"
+        ],
+        "thumbnail_text": "WHO TAKES THE 3%?",
+        "chapters": [
+          {
+            "heading": "The Two-Second Illusion",
+            "narration": "You tap your card against the checkout terminal, hear a cheerful beep, and walk away with your coffee in under two seconds. But despite that glowing green approval screen, not a single penny has actually moved between bank accounts. What just happened was not an immediate transfer of cash, but an elaborate digital promise executed at blinding speed. In this video, we are breaking down the invisible journey of a modern card swipe, tracing how your financial data races across thousands of miles through five distinct corporate entities in a heartbeat, and revealing exactly who takes a slice of the transaction fee before the seller gets paid. When you buy something for one hundred dollars at a typical American store, the business rarely walks away with all one hundred dollars. In the United States, merchants generally lose between roughly one dollar and fifty cents to three dollars and fifty cents on that single charge, with an average deduction of about two to three dollars. That fee disappears into the background, chipped away by banks, software intermediaries, and payment networks operating entirely behind the scenes. To make this two-second illusion feel effortless, an astonishing web of infrastructure springs into action every time plastic touches glass. Your sensitive card details must be dynamically encrypted, shuttled to a merchant processor, fired across dedicated private telecommunication lines to a card network switch, and evaluated by your personal bank's automated fraud engine before an answer travels all the way back to display that approved notice. By pulling back the curtain on this hidden financial chain, you will discover how modern electronic commerce really operates, why store owners fight so hard over swipe fees, and how lucrative card perks are quietly funded.",
+            "search_terms": [
+              "credit card terminal closeup",
+              "supermarket checkout counter",
+              "cash register drawer"
+            ]
+          },
+          {
+            "heading": "The Point of Sale Handshake",
+            "narration": "When you tap your credit card or hold your smartphone over a checkout terminal, the clock starts instantly. In those very first milliseconds, your device does not simply read off your account details. Older magnetic stripes did that, acting like an open megaphone that repeated the exact same unencrypted numbers on every single swipe. Modern EMV chips and mobile wallets are fundamentally different. They engage in an encrypted digital conversation known as the point of sale handshake. The tiny microchip inside your physical card, or the near-field communication antenna inside your phone, uses cryptographic algorithms to generate a dynamic cryptogram. Think of this as a one-time digital signature produced exclusively for that individual purchase, mathematically tied to that specific dollar amount and the exact split-second it occurs. Alongside this cryptogram, modern systems use tokenization, replacing your real sixteen-digit account number with a secure, temporary surrogate token. This architecture changes the security equation completely. Even if a criminal intercepts the wireless signal out of the air or physically taps the reader hardware, the captured payload is practically useless. That dynamic cryptogram cannot be copied, cloned, or replayed to make another transaction somewhere else. It is valid for that single authorization request and expires immediately. At the counter, the terminal bundles this encrypted payload together with the retailer's merchant identification code and the purchase amount. The local cash register never sees or decrypts your actual underlying financial credentials, keeping the merchant's liability to a minimum. Within roughly fifty to one hundred milliseconds, this secure package is finalized and pushed beyond the storefront, shooting straight into the digital pipeline of an online payment gateway and the merchant's acquiring bank.",
+            "search_terms": [
+              "smartphone paying terminal",
+              "circuit board macro",
+              "cashier scanning items"
+            ]
+          },
+          {
+            "heading": "The Acquirer and Payment Gateway",
+            "narration": "That encrypted packet lands first at the payment gateway, which acts as a fortified digital pipeline. If you are shopping on an e-commerce website, the gateway is the secure software handling checkout. In a brick-and-mortar storefront, it is the background link connecting the physical terminal to the broader financial grid. Its primary job is simple but critical: safely channel the encrypted payload outward while protecting the retailer from ever touching raw, vulnerable account data. From the gateway, the data flows immediately to the acquiring processor. In the payments industry, the merchant's financial institution is known as the acquiring bank, because it acquires card transactions on behalf of the business. Rather than building massive telecommunication systems themselves, most banks partner with specialized processors to handle the complex mechanics. This processor serves as the store's primary technical representative in the payment chain. Here, the processor performs an essential translation step. Terminals made by different manufacturers often package local information using slightly different internal code structures. The processor standardizes everything into a universal financial language, most commonly the ISO 8583 messaging protocol. This globally recognized standard arranges every detail of the sale—the purchase amount, local timestamp, merchant category code, terminal identifier, and security cryptogram—into numbered, standardized data fields that any major financial institution can read without ambiguity. Despite the work required to validate message integrity and reformat data strings, this entire outbound routing phase takes only about three hundred milliseconds. The merchant's side of the counter has now finished preparing the purchase into a clean, verified digital request ready for transit. With the message fully standardized, the acquiring processor releases the packet directly onto the high-speed data superhighway operated by the global card networks.",
+            "search_terms": [
+              "server room flashing lights",
+              "fiber optic cable glowing",
+              "office computer monitor typing"
+            ]
+          },
+          {
+            "heading": "The Card Network Superhighway",
+            "narration": "These messages do not travel across the open public internet. Instead, major card networks operate massive, proprietary telecommunication backbones built with dedicated fiber-optic links connecting tens of thousands of financial institutions across the globe. At the heart of this global infrastructure sit heavily fortified switching facilities. These data hubs are engineered to survive physical disasters, power outages, and persistent cyber threats, routinely handling tens of thousands of authorization requests every single second. During peak shopping events like holiday sales weekends, that volume surges dramatically higher without stalling the pipeline. When your transaction packet hits the network switch, the system determines its exact destination in just a few milliseconds. It does this by inspecting the card's Bank Identification Number, commonly known as the BIN. Traditionally, these are the first six digits printed on your card. You can think of the BIN as an ultra-fast digital routing code or postal zip code. It instantly tells the centralized switch whether the account belongs to a massive multinational bank, a local community credit union, or a digital-only fintech startup. Once the card network matches the BIN to the correct financial institution, it opens a secure, direct channel with that specific institution's gateway. There is zero human intervention here. Every routing decision is entirely automated, executed by high-performance network switches configured to move financial data across thousands of physical miles in the span of an eye-blink. In well under one hundred milliseconds, the packet arrives at the organization that actually controls your account. Now, the baton passes directly to your bank's internal risk engine, which has to decide in a fraction of a second whether to approve or decline your purchase.",
+            "search_terms": [
+              "satellite dish array",
+              "data center corridor",
+              "telecommunication tower sunset"
+            ]
+          },
+          {
+            "heading": "The Issuing Bank Risk Engine",
+            "narration": "Your bank's authorization server catches the incoming transaction payload deep inside its secure data center. Before allowing a single cent to move, the system runs a high-speed gauntlet of automated risk checks. Proprietary fraud models immediately score the purchase against your behavioral profile. The engine evaluates dozens of risk markers all at once: the geographic location of the store, the time of day, the specific merchant category, and how closely the dollar amount fits your typical spending habits. If you bought groceries in suburban Atlanta thirty minutes ago, an in-person charge at an electronics store in Seattle triggers an instant flag. The system also checks whether your card number has surfaced on any recent breach lists or compromised terminal reports. All of this predictive modeling wraps up in roughly fifty milliseconds. If the fraud score stays well below the bank's internal danger threshold, the server moves directly to the balance check. For a debit card, it verifies that your checking account holds enough settled cash to cover the transaction. For a credit card, it checks your available credit line, confirms the account is in good standing, and ensures this charge will not breach your spending ceiling. Once the purchase clears both hurdles, the bank places an immediate temporary hold on those funds so the money cannot be spent twice. The server then generates a unique authorization code, attaching this digital approval stamp to the return payload. That message is dispatched straight back along the network superhighway, racing through the processor and into the retail terminal to trigger the familiar green checkmark. You pocket your card and grab your items, but that instantaneous convenience comes at a tangible cost, kick-starting a complex fee breakdown that quietly strips two to three percent from the merchant's bottom line.",
+            "search_terms": [
+              "bank vault door",
+              "businessman working laptop",
+              "security camera surveillance"
+            ]
+          },
+          {
+            "heading": "The Anatomy of the Three-Dollar Fee",
+            "narration": "That missing cut has a specific name in the payments industry: the Merchant Discount Rate, or MDR. Even though the word discount makes it sound like a bargain for the store, it is actually the exact opposite. It represents the total deduction taken out of the merchant's sale before the remaining cash is ever deposited into their business checking account. In the United States, the Merchant Discount Rate typically hovers between roughly 1.5 percent and 3.5 percent for an average in-store purchase. On a standard one-hundred-dollar transaction, that means anywhere from a dollar and fifty cents to three dollars and fifty cents gets carved away. Where a merchant lands on that spectrum depends on several moving variables, including whether the card was tapped in person or entered online, the specific rewards tier of the card, and most importantly, sales volume. Massive national retail chains and giant supermarket brands process billions of dollars in credit volume every single year. Because of that immense scale, they can negotiate customized, razor-thin pricing agreements with processors. On the other hand, small local businesses, like your neighborhood coffee shop or independent hardware store, simply lack that kind of negotiating leverage. They often rely on simplified, flat-rate payment platforms, paying closer to 2.6 to 3 percent, plus a fixed fee of ten to thirty cents on every single customer tap. For an independent business operating on narrow profit margins, those tiny percentages quietly compound into one of their largest ongoing expenses. Yet this single fee does not just sit in one company's bank account. Instead, that full Merchant Discount Rate is split among three separate financial players working across the payment pipeline: the merchant's processor, the card network, and your personal card-issuing bank. To see how this money is actually divvied up, we have to start with the undisputed heavyweight of the group: the card-issuing bank, which claims the lion's share through interchange.",
+            "search_terms": [
+              "receipt paper printing",
+              "coffee shop counter",
+              "calculator on wooden desk"
+            ]
+          },
+          {
+            "heading": "Interchange and the Issuer Cut",
+            "narration": "Interchange is essentially the wholesale price of accepting a card payment. In the United States, it typically represents roughly seventy to eighty percent of the total fee deducted from a merchant's payout. On that representative one-hundred-dollar purchase where the retailer pays roughly three dollars in total fees, your personal bank usually keeps somewhere between one dollar and fifty cents and two dollars and twenty cents. Why does your bank walk away with the lion's share? In short, risk and capital. When you swipe a credit card, your bank is extending an unsecured micro-loan in real time. They front the cash to the store before you ever pay your monthly statement. If you fall behind on your bill, default entirely, or dispute an illegitimate charge, your bank absorbs that financial hit. Interchange acts as a critical revenue engine to cover those default reserves, fraud operations, and customer service teams. Beyond risk management, interchange also bankrolls the rewards consumers love. That two percent cash back on dining, the built-in rental car insurance, and the airline points are largely funded by these exact swipe fees. Banks do not hand out travel perks out of generosity; retailers quietly subsidize those consumer benefits every single day. This is also why different cards come with drastically different price tags for a business. A standard debit card usually carries a strictly capped, minimal fee. But an elite metal card offering airport lounge access and massive welcome bonuses commands a significantly higher interchange rate. Because merchants generally agree to accept all valid cards from a network, store owners have to absorb these elevated rates whether they want to or not. Yet while your bank walks away with the biggest cut of the transaction, the private digital superhighway that routed your data still demands its own toll.",
+            "search_terms": [
+              "airplane flying through clouds",
+              "stack of plastic cards",
+              "wallet full of banknotes"
+            ]
+          },
+          {
+            "heading": "The Card Network Assessment Fee",
+            "narration": "That toll is formally known as the network assessment fee. While the issuing bank pockets the lion's share through interchange, the card networks—the telecommunications giants running the global switches—take their own guaranteed cut on every single authorization that crosses their wires. On our typical one-hundred-dollar transaction, this assessment looks surprisingly small. Depending on the card brand, tier, and specific schedule, the network fee in the United States generally lands between roughly eleven and fifteen cents. That works out to around a tenth to fifteen hundredths of a single percent. Compared to the two dollars or more going to your bank, eleven cents might sound like pocket change. But for the card networks, sheer volume changes the entire equation. These companies do not process transactions in the thousands or millions; they process hundreds of billions of payments every year across the globe. When you collect a fraction of a penny or a few cents off countless swipes every second of the day, those microscopic cuts snowball into billions of dollars in reliable revenue. Even better for the networks, they take on virtually zero lending risk to earn that money. If you decide to max out your credit card and never pay the monthly bill, the card network does not lose a single cent. That default risk belongs entirely to your issuing bank, which is precisely why the bank claims the largest piece of the merchant fee. The network operates strictly as an information utility. It builds and maintains the high-speed fiber lines, the secure data centers, and the routing logic that keep global commerce moving in real time. It functions as a digital toll road for transaction data, collecting a micro-toll every time a car passes through. With the issuing bank and the network having taken their shares, there is still one more essential player waiting in line for a cut: the payment processor that connected the retailer to this global pipeline in the first place.",
+            "search_terms": [
+              "highway traffic time lapse",
+              "industrial power generators",
+              "modern glass skyscraper"
+            ]
+          },
+          {
+            "heading": "The Payment Processor Slice",
+            "narration": "For facilitating this direct connection and handling the everyday plumbing of the merchant account, the acquiring processor typically keeps between twenty and fifty cents on our hypothetical one-hundred-dollar transaction. That cut might sound modest compared to interchange, but it sustains the technical infrastructure keeping the store plugged into modern commerce. This slice pays for ongoing customer support, point-of-sale hardware leases, and the cloud maintenance powering secure payment gateways. Crucially, processors also carry the operational burden of dispute handling. Whenever a cardholder questions a receipt or files a formal chargeback, the processor orchestrates the messy back-and-forth documentation between the merchant, the card network, and the issuing bank. How a business actually pays this processor markup usually falls into two camps. High-volume retailers often negotiate interchange-plus pricing. With interchange-plus, the business pays the true, wholesale cost of the interchange and network assessment fees, plus an explicitly agreed-upon processing markup—often just a fraction of a percent and a few pennies per swipe. Smaller businesses frequently prefer flat-rate aggregators. These services roll everything into a single blended rate, typically between two point six and three point five percent in the US market. It simplifies bookkeeping, but the processor pockets a wider profit margin whenever customers pay with basic, low-fee debit cards. To make matters even more complicated, many local storefronts purchase their services through Independent Sales Organizations, or ISOs. These third-party reseller agents bundle terminal equipment and merchant accounts, routinely layering their own extra monthly charges and percentage markups on top of baseline processing costs. Yet, even after this final slice of the fee is carved up and the register chimes with an approval checkmark, not a single penny of actual cash has landed in the retailer's bank account.",
+            "search_terms": [
+              "small business owner smiling",
+              "restaurant kitchen cooking",
+              "card reader handheld device"
+            ]
+          },
+          {
+            "heading": "Midnight Clearing and Settlement",
+            "narration": "What happened in those two seconds was merely an authorization, a digital promise. Your issuing bank verified your account, placed a temporary hold on your funds, and generated a unique approval code. But the actual movement of dollars between accounts happens on an entirely different timeline, long after you have walked out the door with your purchase. The second phase of the process begins when the retailer closes up shop for the night. Payment terminals do not route money continuously throughout the day. Instead, they collect every approved transaction into a single digital bundle. At the end of the business day, usually around midnight, the register executes what the industry calls batch settlement. The store's system packages hundreds or thousands of daily authorization records into one master file and transmits it directly to the acquiring processor. During the early morning hours, the clearing phase kicks off behind the scenes. Massive automated clearing networks and central switches step in to reconcile the numbers. Rather than transferring money for millions of individual purchases one by one, the banking system uses net settlement. The networks tally up all the transactions between institutions, cancel out overlapping balances, and determine the single net sum that each issuing bank owes to each acquiring processor. Once those net balances are settled through central reserve accounts, the acquiring bank finally deposits the remaining revenue into the retailer's business checking account, cleanly deducting that roughly two to three percent processing haircut along the way. In the United States, this settlement cycle typically takes anywhere from one to three business days, meaning a purchase made on a Friday night might not turn into liquid capital for the business owner until Tuesday morning. While waiting several days to collect trimmed-down payouts creates constant cash flow challenges for merchants, the true economic impact of this hidden pipeline reaches far deeper into the everyday economy.",
+            "search_terms": [
+              "clock ticking fast motion",
+              "empty retail store interior",
+              "bank teller counting money"
+            ]
+          },
+          {
+            "heading": "The Invisible Cost on Everyday Prices",
+            "narration": "For brick-and-mortar stores across the United States, processing fees quietly rank among their highest operating expenses, often trailing only labor and rent. Because merchants cannot absorb a two to three percent tax on every single sale without destroying their profit margins, they typically adjust their retail prices upward across the board. That means the $100 item on the shelf has been artificially inflated to cover the unseen cost of electronic payments. Interestingly, this creates an unequal economic reality for cash-paying customers. A consumer who walks in with paper currency pays that exact same inflated price, yet they receive none of the valuable airline miles, cash back, or fraud protection benefits funded by those very fees. To fight back against these relentless charges, a growing number of businesses now implement direct surcharges on credit card purchases or use dual pricing models, offering a lower cash price right next to the standard card rate. Understanding this invisible retail markup shows why tapping your plastic always carries a hidden price tag. This intricate web of invisible costs ultimately powers a system built entirely on speed and convenience.",
+            "search_terms": [
+              "supermarket price tags shelf",
+              "gas station fuel pump",
+              "hand handing cash coins"
+            ]
+          },
+          {
+            "heading": "The Price of Convenience",
+            "narration": "Think about what actually happens in the time it takes to blink. A single tap of your card bridges a massive gap between five distinct financial players, from the point of sale hardware right up to the issuing bank's server. We have taken high risk unsecured lending and turned it into an entirely frictionless daily habit, engineered to feel effortless. But behind that smooth experience sits a complex web of costs. On average in the United States, roughly two to three percent of every retail purchase quietly leaks out to fund this network. Most of that bite goes to your card's issuing bank as interchange, which helps bankroll those travel perks and cash back rewards in your wallet. The card networks take their toll for operating the digital highway, and the payment processor takes a slice for handling the tech. Because merchants have to absorb these expenses, everyday shelf prices climb upward for everyone, meaning cash buyers and rewards chasers alike are paying a hidden markup. Understanding how this fee gets carved up changes how you look at every transaction, revealing the true cost of paying with plastic instead of paper. If you enjoyed this breakdown of the systems running behind the scenes, subscribe to Smart Money Minute for more looks at how everyday things work and what they really cost.",
+            "search_terms": [
+              "person tapping card turnstile",
+              "city pedestrian crosswalk",
+              "piggy bank coins dropping"
+            ]
+          }
+        ]
+      }
     }
   },
   "stats": {
