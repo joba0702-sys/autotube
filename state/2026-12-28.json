@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-28",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Know to Stop (And Why Stations Make Just $0.07/Gal)",
+        "hook": "Ever wonder how a gas nozzle instantly clicks off before overflowing, and who actually keeps your $50?",
+        "angle": "Explains the purely mechanical Venturi tube sensor inside the nozzle, followed by the breakdown showing retailers keep under 10 cents net profit per gallon."
+      },
+      "day": "2026-12-28-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Vending Machines Detect Fakes (And Why a $3 Red Bull Costs $1.42)",
+        "hook": "Insert a crumpled dollar and the machine spits it back. Here is the optical sensor scanning your cash.",
+        "angle": "Details the photocell arrays and magnetic head inside bill validators, then breaks down route restocking costs and typical 50% margins."
+      },
+      "day": "2026-12-28-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Touchless Car Washes Work (And Why Water Costs Owners $0.21)",
+        "hook": "Touchless car washes blast 1,200 PSI of water, but owners pay barely 20 cents per wash.",
+        "angle": "Unpacks the laser profiling arch and water reclamation filtration system, showing why an $18 wash delivers over 65% gross margins."
+      },
+      "day": "2026-12-28-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Ice Vending Machines Work (And Turn $0.12 Water Into $3.50)",
+        "hook": "Those roadside ice huts don't get deliveries. They freeze municipal water for 12 cents a bag.",
+        "angle": "Walks through the automated commercial auger and internal bagging mechanism, revealing the true power, water, and lease overhead versus retail price."
+      },
+      "day": "2026-12-28-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "What Really Happens When You Tap to Pay: The Hidden Journey of a $100 Swipe",
+        "hook": "The instant your card beeps, your data splits across five financial giants in under two seconds—taking a cut at every stop.",
+        "angle": "Chapters explore the hardware mechanics of near-field communication (NFC) chips, the split-second transmission across merchant gateways and card networks like Visa, a granular ledger breakdown of who pockets the $2.70 processing fee on a $100 purchase, and why card networks operate at near 80% gross profit margins."
+      },
+      "day": "2026-12-28-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
