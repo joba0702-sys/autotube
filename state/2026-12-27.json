@@ -11,7 +11,75 @@
         "hook": "That click when your gas tank is full isn't digital—and the station barely made seven cents on it.",
         "angle": "Explains the purely mechanical Venturi effect tube inside nozzle valves that prevents fuel overflow, then breaks down how gas stations make virtually zero profit on fuel itself compared to inside convenience sales."
       },
-      "day": "2026-12-27-s1"
+      "day": "2026-12-27-s1",
+      "script": {
+        "title": "How Gas Pumps Actually Click Off (And Why Fuel Makes No Profit)",
+        "description": "Gas pump nozzles shut off using pure mechanical physics, not digital sensors. Plus, discover why gas stations make barely seven cents per gallon on fuel.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howthingswork",
+          "#engineering",
+          "#money",
+          "#business"
+        ],
+        "lines": [
+          "That gas pump click isn't digital at all.",
+          "Inside the nozzle tip is a tiny sensing tube.",
+          "Flowing fuel creates a vacuum via the Venturi effect, constantly sucking in air.",
+          "Once gas rises and blocks that hole, the vacuum triggers a mechanical valve that snaps the handle shut.",
+          "No computers, no sensors—just pure physics preventing an overflow.",
+          "And after pumping fifteen gallons, the station owner pocketed roughly a dollar.",
+          "Average US fuel margins are only about seven cents per gallon, so they rely on snacks inside to survive.",
+          "Follow to learn how the everyday world actually works."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "fueling car close up",
+          "gas station convenience store"
+        ],
+        "steps": [
+          "Air enters nozzle",
+          "Rising fuel blocks tube",
+          "Mechanical valve snaps"
+        ],
+        "price": {
+          "label": "Station profit per gallon roughly",
+          "value": 0.07,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-27-s1/short.mp4",
+        "title": "How Gas Pumps Actually Click Off (And Why Fuel Makes No Profit)",
+        "description": "Gas pump nozzles shut off using pure mechanical physics, not digital sensors. Plus, discover why gas stations make barely seven cents per gallon on fuel.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howthingswork",
+          "#engineering",
+          "#money",
+          "#business"
+        ],
+        "script": [
+          "That gas pump click isn't digital at all.",
+          "Inside the nozzle tip is a tiny sensing tube.",
+          "Flowing fuel creates a vacuum via the Venturi effect, constantly sucking in air.",
+          "Once gas rises and blocks that hole, the vacuum triggers a mechanical valve that snaps the handle shut.",
+          "No computers, no sensors—just pure physics preventing an overflow.",
+          "And after pumping fifteen gallons, the station owner pocketed roughly a dollar.",
+          "Average US fuel margins are only about seven cents per gallon, so they rely on snacks inside to survive.",
+          "Follow to learn how the everyday world actually works."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "vi7_H_64ufU",
+          "url": "https://youtube.com/shorts/vi7_H_64ufU"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
