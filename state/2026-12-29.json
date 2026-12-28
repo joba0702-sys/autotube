@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-29",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Know When to Stop (And Their $0.07 Profit)",
+        "hook": "Every time you fill your gas tank, the station only pockets about seven cents. Here is how it works.",
+        "angle": "Explains the mechanical Venturi tube inside the nozzle that clicks off fuel flow using air pressure without any electronics, followed by a breakdown of gas station retail margins versus convenience store profits."
+      },
+      "day": "2026-12-29-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How ATMs Count 5 Bills Per Second (And Split the $3 Fee)",
+        "hook": "An ATM can count five bills a second without jamming, but who actually pockets your three-dollar fee?",
+        "angle": "Shows how optical sensors and high-speed friction rollers detect bill thickness to prevent double-dispensing, alongside the exact revenue split between the independent operator, bank, and transaction network."
+      },
+      "day": "2026-12-29-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Hotel Key Cards Work (And Why They Cost Just $0.15)",
+        "hook": "That plastic hotel room key costs fifteen cents to make, but gets reprogrammed thousands of times. Here is how.",
+        "angle": "Breaks down the passive RFID copper induction loop that temporarily powers up from the door lock's radio field, along with the replacement costs and magnetic stripe phase-out economics."
+      },
+      "day": "2026-12-29-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Airplane Toilets Flush at 90 MPH (And Cost $10,000)",
+        "hook": "Airplane toilets do not use water—they use a ninety-mile-per-hour vacuum that costs ten grand to repair.",
+        "angle": "Demystifies the differential atmospheric pressure valve that sucks waste into holding tanks at cruising altitude, detailing the heavy airline maintenance costs required to de-scale the vacuum lines."
+      },
+      "day": "2026-12-29-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a $100 Credit Card Swipe Moves in 2 Seconds (And Who Takes $3)",
+        "hook": "When you tap your credit card at checkout, your data races through four financial institutions across the country in under two seconds—and each takes a cut of your purchase.",
+        "angle": "Chapters cover the physical mechanics of NFC chip data transfer, the encrypted telecommunication path across undersea cables to the card networks (Visa/Mastercard), and the automated fraud-scoring algorithms running in milliseconds. The video then deconstructs the exact breakdown of the standard 3% interchange fee between the issuing bank, payment processor, card network, and terminal maker."
+      },
+      "day": "2026-12-29-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
