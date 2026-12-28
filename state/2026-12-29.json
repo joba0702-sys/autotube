@@ -7,7 +7,75 @@
         "hook": "Every time you fill your gas tank, the station only pockets about seven cents. Here is how it works.",
         "angle": "Explains the mechanical Venturi tube inside the nozzle that clicks off fuel flow using air pressure without any electronics, followed by a breakdown of gas station retail margins versus convenience store profits."
       },
-      "day": "2026-12-29-s1"
+      "day": "2026-12-29-s1",
+      "script": {
+        "title": "How Gas Pumps Shut Off (And Why They Make Only $0.07)",
+        "description": "Gas pump nozzles use clever mechanical physics called the Venturi effect to stop fuel overflow without a single electronic sensor. Meanwhile, fuel retailers make almost nothing on the gas itself. Here is where the real money goes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#gasstation",
+          "#engineering"
+        ],
+        "lines": [
+          "Gas stations only pocket about seven cents per gallon.",
+          "And that automatic click when your tank is full?",
+          "It uses zero electronics—just pure physics.",
+          "Fuel rushing past creates a vacuum through a tiny pipe called a Venturi tube.",
+          "When rising gas covers the opening, air stops flowing, triggering a mechanical spring that snaps the valve shut.",
+          "While owners make roughly five to ten cents a gallon after card fees and taxes, inside sales are where they survive.",
+          "Bottled water and snacks drive over seventy percent of their actual profits.",
+          "Follow to learn what everyday things actually cost."
+        ],
+        "search_terms": [
+          "gas pump nozzle",
+          "fueling car gas",
+          "gas station convenience store"
+        ],
+        "steps": [
+          "Air flows through tube",
+          "Gas covers intake hole",
+          "Spring snaps valve shut"
+        ],
+        "price": {
+          "label": "Retail net profit per gallon",
+          "value": 0.07,
+          "prefix": "$",
+          "suffix": "/gal"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-29-s1/short.mp4",
+        "title": "How Gas Pumps Shut Off (And Why They Make Only $0.07)",
+        "description": "Gas pump nozzles use clever mechanical physics called the Venturi effect to stop fuel overflow without a single electronic sensor. Meanwhile, fuel retailers make almost nothing on the gas itself. Here is where the real money goes.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#gasstation",
+          "#engineering"
+        ],
+        "script": [
+          "Gas stations only pocket about seven cents per gallon.",
+          "And that automatic click when your tank is full?",
+          "It uses zero electronics—just pure physics.",
+          "Fuel rushing past creates a vacuum through a tiny pipe called a Venturi tube.",
+          "When rising gas covers the opening, air stops flowing, triggering a mechanical spring that snaps the valve shut.",
+          "While owners make roughly five to ten cents a gallon after card fees and taxes, inside sales are where they survive.",
+          "Bottled water and snacks drive over seventy percent of their actual profits.",
+          "Follow to learn what everyday things actually cost."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "5ymB6D4LscM",
+          "url": "https://youtube.com/shorts/5ymB6D4LscM"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
