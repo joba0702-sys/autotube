@@ -115,5 +115,106 @@
   "errors": [
     "short: Telegram sendMessage failed: Unauthorized",
     "report: Telegram sendMessage failed: Unauthorized"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 12094,
+      "video_count": 116,
+      "videos": [
+        {
+          "id": "qRc4sWXluCY",
+          "title": "How Gas Pumps Actually Stop (And Station Profits) #shorts",
+          "views": 28,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-27T23:39:35Z"
+        },
+        {
+          "id": "Q3Zy8nr1hEs",
+          "title": "The Secret Economics of Touchless Car Washes #shorts",
+          "views": 76,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-27T18:55:45Z"
+        },
+        {
+          "id": "vi7_H_64ufU",
+          "title": "How Gas Pumps Actually Click Off (And Why Fuel Makes No Profit) #shorts",
+          "views": 30,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-27T17:20:20Z"
+        },
+        {
+          "id": "zDFHTm-BG1A",
+          "title": "How ATMs Never Miscount Cash and Who Keeps the Fees #shorts",
+          "views": 41,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-26T20:44:43Z"
+        },
+        {
+          "id": "VND65bAnBNk",
+          "title": "How E-ZPass Charges You at 70 MPH #shorts",
+          "views": 48,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-26T18:46:49Z"
+        },
+        {
+          "id": "45MitY3lEys",
+          "title": "The Hidden Economics of Touchless Car Washes #shorts",
+          "views": 51,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-26T16:51:28Z"
+        },
+        {
+          "id": "7R7cSXaz2Jg",
+          "title": "What a $14,000 Fire Hydrant Really Costs Your Town #shorts",
+          "views": 15,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-26T10:46:47Z"
+        },
+        {
+          "id": "iGD_7Uy5eqM",
+          "title": "Why Arcade Claw Machines Never Grip Your Toy #shorts",
+          "views": 52,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T23:53:02Z"
+        },
+        {
+          "id": "0Mh9jQDo9Qw",
+          "title": "How E-ZPass Scans at 70 MPH (And What It Costs) #shorts",
+          "views": 35,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T19:42:00Z"
+        },
+        {
+          "id": "A8bBgPaWuNY",
+          "title": "The Hidden Money Behind Outdoor Ice Vending Machines #shorts",
+          "views": 30,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-25T17:34:15Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "Q3Zy8nr1hEs",
+      "title": "The Secret Economics of Touchless Car Washes #shorts",
+      "views": 76,
+      "likes": 0,
+      "comments": 0,
+      "published": "2026-12-27T18:55:45Z"
+    }
+  }
 }
