@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-30",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Touchless Car Washes Work (And Why Soap Costs $0.18)",
+        "hook": "You pay $15 for a touchless car wash, but the actual water and soap cost under twenty cents.",
+        "angle": "Explains how optical contouring sensors and high-pressure chemical dosing clean vehicles without brushes. Breaks down utility recycling systems and the massive 75% gross profit margins on premium wash tiers."
+      },
+      "day": "2026-12-30-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How DC Fast Chargers Work (And Why 1 Stall Costs $150,000)",
+        "hook": "Plugging in takes twenty minutes, but installing just one commercial fast charger costs up to $150,000.",
+        "angle": "Covers high-voltage AC-to-DC liquid-cooled grid transformers and power electronics under the hood. Explains commercial utility demand charges that cause most charging stations to lose money on single charges."
+      },
+      "day": "2026-12-30-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Highway Toll Gantries Work (And Bill You in 0.02 Seconds)",
+        "hook": "Driving under an overhead toll gantry triggers three cameras and charges you before you even blink.",
+        "angle": "Breaks down 915 MHz RFID transponder ping rates, axle-counting laser scanners, and automated optical character recognition. Details how private highway concessionaires turn these rapid transactions into $1.2 million per mile annually."
+      },
+      "day": "2026-12-30-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Gas Pumps Blend Fuel (And Why Stations Make Just $0.07/Gal)",
+        "hook": "Gas stations do not store mid-grade fuel underground—they blend it live while earning barely seven cents a gallon.",
+        "angle": "Examines mechanical proportional valves that mix regular and premium fuel inside the pump housing right before delivery. Explains interchange fees, underground tank upkeep, and why convenience store retail subsidizes the low-margin gas."
+      },
+      "day": "2026-12-30-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The Invisible 3-Second Journey of a Card Swipe (And Who Takes the 2.9%)",
+        "hook": "Every time you tap your card at a register, your payment bounces through five separate corporations in under three seconds.",
+        "angle": "This video walks step-by-step through a $100 checkout transaction, starting with encrypted token generation at POS hardware. Chapters cover the clearing journey between merchant acquirers, Visa/Mastercard transaction networks, and issuing banks, detailing exactly how the 2.9% swipe fee is split. Later sections explore automated fraud screening algorithms operating in 200 milliseconds and the high-stakes financial mechanics of the chargeback system."
+      },
+      "day": "2026-12-30-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
