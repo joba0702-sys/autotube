@@ -161,7 +161,73 @@
         "hook": "That plastic hotel room key costs fifteen cents to make, but gets reprogrammed thousands of times. Here is how.",
         "angle": "Breaks down the passive RFID copper induction loop that temporarily powers up from the door lock's radio field, along with the replacement costs and magnetic stripe phase-out economics."
       },
-      "day": "2026-12-29-s3"
+      "day": "2026-12-29-s3",
+      "script": {
+        "title": "Why Hotels Do Not Care If You Keep Your Key Card",
+        "description": "Discover how passive RFID technology powers hotel room keys without a battery using electromagnetic induction. See why switching from magnetic stripes saved hotels thousands and dropped card costs to fifteen cents.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#technology",
+          "#money"
+        ],
+        "lines": [
+          "That plastic hotel key costs fifteen cents to make.",
+          "Inside, there is no battery—just a tiny chip wired to a copper antenna.",
+          "When you tap, the lock's electromagnetic field generates a tiny current that powers the card instantly.",
+          "The chip beams back an encrypted room token, unlocking the door.",
+          "Hotels ditched magnetic stripes because smartphone magnets kept erasing them in guests' pockets.",
+          "Modern RFID cards cost hotels roughly fifteen cents each, so losing one costs nothing.",
+          "Follow to uncover the real cost behind everyday things."
+        ],
+        "search_terms": [
+          "hotel key card",
+          "rfid door lock",
+          "copper antenna chip"
+        ],
+        "steps": [
+          "Lock transmits field",
+          "Antenna powers chip",
+          "Encrypted code sent"
+        ],
+        "price": {
+          "label": "One RFID key card costs",
+          "value": 0.15,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-29-s3/short.mp4",
+        "title": "Why Hotels Do Not Care If You Keep Your Key Card",
+        "description": "Discover how passive RFID technology powers hotel room keys without a battery using electromagnetic induction. See why switching from magnetic stripes saved hotels thousands and dropped card costs to fifteen cents.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#engineering",
+          "#technology",
+          "#money"
+        ],
+        "script": [
+          "That plastic hotel key costs fifteen cents to make.",
+          "Inside, there is no battery—just a tiny chip wired to a copper antenna.",
+          "When you tap, the lock's electromagnetic field generates a tiny current that powers the card instantly.",
+          "The chip beams back an encrypted room token, unlocking the door.",
+          "Hotels ditched magnetic stripes because smartphone magnets kept erasing them in guests' pockets.",
+          "Modern RFID cards cost hotels roughly fifteen cents each, so losing one costs nothing.",
+          "Follow to uncover the real cost behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "aWDGe2iq6PI",
+          "url": "https://youtube.com/shorts/aWDGe2iq6PI"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
