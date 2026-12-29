@@ -369,5 +369,106 @@
     "short: Telegram sendMessage failed: Unauthorized",
     "long: No module named 'PIL'",
     "report: Telegram sendMessage failed: Unauthorized"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 12153,
+      "video_count": 119,
+      "videos": [
+        {
+          "id": "aWDGe2iq6PI",
+          "title": "Why Hotels Do Not Care If You Keep Your Key Card #shorts",
+          "views": 13,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-29T02:58:32Z"
+        },
+        {
+          "id": "cANd7pPSzLI",
+          "title": "How ATMs Count Cash Instantly (And Split Your $3 Fee) #shorts",
+          "views": 15,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-29T00:57:20Z"
+        },
+        {
+          "id": "5ymB6D4LscM",
+          "title": "How Gas Pumps Shut Off (And Why They Make Only $0.07) #shorts",
+          "views": 30,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-28T23:44:41Z"
+        },
+        {
+          "id": "qRc4sWXluCY",
+          "title": "How Gas Pumps Actually Stop (And Station Profits) #shorts",
+          "views": 26,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-27T23:39:35Z"
+        },
+        {
+          "id": "Q3Zy8nr1hEs",
+          "title": "The Secret Economics of Touchless Car Washes #shorts",
+          "views": 157,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-27T18:55:45Z"
+        },
+        {
+          "id": "vi7_H_64ufU",
+          "title": "How Gas Pumps Actually Click Off (And Why Fuel Makes No Profit) #shorts",
+          "views": 34,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-27T17:20:20Z"
+        },
+        {
+          "id": "zDFHTm-BG1A",
+          "title": "How ATMs Never Miscount Cash and Who Keeps the Fees #shorts",
+          "views": 43,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-26T20:44:43Z"
+        },
+        {
+          "id": "VND65bAnBNk",
+          "title": "How E-ZPass Charges You at 70 MPH #shorts",
+          "views": 50,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-26T18:46:49Z"
+        },
+        {
+          "id": "45MitY3lEys",
+          "title": "The Hidden Economics of Touchless Car Washes #shorts",
+          "views": 57,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-26T16:51:28Z"
+        },
+        {
+          "id": "7R7cSXaz2Jg",
+          "title": "What a $14,000 Fire Hydrant Really Costs Your Town #shorts",
+          "views": 15,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-26T10:46:47Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "Q3Zy8nr1hEs",
+      "title": "The Secret Economics of Touchless Car Washes #shorts",
+      "views": 157,
+      "likes": 0,
+      "comments": 0,
+      "published": "2026-12-27T18:55:45Z"
+    }
+  }
 }
