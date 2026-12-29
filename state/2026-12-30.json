@@ -7,7 +7,73 @@
         "hook": "You pay $15 for a touchless car wash, but the actual water and soap cost under twenty cents.",
         "angle": "Explains how optical contouring sensors and high-pressure chemical dosing clean vehicles without brushes. Breaks down utility recycling systems and the massive 75% gross profit margins on premium wash tiers."
       },
-      "day": "2026-12-30-s1"
+      "day": "2026-12-30-s1",
+      "script": {
+        "title": "The $0.18 Secret Behind Touchless Car Washes",
+        "description": "Touchless car washes charge $15, but the soap and water cost less than a dollar per vehicle. Discover how optical contouring and high-pressure chemical reactions replace brushes while yielding massive profit margins.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#carwash",
+          "#touchlesscarwash",
+          "#engineering",
+          "#economics",
+          "#shorts"
+        ],
+        "lines": [
+          "You pay fifteen dollars, but the chemicals cost eighteen cents.",
+          "Touchless washes start with optical sensors mapping your car's exact shape.",
+          "Robotic nozzles blast low-pH acid to strip road film, followed by high-pH soap to dissolve oils.",
+          "Water jets spray at twelve hundred PSI, while underground reclaim tanks filter and reuse roughly seventy percent of the runoff.",
+          "Between recycled water and bulk chemical dosing, the total consumables cost under one dollar per wash.",
+          "That leaves premium wash packages clearing gross profit margins near seventy-five percent.",
+          "Follow to see the real money behind everyday businesses."
+        ],
+        "search_terms": [
+          "touchless car wash",
+          "car wash spray nozzle",
+          "water reclaim tank"
+        ],
+        "steps": [
+          "Sensors map vehicle",
+          "Chemicals dissolve grime",
+          "High pressure rinse"
+        ],
+        "price": {
+          "label": "Chemical cost per wash",
+          "value": 0.18,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-30-s1/short.mp4",
+        "title": "The $0.18 Secret Behind Touchless Car Washes",
+        "description": "Touchless car washes charge $15, but the soap and water cost less than a dollar per vehicle. Discover how optical contouring and high-pressure chemical reactions replace brushes while yielding massive profit margins.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#carwash",
+          "#touchlesscarwash",
+          "#engineering",
+          "#economics",
+          "#shorts"
+        ],
+        "script": [
+          "You pay fifteen dollars, but the chemicals cost eighteen cents.",
+          "Touchless washes start with optical sensors mapping your car's exact shape.",
+          "Robotic nozzles blast low-pH acid to strip road film, followed by high-pH soap to dissolve oils.",
+          "Water jets spray at twelve hundred PSI, while underground reclaim tanks filter and reuse roughly seventy percent of the runoff.",
+          "Between recycled water and bulk chemical dosing, the total consumables cost under one dollar per wash.",
+          "That leaves premium wash packages clearing gross profit margins near seventy-five percent.",
+          "Follow to see the real money behind everyday businesses."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "5aiWfRWZtOQ",
+          "url": "https://youtube.com/shorts/5aiWfRWZtOQ"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
