@@ -83,7 +83,77 @@
         "hook": "An ATM can count five bills a second without jamming, but who actually pockets your three-dollar fee?",
         "angle": "Shows how optical sensors and high-speed friction rollers detect bill thickness to prevent double-dispensing, alongside the exact revenue split between the independent operator, bank, and transaction network."
       },
-      "day": "2026-12-29-s2"
+      "day": "2026-12-29-s2",
+      "script": {
+        "title": "How ATMs Count Cash Instantly (And Split Your $3 Fee)",
+        "description": "Discover how ATMs accurately separate cash at five bills per second using optical thickness sensors. Plus, see the realistic breakdown of who profits from your three-dollar ATM surcharge.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#atm",
+          "#money",
+          "#banking"
+        ],
+        "lines": [
+          "Who actually pockets your three-dollar ATM fee?",
+          "Inside, high-speed friction rollers pull five bills per second.",
+          "Optical sensors flash infrared light through each bill to measure thickness down to a fraction of a millimeter.",
+          "If two bills stick together, the machine diverts them to an internal reject cassette.",
+          "A standalone retail ATM costs about three thousand dollars.",
+          "On a three-dollar surcharge, the card network takes roughly twenty cents.",
+          "The store hosting the machine gets around one dollar.",
+          "The independent ATM operator keeps the remaining dollar eighty.",
+          "Follow to see how everyday cash machines really make money."
+        ],
+        "search_terms": [
+          "atm mechanism inside",
+          "cash dispenser counting",
+          "atm cash withdrawal"
+        ],
+        "steps": [
+          "Rollers pull bill",
+          "Sensors measure thickness",
+          "Doubles get rejected"
+        ],
+        "price": {
+          "label": "A standalone ATM costs about",
+          "value": 3000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-29-s2/short.mp4",
+        "title": "How ATMs Count Cash Instantly (And Split Your $3 Fee)",
+        "description": "Discover how ATMs accurately separate cash at five bills per second using optical thickness sensors. Plus, see the realistic breakdown of who profits from your three-dollar ATM surcharge.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#atm",
+          "#money",
+          "#banking"
+        ],
+        "script": [
+          "Who actually pockets your three-dollar ATM fee?",
+          "Inside, high-speed friction rollers pull five bills per second.",
+          "Optical sensors flash infrared light through each bill to measure thickness down to a fraction of a millimeter.",
+          "If two bills stick together, the machine diverts them to an internal reject cassette.",
+          "A standalone retail ATM costs about three thousand dollars.",
+          "On a three-dollar surcharge, the card network takes roughly twenty cents.",
+          "The store hosting the machine gets around one dollar.",
+          "The independent ATM operator keeps the remaining dollar eighty.",
+          "Follow to see how everyday cash machines really make money."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "cANd7pPSzLI",
+          "url": "https://youtube.com/shorts/cANd7pPSzLI"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
