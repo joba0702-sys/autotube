@@ -235,7 +235,73 @@
         "hook": "Airplane toilets do not use water—they use a ninety-mile-per-hour vacuum that costs ten grand to repair.",
         "angle": "Demystifies the differential atmospheric pressure valve that sucks waste into holding tanks at cruising altitude, detailing the heavy airline maintenance costs required to de-scale the vacuum lines."
       },
-      "day": "2026-12-29-s4"
+      "day": "2026-12-29-s4",
+      "script": {
+        "title": "Why Airplane Toilets Cost $10,000 to Fix",
+        "description": "Airplane toilets do not rely on rushing water; they harness atmospheric pressure differentials to pull waste at ninety miles per hour. Here is how the vacuum system works and why unclogging the pipes costs airlines thousands.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#aviation",
+          "#engineering",
+          "#howitworks",
+          "#travelhacks",
+          "#shorts"
+        ],
+        "lines": [
+          "Airplane toilets don't use water to flush waste.",
+          "Instead, they rely on differential air pressure.",
+          "At cruising altitude, outside air pressure is far lower than inside the cabin.",
+          "Pressing flush opens a valve, sucking waste down Teflon-coated pipes at ninety miles per hour.",
+          "Because calcium and uric acid crystallize inside, airlines must flush lines with harsh acid overnight.",
+          "Clearing or replacing a damaged vacuum assembly costs airlines roughly ten thousand dollars per toilet.",
+          "Follow for more hidden engineering behind everyday travel."
+        ],
+        "search_terms": [
+          "airplane toilet flush",
+          "aircraft vacuum valve",
+          "airplane maintenance hangar"
+        ],
+        "steps": [
+          "Cabin valve opens",
+          "Pressure differential pulls ",
+          "Acid descales lines"
+        ],
+        "price": {
+          "label": "Replacing vacuum lines costs roughly",
+          "value": 10000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-29-s4/short.mp4",
+        "title": "Why Airplane Toilets Cost $10,000 to Fix",
+        "description": "Airplane toilets do not rely on rushing water; they harness atmospheric pressure differentials to pull waste at ninety miles per hour. Here is how the vacuum system works and why unclogging the pipes costs airlines thousands.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#aviation",
+          "#engineering",
+          "#howitworks",
+          "#travelhacks",
+          "#shorts"
+        ],
+        "script": [
+          "Airplane toilets don't use water to flush waste.",
+          "Instead, they rely on differential air pressure.",
+          "At cruising altitude, outside air pressure is far lower than inside the cabin.",
+          "Pressing flush opens a valve, sucking waste down Teflon-coated pipes at ninety miles per hour.",
+          "Because calcium and uric acid crystallize inside, airlines must flush lines with harsh acid overnight.",
+          "Clearing or replacing a damaged vacuum assembly costs airlines roughly ten thousand dollars per toilet.",
+          "Follow for more hidden engineering behind everyday travel."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "dwekf1_tsK8",
+          "url": "https://youtube.com/shorts/dwekf1_tsK8"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
