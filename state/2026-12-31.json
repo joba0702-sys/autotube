@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-31",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Click Off Automatically (And Make Just $0.05/Gal)",
+        "hook": "Ever wonder how the pump knows your tank is full without an electrical sensor? It is pure physics.",
+        "angle": "Explains the mechanical Venturi tube inside the nozzle that cuts off flow using air pressure changes. Then reveals how gas stations barely make five cents per gallon on fuel, relying entirely on convenience store sales."
+      },
+      "day": "2026-12-31-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Tap-to-Pay Sends Data in 0.3 Seconds (And Takes 2.9%)",
+        "hook": "You tap your card and it beeps instantly. Here is what happens in that 300-millisecond window.",
+        "angle": "Breaks down how radio waves power the chip via induction to send dynamic encrypted tokens instead of card numbers. Shows how payment processors, card networks, and banks slice up the standard 2.9% merchant fee."
+      },
+      "day": "2026-12-31-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Drive-Thru Car Washes Filter 80% of Water (And Keep $4.50)",
+        "hook": "That $12 express car wash uses 35 gallons of water, but reuses almost every single drop.",
+        "angle": "Covers the underground hydrocyclone separation tanks and carbon filters that scrub recycled water between washes. Breaks down the unit economics where power and chemistry cost under $2, leaving healthy margins on subscriptions."
+      },
+      "day": "2026-12-31-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Bodega ATMs Store $20,000 (And Pocket a $3.50 Surcharge)",
+        "hook": "That corner store ATM looks basic, but it can clear $1,200 pure profit every single month.",
+        "angle": "Reveals the optical thickness sensors that ensure exact bill counts without double-dispensing cash. Details the low initial $2,500 machine cost and how operators split the $3.50 convenience surcharge with retail landlords."
+      },
+      "day": "2026-12-31-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a Credit Card Swipe Travels the World in 2 Seconds (And Who Takes the 3%)",
+        "hook": "When you buy a $4 latte, your financial data circles the globe, passes 15 fraud models, and pays four middlemen before your receipt prints.",
+        "angle": "This video deconstructs the hidden infrastructure behind modern card payments across four clear chapters. It covers the physical hardware handshake at the terminal, the sub-second routing across Visa and Mastercard fiber networks, the real-time risk-scoring algorithms run by issuing banks, and the exact ledger math dividing the merchant interchange fee."
+      },
+      "day": "2026-12-31-long"
+    }
+  },
+  "errors": [
+    "long: Telegram sendMessage failed: Unauthorized"
+  ]
+}
