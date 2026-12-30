@@ -228,7 +228,75 @@
         "hook": "Gas stations do not store mid-grade fuel underground—they blend it live while earning barely seven cents a gallon.",
         "angle": "Examines mechanical proportional valves that mix regular and premium fuel inside the pump housing right before delivery. Explains interchange fees, underground tank upkeep, and why convenience store retail subsidizes the low-margin gas."
       },
-      "day": "2026-12-30-s4"
+      "day": "2026-12-30-s4",
+      "script": {
+        "title": "The Truth About Mid-Grade Gas and Pump Profits",
+        "description": "Mid-grade fuel doesn't have its own underground storage tank; pumps blend it on demand. Here is the mechanical secret behind fuel dispensers and why stations barely make money selling gas.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#gasstation",
+          "#howthingswork",
+          "#economics",
+          "#cars"
+        ],
+        "lines": [
+          "Gas stations never store mid-grade fuel underground.",
+          "They only bury tanks for regular and premium.",
+          "When you choose mid-grade, a proportional blending valve pulls from both tanks simultaneously.",
+          "The fuels mix right in the dispenser hose before entering your car.",
+          "Installing a modern blending pump costs roughly twenty thousand dollars.",
+          "After card processing fees and environmental compliance, owners net only about seven cents per gallon.",
+          "Cheap fuel is really just bait to sell high-margin snacks inside.",
+          "Follow to learn the real cost of everyday things."
+        ],
+        "search_terms": [
+          "gas pump dispenser",
+          "fuel nozzle pumping",
+          "convenience store snacks"
+        ],
+        "steps": [
+          "Two underground tanks",
+          "Valve blends fuel",
+          "Mixed at nozzle"
+        ],
+        "price": {
+          "label": "Average fuel net profit",
+          "value": 0.07,
+          "prefix": "$",
+          "suffix": "/gal"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-30-s4/short.mp4",
+        "title": "The Truth About Mid-Grade Gas and Pump Profits",
+        "description": "Mid-grade fuel doesn't have its own underground storage tank; pumps blend it on demand. Here is the mechanical secret behind fuel dispensers and why stations barely make money selling gas.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#gasstation",
+          "#howthingswork",
+          "#economics",
+          "#cars"
+        ],
+        "script": [
+          "Gas stations never store mid-grade fuel underground.",
+          "They only bury tanks for regular and premium.",
+          "When you choose mid-grade, a proportional blending valve pulls from both tanks simultaneously.",
+          "The fuels mix right in the dispenser hose before entering your car.",
+          "Installing a modern blending pump costs roughly twenty thousand dollars.",
+          "After card processing fees and environmental compliance, owners net only about seven cents per gallon.",
+          "Cheap fuel is really just bait to sell high-margin snacks inside.",
+          "Follow to learn the real cost of everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "YkyoaZbCbl4",
+          "url": "https://youtube.com/shorts/YkyoaZbCbl4"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
