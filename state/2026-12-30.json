@@ -81,7 +81,75 @@
         "hook": "Plugging in takes twenty minutes, but installing just one commercial fast charger costs up to $150,000.",
         "angle": "Covers high-voltage AC-to-DC liquid-cooled grid transformers and power electronics under the hood. Explains commercial utility demand charges that cause most charging stations to lose money on single charges."
       },
-      "day": "2026-12-30-s2"
+      "day": "2026-12-30-s2",
+      "script": {
+        "title": "Why One EV Fast Charger Costs $150,000",
+        "description": "DC fast chargers can recharge an electric vehicle in twenty minutes, but installing a single stall costs around $150,000. Under the hood, liquid-cooled converters and commercial utility demand charges make the economics brutal. Here is how the technology works and why operators often lose money.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#evcharging",
+          "#infrastructure",
+          "#engineering",
+          "#business"
+        ],
+        "lines": [
+          "Installing one fast charger costs roughly $150,000.",
+          "Unlike slow home chargers, these bypass your car's internal converter entirely.",
+          "A massive curbside cabinet pulls high-voltage grid AC power, converting it instantly into DC.",
+          "Because pushing three hundred kilowatts generates extreme heat, both the cables and internal pins are liquid-cooled.",
+          "But the hardware isn't the biggest cost trap.",
+          "Electric utilities bill operators massive demand charges just for sudden spikes in grid power.",
+          "As a result, many stalls lose money unless constantly occupied.",
+          "Follow for more breakdowns of everyday infrastructure costs."
+        ],
+        "search_terms": [
+          "ev fast charger",
+          "charging station transformer",
+          "liquid cooled cable ev"
+        ],
+        "steps": [
+          "Pull high-voltage AC",
+          "Convert to DC",
+          "Liquid-cool the cable"
+        ],
+        "price": {
+          "label": "Installing one stall costs roughly",
+          "value": 150000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-30-s2/short.mp4",
+        "title": "Why One EV Fast Charger Costs $150,000",
+        "description": "DC fast chargers can recharge an electric vehicle in twenty minutes, but installing a single stall costs around $150,000. Under the hood, liquid-cooled converters and commercial utility demand charges make the economics brutal. Here is how the technology works and why operators often lose money.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#evcharging",
+          "#infrastructure",
+          "#engineering",
+          "#business"
+        ],
+        "script": [
+          "Installing one fast charger costs roughly $150,000.",
+          "Unlike slow home chargers, these bypass your car's internal converter entirely.",
+          "A massive curbside cabinet pulls high-voltage grid AC power, converting it instantly into DC.",
+          "Because pushing three hundred kilowatts generates extreme heat, both the cables and internal pins are liquid-cooled.",
+          "But the hardware isn't the biggest cost trap.",
+          "Electric utilities bill operators massive demand charges just for sudden spikes in grid power.",
+          "As a result, many stalls lose money unless constantly occupied.",
+          "Follow for more breakdowns of everyday infrastructure costs."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "FG1IVMyfXEo",
+          "url": "https://youtube.com/shorts/FG1IVMyfXEo"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
