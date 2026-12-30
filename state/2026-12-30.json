@@ -157,7 +157,70 @@
         "hook": "Driving under an overhead toll gantry triggers three cameras and charges you before you even blink.",
         "angle": "Breaks down 915 MHz RFID transponder ping rates, axle-counting laser scanners, and automated optical character recognition. Details how private highway concessionaires turn these rapid transactions into $1.2 million per mile annually."
       },
-      "day": "2026-12-30-s3"
+      "day": "2026-12-30-s3",
+      "script": {
+        "title": "How Highway Toll Gantries Bill You Instantly",
+        "description": "Overhead toll gantries scan and charge your vehicle in milliseconds without making you tap the brakes. Here is how RFID sensors and optical cameras process your car, plus the massive cash flow these systems generate.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#highways",
+          "#money",
+          "#tech"
+        ],
+        "lines": [
+          "Highway toll gantries bill you in 0.02 seconds.",
+          "Overhead lasers first scan your vehicle's shape and count your axles.",
+          "Simultaneously, an antenna fires a 915-megahertz radio pulse to ping your transponder.",
+          "If you don't have a pass, high-speed cameras snap your license plate for automated character recognition.",
+          "The entire transaction logs before your rear bumper even clears the overhead frame.",
+          "A single gantry costs roughly five hundred thousand dollars to install.",
+          "Yet busy private toll roads can generate about 1.2 million dollars per mile annually.",
+          "Follow to discover the hidden money running everyday tech."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "car driving under toll",
+          "license plate recognition camera"
+        ],
+        "steps": [
+          "Lasers count axles",
+          "RFID pings transponder",
+          "Cameras read plates"
+        ],
+        "price": null
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-30-s3/short.mp4",
+        "title": "How Highway Toll Gantries Bill You Instantly",
+        "description": "Overhead toll gantries scan and charge your vehicle in milliseconds without making you tap the brakes. Here is how RFID sensors and optical cameras process your car, plus the massive cash flow these systems generate.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#highways",
+          "#money",
+          "#tech"
+        ],
+        "script": [
+          "Highway toll gantries bill you in 0.02 seconds.",
+          "Overhead lasers first scan your vehicle's shape and count your axles.",
+          "Simultaneously, an antenna fires a 915-megahertz radio pulse to ping your transponder.",
+          "If you don't have a pass, high-speed cameras snap your license plate for automated character recognition.",
+          "The entire transaction logs before your rear bumper even clears the overhead frame.",
+          "A single gantry costs roughly five hundred thousand dollars to install.",
+          "Yet busy private toll roads can generate about 1.2 million dollars per mile annually.",
+          "Follow to discover the hidden money running everyday tech."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "Ce51-VWSdUs",
+          "url": "https://youtube.com/shorts/Ce51-VWSdUs"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
