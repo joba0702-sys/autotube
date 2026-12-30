@@ -309,5 +309,106 @@
     "short: Telegram sendMessage failed: Unauthorized",
     "long: No module named 'PIL'",
     "report: Telegram sendMessage failed: Unauthorized"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 12310,
+      "video_count": 122,
+      "videos": [
+        {
+          "id": "FG1IVMyfXEo",
+          "title": "Why One EV Fast Charger Costs $150,000 #shorts",
+          "views": 8,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-30T01:17:16Z"
+        },
+        {
+          "id": "5aiWfRWZtOQ",
+          "title": "The $0.18 Secret Behind Touchless Car Washes #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-29T22:39:19Z"
+        },
+        {
+          "id": "dwekf1_tsK8",
+          "title": "Why Airplane Toilets Cost $10,000 to Fix #shorts",
+          "views": 60,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-29T18:32:45Z"
+        },
+        {
+          "id": "aWDGe2iq6PI",
+          "title": "Why Hotels Do Not Care If You Keep Your Key Card #shorts",
+          "views": 14,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-29T02:58:32Z"
+        },
+        {
+          "id": "cANd7pPSzLI",
+          "title": "How ATMs Count Cash Instantly (And Split Your $3 Fee) #shorts",
+          "views": 22,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-29T00:57:20Z"
+        },
+        {
+          "id": "5ymB6D4LscM",
+          "title": "How Gas Pumps Shut Off (And Why They Make Only $0.07) #shorts",
+          "views": 33,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-28T23:44:41Z"
+        },
+        {
+          "id": "qRc4sWXluCY",
+          "title": "How Gas Pumps Actually Stop (And Station Profits) #shorts",
+          "views": 27,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-27T23:39:35Z"
+        },
+        {
+          "id": "Q3Zy8nr1hEs",
+          "title": "The Secret Economics of Touchless Car Washes #shorts",
+          "views": 154,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-27T18:55:45Z"
+        },
+        {
+          "id": "vi7_H_64ufU",
+          "title": "How Gas Pumps Actually Click Off (And Why Fuel Makes No Profit) #shorts",
+          "views": 34,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-27T17:20:20Z"
+        },
+        {
+          "id": "zDFHTm-BG1A",
+          "title": "How ATMs Never Miscount Cash and Who Keeps the Fees #shorts",
+          "views": 42,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-26T20:44:43Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "Q3Zy8nr1hEs",
+      "title": "The Secret Economics of Touchless Car Washes #shorts",
+      "views": 154,
+      "likes": 0,
+      "comments": 0,
+      "published": "2026-12-27T18:55:45Z"
+    }
+  }
 }
