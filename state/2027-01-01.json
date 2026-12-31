@@ -7,7 +7,73 @@
         "hook": "That gas pump knows down to the milliliter what you pumped, yet the station owner makes almost nothing.",
         "angle": "Explains how the pump's mechanical piston pulsers measure fuel volume accurately, and reveals how gas stations rely on inside convenience items carrying 40% margins to survive on 7-cent-per-gallon fuel profits."
       },
-      "day": "2027-01-01-s1"
+      "day": "2027-01-01-s1",
+      "script": {
+        "title": "How Gas Pumps Measure Fuel Down To The Milliliter",
+        "description": "Inside every gas pump is a high-precision flow meter tracking each drop of fuel. Here is how the mechanical pulser works and why station owners only make pennies per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#gasstation",
+          "#howthingswork",
+          "#business",
+          "#engineering"
+        ],
+        "lines": [
+          "Your gas pump measures fuel down to the milliliter.",
+          "Inside the dispenser, flowing gasoline pushes positive displacement pistons.",
+          "Each stroke spins an electronic pulser that converts physical movement into digital gallons.",
+          "Inspectors regularly verify this calibration with certified five-gallon test cans.",
+          "Yet after credit card fees, taxes, and transport, station owners make roughly seven cents per gallon.",
+          "That is why stations rely on convenience store snacks, which carry about forty percent profit margins.",
+          "Follow to see the hidden money behind everyday things."
+        ],
+        "search_terms": [
+          "gas pump nozzle fueling",
+          "flow meter inside pump",
+          "convenience store interior"
+        ],
+        "steps": [
+          "Fuel pushes pistons",
+          "Pulser counts rotation",
+          "Screen displays gallons"
+        ],
+        "price": {
+          "label": "Average station fuel profit roughly",
+          "value": 0.07,
+          "prefix": "$",
+          "suffix": "/gal"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2027-01-01-s1/short.mp4",
+        "title": "How Gas Pumps Measure Fuel Down To The Milliliter",
+        "description": "Inside every gas pump is a high-precision flow meter tracking each drop of fuel. Here is how the mechanical pulser works and why station owners only make pennies per gallon.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#gasstation",
+          "#howthingswork",
+          "#business",
+          "#engineering"
+        ],
+        "script": [
+          "Your gas pump measures fuel down to the milliliter.",
+          "Inside the dispenser, flowing gasoline pushes positive displacement pistons.",
+          "Each stroke spins an electronic pulser that converts physical movement into digital gallons.",
+          "Inspectors regularly verify this calibration with certified five-gallon test cans.",
+          "Yet after credit card fees, taxes, and transport, station owners make roughly seven cents per gallon.",
+          "That is why stations rely on convenience store snacks, which carry about forty percent profit margins.",
+          "Follow to see the hidden money behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "FVC4kt74eEQ",
+          "url": "https://youtube.com/shorts/FVC4kt74eEQ"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
