@@ -235,7 +235,75 @@
         "hook": "That corner store ATM looks basic, but it can clear $1,200 pure profit every single month.",
         "angle": "Reveals the optical thickness sensors that ensure exact bill counts without double-dispensing cash. Details the low initial $2,500 machine cost and how operators split the $3.50 convenience surcharge with retail landlords."
       },
-      "day": "2026-12-31-s4"
+      "day": "2026-12-31-s4",
+      "script": {
+        "title": "The Secret Money Inside Bodega ATMs",
+        "description": "Corner store ATMs look outdated, but they rely on high-precision optical sensors to dispense exact cash. Here is the hidden tech inside and how operators split that $3.50 fee.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#business",
+          "#tech"
+        ],
+        "lines": [
+          "That basic bodega ATM clears twelve hundred dollars a month.",
+          "Inside, a reinforced safe holds up to twenty thousand dollars in cash.",
+          "When you withdraw money, rubber rollers pull a single bill past an optical sensor.",
+          "It measures the paper's physical thickness down to a fraction of a millimeter to prevent dispensing two notes.",
+          "A brand-new machine only costs an operator about twenty-five hundred dollars.",
+          "Every swipe triggers roughly a three-fifty surcharge, usually split fifty-fifty between the operator and the store owner.",
+          "With just ten daily transactions, that quiet box pays for itself in months.",
+          "Follow to see what everyday machines really earn."
+        ],
+        "search_terms": [
+          "atm cash dispenser",
+          "counting paper money",
+          "corner store interior"
+        ],
+        "steps": [
+          "Rollers grab bill",
+          "Sensor checks thickness",
+          "Cash tray opens"
+        ],
+        "price": {
+          "label": "New ATM machine costs about",
+          "value": 2500.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-31-s4/short.mp4",
+        "title": "The Secret Money Inside Bodega ATMs",
+        "description": "Corner store ATMs look outdated, but they rely on high-precision optical sensors to dispense exact cash. Here is the hidden tech inside and how operators split that $3.50 fee.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#howitworks",
+          "#money",
+          "#business",
+          "#tech"
+        ],
+        "script": [
+          "That basic bodega ATM clears twelve hundred dollars a month.",
+          "Inside, a reinforced safe holds up to twenty thousand dollars in cash.",
+          "When you withdraw money, rubber rollers pull a single bill past an optical sensor.",
+          "It measures the paper's physical thickness down to a fraction of a millimeter to prevent dispensing two notes.",
+          "A brand-new machine only costs an operator about twenty-five hundred dollars.",
+          "Every swipe triggers roughly a three-fifty surcharge, usually split fifty-fifty between the operator and the store owner.",
+          "With just ten daily transactions, that quiet box pays for itself in months.",
+          "Follow to see what everyday machines really earn."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "IF4WcK3HeYk",
+          "url": "https://youtube.com/shorts/IF4WcK3HeYk"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "long": {
       "chosen": {
