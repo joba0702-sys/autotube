@@ -181,5 +181,106 @@
   "errors": [
     "long: Telegram sendMessage failed: Unauthorized",
     "report: Telegram sendMessage failed: Unauthorized"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 12358,
+      "video_count": 126,
+      "videos": [
+        {
+          "id": "ws7t0d45zHM",
+          "title": "What Really Happens in a 0.3-Second Card Tap #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-31T00:59:09Z"
+        },
+        {
+          "id": "48pEkWZdW_0",
+          "title": "How Gas Pumps Click Off (And Their Tiny Profits) #shorts",
+          "views": 12,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-30T22:48:07Z"
+        },
+        {
+          "id": "YkyoaZbCbl4",
+          "title": "The Truth About Mid-Grade Gas and Pump Profits #shorts",
+          "views": 32,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-30T20:38:59Z"
+        },
+        {
+          "id": "Ce51-VWSdUs",
+          "title": "How Highway Toll Gantries Bill You Instantly #shorts",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-30T18:30:16Z"
+        },
+        {
+          "id": "FG1IVMyfXEo",
+          "title": "Why One EV Fast Charger Costs $150,000 #shorts",
+          "views": 16,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-30T01:17:16Z"
+        },
+        {
+          "id": "5aiWfRWZtOQ",
+          "title": "The $0.18 Secret Behind Touchless Car Washes #shorts",
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-29T22:39:19Z"
+        },
+        {
+          "id": "dwekf1_tsK8",
+          "title": "Why Airplane Toilets Cost $10,000 to Fix #shorts",
+          "views": 62,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-29T18:32:45Z"
+        },
+        {
+          "id": "aWDGe2iq6PI",
+          "title": "Why Hotels Do Not Care If You Keep Your Key Card #shorts",
+          "views": 14,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-29T02:58:32Z"
+        },
+        {
+          "id": "cANd7pPSzLI",
+          "title": "How ATMs Count Cash Instantly (And Split Your $3 Fee) #shorts",
+          "views": 22,
+          "likes": 1,
+          "comments": 0,
+          "published": "2026-12-29T00:57:20Z"
+        },
+        {
+          "id": "5ymB6D4LscM",
+          "title": "How Gas Pumps Shut Off (And Why They Make Only $0.07) #shorts",
+          "views": 35,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-28T23:44:41Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "dwekf1_tsK8",
+      "title": "Why Airplane Toilets Cost $10,000 to Fix #shorts",
+      "views": 62,
+      "likes": 0,
+      "comments": 0,
+      "published": "2026-12-29T18:32:45Z"
+    }
+  }
 }
