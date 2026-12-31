@@ -159,7 +159,75 @@
         "hook": "That $12 express car wash uses 35 gallons of water, but reuses almost every single drop.",
         "angle": "Covers the underground hydrocyclone separation tanks and carbon filters that scrub recycled water between washes. Breaks down the unit economics where power and chemistry cost under $2, leaving healthy margins on subscriptions."
       },
-      "day": "2026-12-31-s3"
+      "day": "2026-12-31-s3",
+      "script": {
+        "title": "How Car Washes Reuse 80% of Their Water",
+        "description": "Express car washes use hydrocyclones and underground tanks to reclaim up to 80% of their water. Here is the engineering behind water reclamation and the unit economics behind the wash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#business",
+          "#carwash",
+          "#economics"
+        ],
+        "lines": [
+          "That twelve-dollar car wash reuses almost every drop.",
+          "Dirty runoff drains into underground tanks where heavy grit settles.",
+          "Spinning hydrocyclones sling out fine dirt before carbon filters scrub the water clean.",
+          "Up to eighty percent gets pumped right back into the sprayers.",
+          "Only the final rinse uses roughly five gallons of fresh tap water.",
+          "Between power, chemistry, and municipal water, each wash costs the owner about two dollars.",
+          "On a twelve-dollar basic wash, they keep roughly four to five dollars in pure margin.",
+          "Follow to see what everyday businesses actually cost behind the scenes."
+        ],
+        "search_terms": [
+          "automatic car wash",
+          "industrial water filter",
+          "car wash spinning brushes"
+        ],
+        "steps": [
+          "Grit settles underground",
+          "Hydrocyclones spin out dirt",
+          "Carbon filters scrub water"
+        ],
+        "price": {
+          "label": "Operating cost per wash",
+          "value": 2.0,
+          "prefix": "$",
+          "suffix": "/car"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-31-s3/short.mp4",
+        "title": "How Car Washes Reuse 80% of Their Water",
+        "description": "Express car washes use hydrocyclones and underground tanks to reclaim up to 80% of their water. Here is the engineering behind water reclamation and the unit economics behind the wash.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#business",
+          "#carwash",
+          "#economics"
+        ],
+        "script": [
+          "That twelve-dollar car wash reuses almost every drop.",
+          "Dirty runoff drains into underground tanks where heavy grit settles.",
+          "Spinning hydrocyclones sling out fine dirt before carbon filters scrub the water clean.",
+          "Up to eighty percent gets pumped right back into the sprayers.",
+          "Only the final rinse uses roughly five gallons of fresh tap water.",
+          "Between power, chemistry, and municipal water, each wash costs the owner about two dollars.",
+          "On a twelve-dollar basic wash, they keep roughly four to five dollars in pure margin.",
+          "Follow to see what everyday businesses actually cost behind the scenes."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "73lT_1oSq1o",
+          "url": "https://youtube.com/shorts/73lT_1oSq1o"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
