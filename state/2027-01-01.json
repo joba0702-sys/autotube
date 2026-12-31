@@ -1,0 +1,48 @@
+{
+  "day": "2027-01-01",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Measure Fuel (And Why Stations Make Just $0.07/Gal)",
+        "hook": "That gas pump knows down to the milliliter what you pumped, yet the station owner makes almost nothing.",
+        "angle": "Explains how the pump's mechanical piston pulsers measure fuel volume accurately, and reveals how gas stations rely on inside convenience items carrying 40% margins to survive on 7-cent-per-gallon fuel profits."
+      },
+      "day": "2027-01-01-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Touchless Car Washes Work (And Why Margins Hit 78%)",
+        "hook": "You pay $15 for a four-minute blast of soap, but the actual chemical cost is barely 80 cents.",
+        "angle": "Breaks down the high-pressure oscillating nozzles and water reclaim tanks that lower utility bills, allowing owners to clear up to 78% gross margin on premium cycle washes."
+      },
+      "day": "2027-01-01-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Highway Toll Transponders Work (And Where Your $3.50 Goes)",
+        "hook": "You cruise past an overhead toll gantry at 70 mph, triggering an invisible transaction within 12 milliseconds.",
+        "angle": "Details how 915 MHz RFID transponders communicate with overhead sensors and how toll revenues are carved up between system maintenance, private concessionaires, and 15% collection contractor fees."
+      },
+      "day": "2027-01-01-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How 24/7 Ice Machines Bag Cubes (And Make $35,000 Pure Profit)",
+        "hook": "This unattended machine freezes and bags ice completely on demand, costing only 28 cents per 20-pound bag.",
+        "angle": "Unpacks the internal reverse-osmosis filtration and automated plastic heat-sealing mechanisms that turn cheap municipal tap water into an automated business yielding over $35,000 in annual net cash flow."
+      },
+      "day": "2027-01-01-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "The 3-Second Journey of a Credit Card Swipe (And Who Takes a Cut of Your $100)",
+        "hook": "The instant your card taps the terminal, your transaction travels thousands of miles through four distinct financial entities before the screen says 'Approved.'",
+        "angle": "Chapters trace the physical and digital path of a $100 retail transaction across POS hardware encryption, merchant acquirers, the Visa/Mastercard network rails, and the issuing bank's real-time fraud engines. It details the exact micro-fee distribution behind the $2.30 interchange cost, explaining who bears fraud liability and why interchange fees generate over $30 billion annually in the US."
+      },
+      "day": "2027-01-01-long"
+    }
+  },
+  "errors": [
+    "long: Telegram sendMessage failed: Unauthorized"
+  ]
+}
