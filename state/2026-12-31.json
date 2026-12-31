@@ -85,7 +85,73 @@
         "hook": "You tap your card and it beeps instantly. Here is what happens in that 300-millisecond window.",
         "angle": "Breaks down how radio waves power the chip via induction to send dynamic encrypted tokens instead of card numbers. Shows how payment processors, card networks, and banks slice up the standard 2.9% merchant fee."
       },
-      "day": "2026-12-31-s2"
+      "day": "2026-12-31-s2",
+      "script": {
+        "title": "What Really Happens in a 0.3-Second Card Tap",
+        "description": "Ever wonder how tap-to-pay works without a battery inside your card? Here is the electromagnetic tech behind that instant beep, and how banks split the fee.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#fintech",
+          "#money",
+          "#techfacts",
+          "#howitworks"
+        ],
+        "lines": [
+          "You tap your card and it beeps instantly.",
+          "Your card has no battery; the terminal's radio waves actually power its chip.",
+          "In three hundred milliseconds, it generates a one-time encrypted code, never revealing your real card number.",
+          "That token flashes across the card network to your bank for instant approval.",
+          "For that speed, merchants typically pay about 2.9 percent plus thirty cents per transaction.",
+          "The issuing bank keeps roughly two percent as interchange, while the networks take pennies.",
+          "Did you know cards don't have batteries? Follow for more."
+        ],
+        "search_terms": [
+          "contactless payment terminal",
+          "credit card chip close up",
+          "server room data transfer"
+        ],
+        "steps": [
+          "Radio waves power chip",
+          "Dynamic token generated",
+          "Bank approves transaction"
+        ],
+        "price": {
+          "label": "Typical merchant processing fee",
+          "value": 2.9,
+          "prefix": "",
+          "suffix": "% + $0.30"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2026-12-31-s2/short.mp4",
+        "title": "What Really Happens in a 0.3-Second Card Tap",
+        "description": "Ever wonder how tap-to-pay works without a battery inside your card? Here is the electromagnetic tech behind that instant beep, and how banks split the fee.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#fintech",
+          "#money",
+          "#techfacts",
+          "#howitworks"
+        ],
+        "script": [
+          "You tap your card and it beeps instantly.",
+          "Your card has no battery; the terminal's radio waves actually power its chip.",
+          "In three hundred milliseconds, it generates a one-time encrypted code, never revealing your real card number.",
+          "That token flashes across the card network to your bank for instant approval.",
+          "For that speed, merchants typically pay about 2.9 percent plus thirty cents per transaction.",
+          "The issuing bank keeps roughly two percent as interchange, while the networks take pennies.",
+          "Did you know cards don't have batteries? Follow for more."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "ws7t0d45zHM",
+          "url": "https://youtube.com/shorts/ws7t0d45zHM"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
