@@ -81,7 +81,73 @@
         "hook": "You pay $15 for a four-minute blast of soap, but the actual chemical cost is barely 80 cents.",
         "angle": "Breaks down the high-pressure oscillating nozzles and water reclaim tanks that lower utility bills, allowing owners to clear up to 78% gross margin on premium cycle washes."
       },
-      "day": "2027-01-01-s2"
+      "day": "2027-01-01-s2",
+      "script": {
+        "title": "The Secret Margins Behind Touchless Car Washes",
+        "description": "Touchless car washes look expensive to run, but smart engineering keeps operating overhead surprisingly low. Here is how high-pressure fluid dynamics and underground reclaim systems drive massive gross profit margins.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#cars",
+          "#engineering",
+          "#money"
+        ],
+        "lines": [
+          "That fifteen-dollar car wash costs roughly eighty cents in soap.",
+          "Touchless bays swap spinning brushes for pure fluid dynamics.",
+          "Robotic arches sweep your car with oscillating nozzles blasting water at over one thousand PSI.",
+          "Underneath the floor, giant reclaim tanks filter and recycle up to eighty percent of that water for the next vehicle.",
+          "Between recycled water and bulk chemicals, utilities cost owners only about a dollar-fifty per wash.",
+          "Even after electricity and maintenance, owners can pocket up to a seventy-eight percent gross profit margin on premium washes.",
+          "Follow to see the hidden money behind everyday things."
+        ],
+        "search_terms": [
+          "touchless car wash",
+          "high pressure water nozzle",
+          "car wash machinery"
+        ],
+        "steps": [
+          "Arch scans vehicle",
+          "Nozzles blast high-pressure ",
+          "Underground tanks recycle wa"
+        ],
+        "price": {
+          "label": "Operating cost per wash roughly",
+          "value": 1.5,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2027-01-01-s2/short.mp4",
+        "title": "The Secret Margins Behind Touchless Car Washes",
+        "description": "Touchless car washes look expensive to run, but smart engineering keeps operating overhead surprisingly low. Here is how high-pressure fluid dynamics and underground reclaim systems drive massive gross profit margins.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#business",
+          "#cars",
+          "#engineering",
+          "#money"
+        ],
+        "script": [
+          "That fifteen-dollar car wash costs roughly eighty cents in soap.",
+          "Touchless bays swap spinning brushes for pure fluid dynamics.",
+          "Robotic arches sweep your car with oscillating nozzles blasting water at over one thousand PSI.",
+          "Underneath the floor, giant reclaim tanks filter and recycle up to eighty percent of that water for the next vehicle.",
+          "Between recycled water and bulk chemicals, utilities cost owners only about a dollar-fifty per wash.",
+          "Even after electricity and maintenance, owners can pocket up to a seventy-eight percent gross profit margin on premium washes.",
+          "Follow to see the hidden money behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "fi76hoBVxYs",
+          "url": "https://youtube.com/shorts/fi76hoBVxYs"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
