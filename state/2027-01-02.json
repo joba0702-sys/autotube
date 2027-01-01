@@ -1,0 +1,48 @@
+{
+  "day": "2027-01-02",
+  "slots": {
+    "s1": {
+      "chosen": {
+        "title": "How Gas Pumps Measure Fuel (And Why Owners Make Just $0.05/Gal)",
+        "hook": "Every time you pump gas, the station owner makes barely 5 cents per gallon. Here is why.",
+        "angle": "Explains how internal flow-meter pulsers and state-certified weights-and-measures valves work mechanically. Then reveals the unit economics where card swipe fees and wholesale fuel distributors swallow almost the entire gallon price, leaving convenience store snacks to keep the business alive."
+      },
+      "day": "2027-01-02-s1"
+    },
+    "s2": {
+      "chosen": {
+        "title": "How Commercial Washers Work (And Print $450/Month in Profit)",
+        "hook": "That heavy laundromat washer does not just clean clothes—it generates an insane 85% gross profit margin.",
+        "angle": "Breaks down how high-torque inverter motors and heavy balance rings allow 300 G-force extraction to slash cycle times. We then run the numbers on an average $4.50 wash cycle versus $0.65 in municipal utility costs."
+      },
+      "day": "2027-01-02-s2"
+    },
+    "s3": {
+      "chosen": {
+        "title": "How Bill Acceptors Detect Fakes (And The 300% Soda Markup)",
+        "hook": "Slide a dollar into a vending machine, and optical sensors scan it in under 0.8 seconds.",
+        "angle": "Walks through how phototransistors and infrared LEDs check magnetic ink patterns and bill thickness to stop counterfeits. Shows how machine operators source cans for $0.45 and leverage low electricity overhead to capture massive profit margins on every vend."
+      },
+      "day": "2027-01-02-s3"
+    },
+    "s4": {
+      "chosen": {
+        "title": "How Self-Checkout Scanners Catch Fraud (And Lose Stores $100,000)",
+        "hook": "Put an avocado on the glass, and hidden load cells instantly calculate weight down to 0.01 pounds.",
+        "angle": "Details the dual-plane bi-optic laser scanning array and integrated scale systems that cross-reference items against tight weight tolerance databases. Analyzes the financial balance between cutting cashier labor costs and absorbing the roughly $100,000 lost per store annually to self-checkout theft."
+      },
+      "day": "2027-01-02-s4"
+    },
+    "long": {
+      "chosen": {
+        "title": "How a Credit Card Swipe Travels the World in 2 Seconds (And Who Takes the 2.9%)",
+        "hook": "When you tap your card for coffee, your data bounces across five financial institutions in two seconds, triggering a hidden fee chain that costs US merchants $160 billion every year.",
+        "angle": "We trace a $100 transaction step-by-step: the hardware encryption inside the terminal, the high-speed optical transit across Visa and Mastercard networks, and the fraud-scoring algorithms running at the issuing bank. Subsequent chapters break down the exact mathematics of interchange, showing how the merchant processor, the card network, and the consumer bank split the processing fee. Finally, the video explores the macroeconomics of who really funds credit card cashback rewards and how cash-paying shoppers quietly subsidize the entire system."
+      },
+      "day": "2027-01-02-long"
+    }
+  },
+  "errors": [
+    "short: Telegram sendMessage failed: Unauthorized"
+  ]
+}
