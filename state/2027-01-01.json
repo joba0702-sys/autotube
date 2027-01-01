@@ -177,5 +177,106 @@
   "errors": [
     "long: Telegram sendMessage failed: Unauthorized",
     "report: Telegram sendMessage failed: Unauthorized"
-  ]
+  ],
+  "stats": {
+    "youtube": {
+      "title": "Smart Money Minute",
+      "subscribers": 23,
+      "views": 12454,
+      "video_count": 130,
+      "videos": [
+        {
+          "id": "fi76hoBVxYs",
+          "title": "The Secret Margins Behind Touchless Car Washes #shorts",
+          "views": 9,
+          "likes": 0,
+          "comments": 0,
+          "published": "2027-01-01T01:19:02Z"
+        },
+        {
+          "id": "FVC4kt74eEQ",
+          "title": "How Gas Pumps Measure Fuel Down To The Milliliter #shorts",
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-31T22:33:07Z"
+        },
+        {
+          "id": "IF4WcK3HeYk",
+          "title": "The Secret Money Inside Bodega ATMs #shorts",
+          "views": 12,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-31T20:53:20Z"
+        },
+        {
+          "id": "73lT_1oSq1o",
+          "title": "How Car Washes Reuse 80% of Their Water #shorts",
+          "views": 46,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-31T18:26:33Z"
+        },
+        {
+          "id": "ws7t0d45zHM",
+          "title": "What Really Happens in a 0.3-Second Card Tap #shorts",
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-31T00:59:09Z"
+        },
+        {
+          "id": "48pEkWZdW_0",
+          "title": "How Gas Pumps Click Off (And Their Tiny Profits) #shorts",
+          "views": 26,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-30T22:48:07Z"
+        },
+        {
+          "id": "YkyoaZbCbl4",
+          "title": "The Truth About Mid-Grade Gas and Pump Profits #shorts",
+          "views": 35,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-30T20:38:59Z"
+        },
+        {
+          "id": "Ce51-VWSdUs",
+          "title": "How Highway Toll Gantries Bill You Instantly #shorts",
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-30T18:30:16Z"
+        },
+        {
+          "id": "FG1IVMyfXEo",
+          "title": "Why One EV Fast Charger Costs $150,000 #shorts",
+          "views": 16,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-30T01:17:16Z"
+        },
+        {
+          "id": "5aiWfRWZtOQ",
+          "title": "The $0.18 Secret Behind Touchless Car Washes #shorts",
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "published": "2026-12-29T22:39:19Z"
+        }
+      ]
+    },
+    "instagram": {
+      "skipped": "credentials not set"
+    },
+    "best": {
+      "id": "73lT_1oSq1o",
+      "title": "How Car Washes Reuse 80% of Their Water #shorts",
+      "views": 46,
+      "likes": 0,
+      "comments": 0,
+      "published": "2026-12-31T18:26:33Z"
+    }
+  }
 }
