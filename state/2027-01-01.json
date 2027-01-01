@@ -155,7 +155,75 @@
         "hook": "You cruise past an overhead toll gantry at 70 mph, triggering an invisible transaction within 12 milliseconds.",
         "angle": "Details how 915 MHz RFID transponders communicate with overhead sensors and how toll revenues are carved up between system maintenance, private concessionaires, and 15% collection contractor fees."
       },
-      "day": "2027-01-01-s3"
+      "day": "2027-01-01-s3",
+      "script": {
+        "title": "How Toll Transponders Work (And Where Your $3.50 Goes)",
+        "description": "Ever wonder how highway toll gantries read your car in milliseconds at highway speeds? Here is the RFID technology behind your transponder and how that toll fee gets carved up.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#infrastructure",
+          "#tech",
+          "#money"
+        ],
+        "lines": [
+          "You cross the toll gantry at seventy miles per hour.",
+          "In twelve milliseconds, an overhead antenna blasts a 915-megahertz radio pulse.",
+          "Your windshield transponder reflects that wave back, broadcasting your account ID without using any battery power.",
+          "So where does that three-dollar-and-fifty-cent toll actually go?",
+          "Roughly fifteen percent is instantly skimmed by private billing contractors who run the software.",
+          "About half goes directly toward debt payments on highway construction bonds.",
+          "The rest covers basic road maintenance and private concessionaire profits.",
+          "Follow to see what everyday tech really costs."
+        ],
+        "search_terms": [
+          "highway toll gantry",
+          "ez pass transponder",
+          "highway traffic aerial"
+        ],
+        "steps": [
+          "Antenna sends pulse",
+          "Transponder reflects ID",
+          "Contractor bills account"
+        ],
+        "price": {
+          "label": "Average toll fee is about",
+          "value": 3.5,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2027-01-01-s3/short.mp4",
+        "title": "How Toll Transponders Work (And Where Your $3.50 Goes)",
+        "description": "Ever wonder how highway toll gantries read your car in milliseconds at highway speeds? Here is the RFID technology behind your transponder and how that toll fee gets carved up.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#shorts",
+          "#engineering",
+          "#infrastructure",
+          "#tech",
+          "#money"
+        ],
+        "script": [
+          "You cross the toll gantry at seventy miles per hour.",
+          "In twelve milliseconds, an overhead antenna blasts a 915-megahertz radio pulse.",
+          "Your windshield transponder reflects that wave back, broadcasting your account ID without using any battery power.",
+          "So where does that three-dollar-and-fifty-cent toll actually go?",
+          "Roughly fifteen percent is instantly skimmed by private billing contractors who run the software.",
+          "About half goes directly toward debt payments on highway construction bonds.",
+          "The rest covers basic road maintenance and private concessionaire profits.",
+          "Follow to see what everyday tech really costs."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "Tr6u781slss",
+          "url": "https://youtube.com/shorts/Tr6u781slss"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s4": {
       "chosen": {
