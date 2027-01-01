@@ -7,7 +7,75 @@
         "hook": "Every time you pump gas, the station owner makes barely 5 cents per gallon. Here is why.",
         "angle": "Explains how internal flow-meter pulsers and state-certified weights-and-measures valves work mechanically. Then reveals the unit economics where card swipe fees and wholesale fuel distributors swallow almost the entire gallon price, leaving convenience store snacks to keep the business alive."
       },
-      "day": "2027-01-02-s1"
+      "day": "2027-01-02-s1",
+      "script": {
+        "title": "How Gas Pumps Measure Fuel (And Their Tiny Profit)",
+        "description": "Gas pumps use calibrated mechanical meters to measure every drop down to the centiliter. Yet after wholesale fuel distributors and card swipe fees take their cut, station owners take home almost nothing from fuel itself.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#gasstation",
+          "#howthingswork",
+          "#economics",
+          "#business",
+          "#shorts"
+        ],
+        "lines": [
+          "Gas station owners make barely five cents per gallon.",
+          "Inside the pump, fuel spins a positive displacement flow meter.",
+          "A magnetic pulser counts every rotation, translating liquid volume into exact gallons on screen.",
+          "State inspectors regularly verify this calibration using certified measuring cans.",
+          "But out of four dollars, roughly ninety percent pays wholesale refineries and taxes.",
+          "Credit card swipe fees eat another ten cents, often wiping out the station's entire fuel profit.",
+          "That’s why owners rely almost entirely on chips, soda, and coffee to stay afloat.",
+          "Follow to learn what everyday things actually cost."
+        ],
+        "search_terms": [
+          "fuel pump nozzle",
+          "gas pump meter",
+          "convenience store snacks"
+        ],
+        "steps": [
+          "Fuel spins internal meter",
+          "Pulser counts volume",
+          "Displays gallon price"
+        ],
+        "price": {
+          "label": "Station profit per gallon roughly",
+          "value": 0.05,
+          "prefix": "$",
+          "suffix": "/gal"
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2027-01-02-s1/short.mp4",
+        "title": "How Gas Pumps Measure Fuel (And Their Tiny Profit)",
+        "description": "Gas pumps use calibrated mechanical meters to measure every drop down to the centiliter. Yet after wholesale fuel distributors and card swipe fees take their cut, station owners take home almost nothing from fuel itself.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#gasstation",
+          "#howthingswork",
+          "#economics",
+          "#business",
+          "#shorts"
+        ],
+        "script": [
+          "Gas station owners make barely five cents per gallon.",
+          "Inside the pump, fuel spins a positive displacement flow meter.",
+          "A magnetic pulser counts every rotation, translating liquid volume into exact gallons on screen.",
+          "State inspectors regularly verify this calibration using certified measuring cans.",
+          "But out of four dollars, roughly ninety percent pays wholesale refineries and taxes.",
+          "Credit card swipe fees eat another ten cents, often wiping out the station's entire fuel profit.",
+          "That’s why owners rely almost entirely on chips, soda, and coffee to stay afloat.",
+          "Follow to learn what everyday things actually cost."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "3g04bzV0Yfs",
+          "url": "https://youtube.com/shorts/3g04bzV0Yfs"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s2": {
       "chosen": {
