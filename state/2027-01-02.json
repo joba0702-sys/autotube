@@ -83,7 +83,75 @@
         "hook": "That heavy laundromat washer does not just clean clothes—it generates an insane 85% gross profit margin.",
         "angle": "Breaks down how high-torque inverter motors and heavy balance rings allow 300 G-force extraction to slash cycle times. We then run the numbers on an average $4.50 wash cycle versus $0.65 in municipal utility costs."
       },
-      "day": "2027-01-02-s2"
+      "day": "2027-01-02-s2",
+      "script": {
+        "title": "The Insane Economics Behind Laundromat Washers",
+        "description": "Commercial laundromat washers are engineered to handle brutal spin speeds and cycle clothes in under half an hour. Here is the mechanical secret behind their 300 G-force extraction and the massive profit margins they generate.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#business",
+          "#howitworks",
+          "#money",
+          "#laundromat",
+          "#shorts"
+        ],
+        "lines": [
+          "That heavy laundromat washer yields an eighty-five percent margin.",
+          "Unlike home machines, they use direct-drive inverter motors bolted to steel frames.",
+          "Liquid balance rings let the drum spin at roughly three hundred Gs of force.",
+          "This extreme centrifugal force squeezes out water instantly, cutting wash times to twenty-five minutes.",
+          "A commercial washer costs about seven thousand dollars new.",
+          "Customers pay roughly four fifty a cycle, while utilities cost just sixty-five cents.",
+          "At eight loads daily, one machine prints four hundred fifty dollars a month in profit.",
+          "Follow for the real business numbers behind everyday things."
+        ],
+        "search_terms": [
+          "commercial laundromat interior",
+          "spinning washing machine drum",
+          "inserting coins laundromat"
+        ],
+        "steps": [
+          "Inverter motor acceleration",
+          "300G water extraction",
+          "Rapid cycle finish"
+        ],
+        "price": {
+          "label": "One commercial washer costs about",
+          "value": 7000.0,
+          "prefix": "$",
+          "suffix": ""
+        }
+      },
+      "video": {
+        "path": "/home/runner/work/autotube/autotube/out/2027-01-02-s2/short.mp4",
+        "title": "The Insane Economics Behind Laundromat Washers",
+        "description": "Commercial laundromat washers are engineered to handle brutal spin speeds and cycle clothes in under half an hour. Here is the mechanical secret behind their 300 G-force extraction and the massive profit margins they generate.\n\nFor education only. Prices are approximate US figures and vary.",
+        "hashtags": [
+          "#business",
+          "#howitworks",
+          "#money",
+          "#laundromat",
+          "#shorts"
+        ],
+        "script": [
+          "That heavy laundromat washer yields an eighty-five percent margin.",
+          "Unlike home machines, they use direct-drive inverter motors bolted to steel frames.",
+          "Liquid balance rings let the drum spin at roughly three hundred Gs of force.",
+          "This extreme centrifugal force squeezes out water instantly, cutting wash times to twenty-five minutes.",
+          "A commercial washer costs about seven thousand dollars new.",
+          "Customers pay roughly four fifty a cycle, while utilities cost just sixty-five cents.",
+          "At eight loads daily, one machine prints four hundred fifty dollars a month in profit.",
+          "Follow for the real business numbers behind everyday things."
+        ]
+      },
+      "published": {
+        "youtube": {
+          "id": "1zff41A0Zlw",
+          "url": "https://youtube.com/shorts/1zff41A0Zlw"
+        },
+        "instagram": {
+          "skipped": "credentials not set"
+        }
+      }
     },
     "s3": {
       "chosen": {
